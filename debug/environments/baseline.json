@@ -2,13 +2,19 @@
   "schemaVersion": 2,
   "id": "baseline",
   "name": "基础包 6.2.1",
-  "packages": { "@arcadia-eternity/data-pack-base": "6.2.1" },
+  "packages": {
+    "@arcadia-eternity/data-pack-base": "6.2.1"
+  },
   "sources": [],
   "rules": {
     "schemaVersion": 2,
     "mechanics": {
-      "individualValues": { "max": 31 },
-      "inheritance": { "eligible": "species" },
+      "individualValues": {
+        "max": 31
+      },
+      "inheritance": {
+        "eligible": "species"
+      },
       "secondGenerationNatures": "species"
     }
   },
