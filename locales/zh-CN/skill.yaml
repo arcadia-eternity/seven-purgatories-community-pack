@@ -1,0 +1,330 @@
+skill_yinghua:
+  name: 影化
+  description: <buff>强化自身速度1级</buff>
+skill_yingziboduo:
+  name: 影子剥夺
+  description: 对手没有<mark>seven-purgatories-community:mark_wuying</mark>时使对手获得<mark>seven-purgatories-community:mark_wuying</mark>并使自身获得1个<mark>seven-purgatories-community:mark_yingzi</mark>
+skill_yingzhichu:
+  name: 影之触
+  description: 消耗1个<mark>seven-purgatories-community:mark_yingzi</mark>使伤害增加50%
+skill_yinghuanrao:
+  name: 影环绕
+  description: <buff>强化自身特防1级</buff> 20%使自身获得1个<mark>seven-purgatories-community:mark_yingzi</mark>
+skill_yingzhijingu:
+  name: 影之禁锢
+  description: 消耗2个<mark>seven-purgatories-community:mark_yingzi</mark>使对手<mark>mark_jingu</mark>
+skill_yingzitishen:
+  name: 影子替身
+  description: 消耗1个<mark>seven-purgatories-community:mark_yingzi</mark>使自身获得<mark>seven-purgatories-community:mark_yingzitishen</mark>
+skill_yingzimofang:
+  name: 影子模仿
+  description: 对手具有<mark>seven-purgatories-community:mark_wuying</mark>时消耗1个<mark>seven-purgatories-community:mark_yingzi</mark>复制对手1项强化
+skill_heiren:
+  name: 黑刃
+  description: 消耗1个<mark>seven-purgatories-community:mark_yingzi</mark>增加50点威力
+skill_feisanbianfu:
+  name: 飞散蝙蝠
+  description: 连击2~3次 连击2次时无视Miss使自身获得1个<mark>seven-purgatories-community:mark_yingzi</mark>
+skill_jiaodaoying:
+  name: 角刀影
+  description: <buff>强化自身物攻1级</buff> 20%使自身获得1个<mark>seven-purgatories-community:mark_yingzi</mark>
+skill_yingfashi:
+  name: 影法师
+  description: <guaranteedHit>必中</guaranteedHit> <debuff>弱化对手物防1级</debuff> 20%使自身获得1个<mark>seven-purgatories-community:mark_yingzi</mark>
+skill_juying:
+  name: 聚影
+  description: 使自身获得1~3个<mark>seven-purgatories-community:mark_yingzi</mark>
+skill_xixuebianfu:
+  name: 吸血蝙蝠
+  description: <heal>恢复造成伤害50%的体力</heal>
+skill_yingzhiheiqiang:
+  name: 影之黑枪
+  description: 消耗2个<mark>seven-purgatories-community:mark_yingzi</mark>必定暴击
+skill_yingmodenixi:
+  name: 影魔的逆袭
+  description: 消耗6个<mark>seven-purgatories-community:mark_yingzi</mark>威力4倍且<guaranteedHit>必中</guaranteedHit>
+skill_zhuangji:
+  name: 撞击
+  description: <guaranteedHit>必中</guaranteedHit>
+skill_ziguang:
+  name: 紫光
+  description: 5%<debuff>弱化对手速度1级</debuff>
+skill_eshi:
+  name: 恶食
+  description: 【🍽️】<buff>强化自身物攻1级</buff>
+skill_shihun:
+  name: 噬魂
+  description: 附加自身最大体力13%的伤害 最多115点
+skill_rougou:
+  name: 肉钩
+  description: 连续使用3次使对手<mark>mark_haipa</mark>
+skill_fulan:
+  name: 腐烂
+  description: 消耗50点体力附加100点伤害
+skill_aoshi:
+  name: 傲视
+  description: 使自身获得<markName>异常免疫</markName>
+skill_mangshi:
+  name: 莽食
+  description: 【🍽️】击败对手时恢复自身最大体力的25%
+skill_nieyao:
+  name: 啮咬
+  description: <guaranteedHit>必中</guaranteedHit>
+skill_baoshi:
+  name: 暴食
+  description: 【🍽️】造成伤害＜100点时使对手获得50点<mark>seven-purgatories-community:mark_yishang_sanhuihe</mark>
+skill_hanchanzhishi:
+  name: 寒颤之视
+  description: 【95】35%使对手<mark>mark_kongju</mark> 失败时<debuff>弱化对手物防1级</debuff>
+skill_wangshi:
+  name: 妄食
+  description: 【🍽️】后出手时增加<damage>50点威力</damage>
+skill_haoshixukong:
+  name: 浩噬虚空
+  description: <guaranteedHit>必中</guaranteedHit> 附加自身最大体力9%的伤害 最多115点
+skill_shixiongzhen:
+  name: 食凶阵
+  description: 【🍽️】使自身获得<mark>seven-purgatories-community:mark_shixiongzhen</mark>
+skill_jieshi:
+  name: 皆食
+  description: 【🍽️】<buff>强化自身物攻1级</buff> 50%额外<buff>强化自身物防1级</buff>
+skill_xushi:
+  name: 虚食
+  description: 【🍽️】降低对手<rage>20点怒气</rage>
+skill_dashiyan:
+  name: 大食宴
+  description: 【🍽️】<guaranteedHit>必中</guaranteedHit> 50%清除对手1项强化并强化自身1级
+skill_moguang:
+  name: 魔光
+  description: 5%<debuff>弱化对手特攻1级</debuff>
+skill_mohua:
+  name: 魔化
+  description: <buff>强化自身特攻1级</buff>
+skill_moguiqiyue:
+  name: 魔鬼契约
+  description: 使自身获得<mark>seven-purgatories-community:mark_moguiqiyue</mark>
+skill_emozhizhao:
+  name: 恶魔之爪
+  description: 具有<mark>seven-purgatories-community:mark_moguiqiyue</mark>时使对手<mark>mark_qiangliliuxie</mark>
+skill_anyingchongji:
+  name: 暗影冲击
+  description: 具有<mark>seven-purgatories-community:mark_moguiqiyue</mark>时<damage>增加40点威力</damage>
+skill_moyan:
+  name: 魔眼
+  description: 使对手获得<mark>mark_zuzhou</mark>
+skill_kutong:
+  name: 苦痛
+  description: <debuff>弱化对手物攻1级</debuff>
+skill_yizhiduoqu:
+  name: 意志夺取
+  description: 具有<mark>seven-purgatories-community:mark_moguiqiyue</mark>时<rage>吸收对手10点怒气</rage>
+skill_heianlongzhao:
+  name: 黑暗笼罩
+  description: <guaranteedHit>必中</guaranteedHit>
+skill_heianguanghuan:
+  name: 黑暗光环
+  description: <buff>强化自身速度1级</buff> 具有<mark>seven-purgatories-community:mark_moguiqiyue</mark>时额外<rage>恢复自身20点怒气</rage>
+skill_moying:
+  name: 魔影
+  description: 具有<mark>seven-purgatories-community:mark_moguiqiyue</mark>时<buff>先制+1</buff>
+skill_huanmeiemengzhao:
+  name: 幻魅噩梦爪
+  description: <guaranteedHit>必中</guaranteedHit> 5%使对手<mark>mark_meihuo</mark>
+skill_anyingkutong:
+  name: 暗影苦痛
+  description: <debuff>弱化对手物防1级</debuff> 具有<mark>seven-purgatories-community:mark_moguiqiyue</mark>时额外<debuff>弱化对手特攻1级</debuff>
+skill_shengmingfenliu:
+  name: 生命分流
+  description: <rage>清空自身怒气</rage>并<heal>恢复2倍的体力</heal> 具有<mark>seven-purgatories-community:mark_moguiqiyue</mark>时<heal>恢复量提升25%</heal>
+skill_xishengzhili:
+  name: 牺牲之力
+  description: 具有<mark>seven-purgatories-community:mark_moguiqiyue</mark>时消耗50点体力<damage>增加50点威力</damage>
+skill_shimoshengyan:
+  name: 噬魔盛宴
+  description: 消耗<mark>seven-purgatories-community:mark_moguiqiyue</mark><buff>必定暴击</buff>
+skill_longzhao:
+  name: 笼罩
+  description: 5%<debuff>弱化对手特防1级</debuff>
+skill_chihuan:
+  name: 迟缓
+  description: <debuff>弱化对手速度1级</debuff>
+skill_wulizhiyan:
+  name: 无力之焰
+  description: <debuff>随机弱化对手1级</debuff>
+skill_jueqingdaji:
+  name: 绝情打击
+  description: 对手具有弱化时增加40点威力
+skill_mohuasiguang:
+  name: 魔化死光
+  description: 对手具有弱化时附加30点固伤
+skill_anzhijuexing:
+  name: 暗之觉醒
+  description: <buff>强化自身特攻1级</buff> 对手具有弱化时额外<buff>强化自身物攻1级</buff>
+skill_mizhifengbao:
+  name: 迷之风暴
+  description: <debuff>随机弱化对手2项能力1级</debuff>
+skill_yemushike:
+  name: 夜幕时刻
+  description: 使环境变为<mark>mark_global_yemu</mark>
+skill_anyingsilie:
+  name: 暗影撕裂
+  description: 使对手<mark>mark_qiangliliuxie</mark> 对普通系无效
+skill_yingzhisinve:
+  name: 影之肆虐
+  description: <guaranteedHit>必中</guaranteedHit>
+skill_yingzhichuanji:
+  name: 影之穿击
+  description: 先制+1
+skill_zuzhoufengbao:
+  name: 诅咒风暴
+  description: <guaranteedHit>必中</guaranteedHit> 使自身获得25%的<mark>seven-purgatories-community:mark_huifu_1_4</mark>
+skill_anyingdoupeng:
+  name: 暗影斗篷
+  description: 使自身获得50点<mark>mark_rouhua</mark>
+skill_kongjumihuo:
+  name: 恐惧迷惑
+  description: 使对手获得<mark>seven-purgatories-community:mark_kongjuqianzou</mark>
+skill_wulitunshi:
+  name: 无力吞噬
+  description: <debuff>弱化对手双攻1级</debuff>
+skill_xuruozhansha:
+  name: 虚弱斩杀
+  description: 对手总弱化＞4级时威力2倍
+skill_nuqi:
+  name: 怒气
+  description: <debuff>5%弱化对手特防1级</debuff>
+skill_fenkai:
+  name: 愤慨
+  description: <buff>强化自身特攻1级</buff>
+skill_nutong:
+  name: 怒瞳
+  description: 使自身获得<mark>seven-purgatories-community:mark_nutong</mark>
+skill_fennuxuantie:
+  name: 愤怒玄铁
+  description: 附加自身怒气值50%的威力
+skill_fennuxingchui:
+  name: 愤怒星锤
+  description: 附加自身怒气值的固伤
+skill_nuqimingyan:
+  name: 怒气冥焰
+  description: 具有<mark>seven-purgatories-community:mark_nutong</mark>时恢复造成伤害25%的怒气
+skill_fennucishi:
+  name: 愤怒磁石
+  description: 吸收对手20点怒气并<heal>恢复自身最大体力的25%</heal> 对手怒气＜40点时无效
+skill_nujiafangyu:
+  name: 怒甲防御
+  description: <buff>强化自身特防1级</buff>
+skill_kuangbaofeixing:
+  name: 狂暴飞星
+  description: <strong>先制+1</strong>
+skill_kuangbaoshouchui:
+  name: 狂暴手锤
+  description: <guaranteedHit>必中</guaranteedHit>
+skill_quansuo:
+  name: 蜷缩
+  description: <buff>强化自身物防1级</buff> 具有<mark>seven-purgatories-community:mark_nutong</mark><buff>额外强化自身特防1级</buff>
+skill_nubukee:
+  name: 怒不可遏
+  description: <guaranteedHit>必中</guaranteedHit> 50%恢复自身35点怒气
+skill_baonuxuantie:
+  name: 暴怒玄铁
+  description: 具有<mark>seven-purgatories-community:mark_nutong</mark>时附加自身怒气值50%的暴击率
+skill_xuanzhuanlianchui:
+  name: 旋转连锤
+  description: 具有<mark>seven-purgatories-community:mark_nutong</mark>时以自身怒气值的概率连击2次
+skill_shiqulizhi:
+  name: 失去理智
+  description: 具有防御类强化时弱化1级并回满怒气
+skill_baonuxingchui:
+  name: 暴怒星锤
+  description: 附加自身怒气值的威力
+skill_heiji:
+  name: 黑寂
+  description: 5%<debuff>弱化对手速度1级</debuff>
+skill_anling:
+  name: 暗灵
+  description: <buff>强化自身物攻1级</buff>
+skill_jihen:
+  name: 记恨
+  description: 使自身获得<mark>seven-purgatories-community:mark_jihen</mark>
+skill_heixi:
+  name: 黑袭
+  description: 未暴击时增加45点威力
+skill_shunxi:
+  name: 吮袭
+  description: 未暴击时<heal>恢复自身造成伤害50%的体力</heal>
+skill_dihui:
+  name: 诋毁
+  description: 使对手获得<mark>seven-purgatories-community:mark_dihui</mark>
+skill_jidu:
+  name: 嫉妒
+  description: 清除对手物防强化
+skill_jinzhang:
+  name: 紧张
+  description: <buff>强化自身速度1级</buff>
+skill_tonghen:
+  name: 痛恨
+  description: 10%<debuff>弱化对手物防1级</debuff>
+skill_jipo:
+  name: 急迫
+  description: 先制+1
+skill_henzhirugu:
+  name: 恨之入骨
+  description: <guaranteedHit>必中</guaranteedHit> 未暴击时使对手获得30点<mark>mark_liuxie</mark>
+skill_ansha:
+  name: 暗杀
+  description: <guaranteedHit>必中</guaranteedHit>
+skill_guili:
+  name: 鬼力
+  description: <buff>强化自身双防1级</buff>
+skill_chaoyue:
+  name: 超越
+  description: 击败对手时<heal>恢复自身=对手剩余的体力</heal>
+skill_yayi:
+  name: 压抑
+  description: 连击数=对手存活精灵数
+skill_guilian:
+  name: 鬼炼
+  description: <buff>强化自身特攻1级</buff>
+skill_liemoxueyin:
+  name: 猎魔血印
+  description: 使对手获得<mark>seven-purgatories-community:mark_liemoxueyin</mark>
+skill_jianqie:
+  name: 剪切
+  description: 对手具有<mark>seven-purgatories-community:mark_liemoxueyin</mark>时造成伤害提高50%
+skill_xiqulinghun:
+  name: 吸取灵魂
+  description: 吸收对手因<mark>seven-purgatories-community:mark_liemoxueyin</mark>损失的体力
+skill_heiandanmu:
+  name: 黑暗弹幕
+  description: 连击2~3次
+skill_moyanchongji:
+  name: 魔眼冲击
+  description: 无视对手双防强化
+skill_yingyi:
+  name: 影移
+  description: <buff>强化自身速度1级</buff>
+skill_shifangemo:
+  name: 释放恶魔
+  description: 使环境变为<mark>mark_global_yemu</mark>
+skill_liemoshaying:
+  name: 猎魔煞影
+  description: 先制+1 对手具有<mark>seven-purgatories-community:mark_liemoxueyin</mark>时<guaranteedHit>必中</guaranteedHit>
+skill_anyingjisheng:
+  name: 暗影寄生
+  description: 使对手获得<mark>seven-purgatories-community:mark_anyingjisheng</mark>
+skill_emoshenpanri:
+  name: 恶魔审判日
+  description: <guaranteedHit>必中</guaranteedHit> 10%使对手<mark>mark_kongju</mark> 使环境变为<mark>mark_global_yemu</mark>
+skill_kongbuguanghuan:
+  name: 恐怖光环
+  description: 强化＜对手时<damage>增加30点威力</damage>
+skill_anyinglaolong:
+  name: 暗影牢笼
+  description: 30%<debuff>弱化对手速度1级</debuff>
+skill_moji:
+  name: 魔祭
+  description: 使对手获得<mark>seven-purgatories-community:mark_moji</mark>
+skill_shimo:
+  name: 食魔
+  description: 击败对手时随机<buff>强化自身能力1级</buff>

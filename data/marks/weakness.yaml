@@ -1,0 +1,54 @@
+- id: mark_ability_duoluo
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags: [ability]
+  behaviors:
+    - useId: heal-30-on-attack-against-weakened-target
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: heal-30-on-attack-against-weakened-target
+- id: mark_emblem_kesi
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags: [emblem]
+  behaviors:
+    - useId: lower-random-opposing-stat-on-defeat
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: lower-random-opposing-stat-on-defeat
+- id: mark_kongjuqianzou
+  config:
+    persistent: false
+    duration: 1
+    stackable: true
+    stackStrategy: refresh
+    durationClock: { kind: globalRound }
+  behaviors:
+    - useId: inflict-fear-on-expiry
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: inflict-fear-on-expiry
+- id: mark_huifu_1_4
+  config:
+    persistent: false
+    duration: 1
+    stackable: true
+    stackStrategy: refresh
+    durationClock: { kind: globalRound, start: nextRound }
+  behaviors:
+    - useId: heal-quarter-max-hp-on-expiry
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: heal-quarter-max-hp-on-expiry

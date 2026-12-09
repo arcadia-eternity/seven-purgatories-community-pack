@@ -1,0 +1,177 @@
+- id: skill_longzhao
+  element: Normal
+  category: Physical
+  power: 60
+  accuracy: 95
+  rage: 5
+  effect:
+    - effect_skill_reduce_opponent_spd_1_stage_5_percent
+- id: skill_chihuan
+  element: Shadow
+  category: Status
+  power: 0
+  accuracy: 100
+  rage: 10
+  target: opponent
+  effect:
+    - effect_skill_reduce_opponent_spe_1_stage
+- id: skill_wulizhiyan
+  element: Shadow
+  category: Physical
+  power: 65
+  accuracy: 95
+  rage: 10
+  effect:
+    - effect_skill_reduce_one_random_target_stat_stage
+- id: skill_jueqingdaji
+  element: Normal
+  category: Physical
+  power: 80
+  accuracy: 95
+  rage: 20
+  behaviors:
+    - useId: add-40-power-against-weakened-target
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: add-40-power-against-weakened-target
+- id: skill_mohuasiguang
+  element: Shadow
+  category: Special
+  power: 90
+  accuracy: 95
+  rage: 20
+  behaviors:
+    - useId: add-30-direct-damage-against-weakened-target
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: add-30-direct-damage-against-weakened-target
+- id: skill_anzhijuexing
+  element: Shadow
+  category: Status
+  power: 0
+  accuracy: 95
+  rage: 15
+  target: self
+  effect:
+    - effect_skill_raise_spa_1_stage
+  behaviors:
+    - useId: raise-attack-if-opponent-weakened
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: raise-attack-if-opponent-weakened
+- id: skill_mizhifengbao
+  element: Shadow
+  category: Status
+  power: 0
+  accuracy: 95
+  rage: 20
+  target: opponent
+  behaviors:
+    - useId: lower-two-distinct-target-stats
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: lower-two-distinct-target-stats
+- id: skill_yemushike
+  element: Shadow
+  category: Status
+  power: 0
+  accuracy: 100
+  rage: 20
+  target: self
+  effect:
+    - effect_skill_set_field_yemu
+- id: skill_anyingsilie
+  element: Shadow
+  category: Physical
+  power: 85
+  accuracy: 95
+  rage: 20
+  behaviors:
+    - useId: inflict-strong-bleeding-except-on-normal
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: inflict-strong-bleeding-except-on-normal
+- id: skill_yingzhisinve
+  element: Shadow
+  category: Special
+  power: 100
+  accuracy: 100
+  rage: 20
+  sureHit: true
+- id: skill_yingzhichuanji
+  element: Shadow
+  category: Physical
+  power: 75
+  accuracy: 95
+  rage: 15
+  priority: 1
+- id: skill_zuzhoufengbao
+  element: Shadow
+  category: Climax
+  power: 160
+  accuracy: 100
+  rage: 100
+  sureHit: true
+  behaviors:
+    - useId: grant-quarter-recovery-next-round
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: grant-quarter-recovery-next-round
+- id: skill_anyingdoupeng
+  element: Shadow
+  category: Status
+  power: 0
+  accuracy: 100
+  rage: 15
+  target: self
+  effect:
+    - effect_skill_add_mark_rouhua_50
+- id: skill_kongjumihuo
+  element: Shadow
+  category: Status
+  power: 0
+  accuracy: 95
+  rage: 20
+  target: opponent
+  behaviors:
+    - useId: inflict-fear-prelude
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: inflict-fear-prelude
+- id: skill_wulitunshi
+  element: Shadow
+  category: Status
+  power: 0
+  accuracy: 100
+  rage: 20
+  target: opponent
+  effect:
+    - effect_skill_reduce_opponent_atk_1_stage
+    - effect_skill_reduce_opponent_spa_1_stage
+- id: skill_xuruozhansha
+  element: Normal
+  category: Special
+  power: 100
+  accuracy: 95
+  rage: 20
+  behaviors:
+    - useId: double-power-at-five-target-weakening-stages
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: double-power-at-five-target-weakening-stages

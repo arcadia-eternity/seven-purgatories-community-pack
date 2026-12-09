@@ -1,0 +1,29 @@
+schemaVersion: 1
+id: orange
+name: Orange
+team:
+  - name: 布里米亚
+    species: seven-purgatories-community:pet_bulimiya
+    level: 100
+    nature: Hardy
+    skills:
+      - seven-purgatories-community:skill_zhuangji
+      - seven-purgatories-community:skill_eshi
+      - seven-purgatories-community:skill_baoshi
+      - seven-purgatories-community:skill_haoshixukong
+    evs:
+      hp: 0
+      atk: 0
+      def: 0
+      spa: 0
+      spd: 0
+      spe: 0
+    ivs:
+      hp: 31
+      atk: 31
+      def: 31
+      spa: 31
+      spd: 31
+      spe: 31
+    ability: seven-purgatories-community:mark_ability_baoshi
+    emblem: seven-purgatories-community:mark_emblem_tanshi

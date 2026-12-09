@@ -1,0 +1,162 @@
+- id: skill_heiji
+  element: Shadow
+  category: Special
+  power: 60
+  rage: 5
+  accuracy: 100
+  effect:
+    - effect_skill_reduce_opponent_spe_1_stage_5_percent
+- id: skill_anling
+  element: Shadow
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_raise_atk_1_stage
+- id: skill_jihen
+  element: Shadow
+  category: Physical
+  power: 70
+  rage: 10
+  accuracy: 95
+  behaviors:
+    - useId: grant-grudge-on-hit
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: grant-grudge-on-hit
+- id: skill_heixi
+  element: Shadow
+  category: Physical
+  power: 75
+  rage: 15
+  accuracy: 95
+  behaviors:
+    - useId: add-45-power-unless-critical
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: add-45-power-unless-critical
+- id: skill_shunxi
+  element: Shadow
+  category: Physical
+  power: 85
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: heal-half-hp-loss-unless-critical
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: heal-half-hp-loss-unless-critical
+- id: skill_dihui
+  element: Shadow
+  category: Special
+  power: 80
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: inflict-slander-on-hit
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: inflict-slander-on-hit
+- id: skill_jidu
+  element: Shadow
+  category: Special
+  power: 75
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: clear-target-positive-defense-stage
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: clear-target-positive-defense-stage
+- id: skill_jinzhang
+  element: Shadow
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_raise_spe_1_stage
+- id: skill_tonghen
+  element: Normal
+  category: Physical
+  power: 105
+  rage: 25
+  accuracy: 95
+  effect:
+    - effect_skill_reduce_opponent_def_1_stage_10_percent
+- id: skill_jipo
+  element: Shadow
+  category: Physical
+  power: 55
+  rage: 15
+  accuracy: 95
+  priority: 1
+- id: skill_henzhirugu
+  element: Shadow
+  category: Climax
+  power: 165
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+    - useId: inflict-30-bleeding-unless-critical
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: inflict-30-bleeding-unless-critical
+- id: skill_ansha
+  element: Shadow
+  category: Physical
+  power: 110
+  rage: 25
+  accuracy: 95
+  sureHit: true
+- id: skill_guili
+  element: Shadow
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_raise_def_and_spd_1_stage
+- id: skill_chaoyue
+  element: Shadow
+  category: Physical
+  power: 100
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: heal-defeated-target-pre-hit-hp
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: heal-defeated-target-pre-hit-hp
+- id: skill_yayi
+  element: Shadow
+  category: Physical
+  power: 30
+  rage: 35
+  accuracy: 95
+  behaviors:
+    - useId: hit-once-per-living-opponent
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: hit-once-per-living-opponent

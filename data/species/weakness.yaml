@@ -1,0 +1,307 @@
+- id: pet_taina
+  num: 329
+  element: Shadow
+  baseStats:
+    hp: 80
+    atk: 116
+    def: 112
+    spa: 119
+    spd: 112
+    spe: 123
+  heightRange:
+    - 20
+    - 25
+  weightRange:
+    - 4
+    - 9
+  genderRatio:
+    - 10
+    - 0
+  ability:
+    - $ref:
+        projectId: seven-purgatories-community
+        kind: mark
+        id: mark_ability_duoluo
+  emblem:
+    - $ref:
+        projectId: seven-purgatories-community
+        kind: mark
+        id: mark_emblem_kesi
+  learnable_skills:
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_zhuangji
+      level: 1
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_longzhao
+      level: 5
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_chihuan
+      level: 10
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_wulizhiyan
+      level: 16
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_jueqingdaji
+      level: 21
+      hidden: false
+- id: pet_tairuina
+  num: 330
+  element: Shadow
+  baseStats:
+    hp: 120
+    atk: 141
+    def: 137
+    spa: 149
+    spd: 137
+    spe: 143
+  heightRange:
+    - 70
+    - 75
+  weightRange:
+    - 14
+    - 19
+  genderRatio:
+    - 10
+    - 0
+  ability:
+    - $ref:
+        projectId: seven-purgatories-community
+        kind: mark
+        id: mark_ability_duoluo
+  emblem:
+    - $ref:
+        projectId: seven-purgatories-community
+        kind: mark
+        id: mark_emblem_kesi
+  learnable_skills:
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_zhuangji
+      level: 1
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_longzhao
+      level: 5
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_chihuan
+      level: 10
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_wulizhiyan
+      level: 16
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_jueqingdaji
+      level: 21
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_mohuasiguang
+      level: 26
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_anzhijuexing
+      level: 31
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_mizhifengbao
+      level: 36
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_yemushike
+      level: 41
+      hidden: false
+- id: pet_tairuinasi
+  num: 331
+  element: Shadow
+  baseStats:
+    hp: 180
+    atk: 166
+    def: 162
+    spa: 179
+    spd: 162
+    spe: 163
+  heightRange:
+    - 97
+    - 102
+  weightRange:
+    - 35
+    - 40
+  genderRatio:
+    - 10
+    - 0
+  ability:
+    - $ref:
+        projectId: seven-purgatories-community
+        kind: mark
+        id: mark_ability_duoluo
+  emblem:
+    - $ref:
+        projectId: seven-purgatories-community
+        kind: mark
+        id: mark_emblem_kesi
+  learnable_skills:
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_zhuangji
+      level: 1
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_longzhao
+      level: 5
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_chihuan
+      level: 10
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_wulizhiyan
+      level: 16
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_jueqingdaji
+      level: 21
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_mohuasiguang
+      level: 26
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_anzhijuexing
+      level: 31
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_mizhifengbao
+      level: 36
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_yemushike
+      level: 41
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_anyingsilie
+      level: 46
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_yingzhisinve
+      level: 51
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_yingzhichuanji
+      level: 56
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_zuzhoufengbao
+      level: 60
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_anyingdoupeng
+      level: 60
+      hidden: true
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_kongjumihuo
+      level: 60
+      hidden: true
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_wulitunshi
+      level: 60
+      hidden: true
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_xuruozhansha
+      level: 60
+      hidden: true

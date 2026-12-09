@@ -1,0 +1,55 @@
+- id: mark_ability_yingmo
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  behaviors:
+    - useId: heal-20-per-shadow-gained
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: heal-20-per-shadow-gained
+  tags: [ability]
+- id: mark_emblem_yingzi
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  behaviors:
+    - useId: gain-one-shadow-on-battle-start
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: gain-one-shadow-on-battle-start
+  tags: [emblem]
+- id: mark_yingzi
+  config:
+    persistent: true
+    stackable: true
+    maxStacks: 6
+    defaultStacks: 1
+    stackStrategy: stack
+- id: mark_wuying
+  config:
+    duration: 1
+    persistent: false
+    durationClock: { kind: globalRound, start: nextRound }
+  behaviors:
+    - useId: reduce-owner-speed-by-20
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: reduce-owner-speed-by-20
+- id: mark_yingzitishen
+  config:
+    persistent: true
+  behaviors:
+    - useId: halve-next-incoming-damage
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: halve-next-incoming-damage

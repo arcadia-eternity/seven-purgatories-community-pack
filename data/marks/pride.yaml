@@ -1,0 +1,51 @@
+- id: mark_ability_aoqi
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - ability
+  behaviors:
+  - useId: reduce-incoming-damage-with-more-boosts
+    definitionId:
+      $ref:
+        projectId: seven-purgatories-community
+        kind: behavior
+        id: reduce-incoming-damage-with-more-boosts
+- id: mark_emblem_kongbu
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+  - emblem
+- id: mark_liemoxueyin
+  config:
+    persistent: true
+  behaviors:
+  - useId: lose-hp-per-boost-and-drain-on-soul-absorption
+    definitionId:
+      $ref:
+        projectId: seven-purgatories-community
+        kind: behavior
+        id: lose-hp-per-boost-and-drain-on-soul-absorption
+- id: mark_anyingjisheng
+  config:
+    persistent: true
+  behaviors:
+  - useId: prevent-owner-healing
+    definitionId:
+      $ref:
+        projectId: seven-purgatories-community
+        kind: behavior
+        id: prevent-owner-healing
+- id: mark_moji
+  config:
+    persistent: true
+  behaviors:
+  - useId: lower-incoming-random-stat-on-voluntary-switch
+    definitionId:
+      $ref:
+        projectId: seven-purgatories-community
+        kind: behavior
+        id: lower-incoming-random-stat-on-voluntary-switch

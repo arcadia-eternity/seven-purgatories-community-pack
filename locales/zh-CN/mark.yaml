@@ -1,0 +1,84 @@
+mark_ability_yingmo:
+  name: 影魔
+  description: 每获得1个<mark>seven-purgatories-community:mark_yingzi</mark>恢复20点体力
+mark_emblem_yingzi:
+  name: 影子纹章
+  description: 战斗开始时获得1个<mark>seven-purgatories-community:mark_yingzi</mark>
+mark_yingzi:
+  name: 影子
+  description: 最多6个
+mark_wuying:
+  name: 无影
+  description: 速度值降低20点1回合
+mark_yingzitishen:
+  name: 影子替身
+  description: 受到伤害减半
+mark_ability_baoshi:
+  name: 暴食
+  description: 造成伤害＜100点时恢复自身当前体力的9%
+mark_emblem_tanshi:
+  name: 贪食
+  description: 使食系技能解除自身不良
+mark_shixiongzhen:
+  name: 食凶阵
+  description: 每回合使用技能都能增加<rage>15点怒气</rage>
+mark_yishang_sanhuihe:
+  name: 易伤
+  description: 受到伤害增加<damage>50%</damage>
+mark_ability_xuwu:
+  name: 虚无
+  description: 普通系技能对自身命中率减少35%
+mark_emblem_qiyue:
+  name: 契约纹章
+  description: 使<mark>seven-purgatories-community:mark_moguiqiyue</mark>额外增加自身50点特防值
+mark_moguiqiyue:
+  name: 魔鬼契约
+  description: 特攻值增加75点
+mark_ability_duoluo:
+  name: 堕落
+  description: 对手具有弱化时自身攻击<heal>恢复30点体力</heal>
+mark_emblem_kesi:
+  name: 刻死纹章
+  description: 战败时<debuff>随机弱化对手1级</debuff>
+mark_kongjuqianzou:
+  name: 恐惧前奏
+  description: 结束时<mark>mark_kongju</mark>
+mark_huifu_1_4:
+  name: 恢复
+  description: 每回合<heal>恢复最大体力25%的体力</heal>
+mark_ability_nushi:
+  name: 怒视
+  description: 对手使用属性技能时恢复自身10点怒气
+mark_emblem_lizhi:
+  name: 理智
+  description: 使失去理智50%不弱化
+mark_nutong:
+  name: 怒瞳
+  description: 恢复受到伤害10%的怒气
+mark_jihen:
+  name: 记恨
+  description: 造成伤害＜对手时暴击率提升35%
+mark_dihui:
+  name: 诋毁
+  description: 若主动换场则使上场精灵直接损失90体力值
+mark_ability_jidu:
+  name: 嫉妒
+  description: 自身所有强弱化等级均≤对手且至少1项＜对手时受到伤害减少10%
+mark_emblem_yinan:
+  name: 阴暗纹章
+  description: Miss时下回合受到伤害减少75%
+mark_ability_aoqi:
+  name: 傲气
+  description: 强化＞对手时受到伤害减少5%
+mark_emblem_kongbu:
+  name: 恐怖纹章
+  description: 使必杀技造成的<mark>mark_kongju</mark>率增加10%
+mark_liemoxueyin:
+  name: 猎魔血印
+  description: 每回合失去20点体力 自身每级强化使自身受到伤害增加20点
+mark_anyingjisheng:
+  name: 暗影寄生
+  description: 无法恢复体力
+mark_moji:
+  name: 魔祭
+  description: 主动换场将使上场精灵随机降低一项能力

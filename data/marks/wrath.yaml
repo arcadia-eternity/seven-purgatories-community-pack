@@ -1,0 +1,32 @@
+- id: mark_ability_nushi
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  behaviors:
+    - useId: gain-10-rage-on-opposing-status-skill
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: gain-10-rage-on-opposing-status-skill
+  tags: [ability]
+- id: mark_emblem_lizhi
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags: [emblem]
+- id: mark_nutong
+  config:
+    persistent: false
+    duration: 5
+    stackable: false
+    stackStrategy: refresh
+  behaviors:
+    - useId: gain-tenth-damage-taken-as-rage
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: gain-tenth-damage-taken-as-rage

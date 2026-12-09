@@ -1,0 +1,213 @@
+- id: skill_zhuangji
+  element: Normal
+  category: Physical
+  power: 35
+  rage: 0
+  accuracy: 95
+  sureHit: true
+- id: skill_ziguang
+  element: Psychic
+  category: Special
+  power: 60
+  rage: 5
+  accuracy: 95
+  effect:
+    - effect_skill_reduce_opponent_spe_1_stage_5_percent
+- id: skill_eshi
+  element: Normal
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  tags:
+    - food
+  effect:
+    - effect_skill_raise_atk_1_stage
+- id: skill_shihun
+  element: Psychic
+  category: Special
+  power: 75
+  rage: 15
+  accuracy: 95
+  behaviors:
+    - useId: add-thirteen-percent-max-hp-damage-capped-at-115
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: add-thirteen-percent-max-hp-damage-capped-at-115
+- id: skill_rougou
+  element: Psychic
+  category: Physical
+  power: 70
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: fear-after-three-consecutive-attempts
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: fear-after-three-consecutive-attempts
+- id: skill_fulan
+  element: Normal
+  category: Physical
+  power: 80
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: pay-50-hp-for-100-damage
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: pay-50-hp-for-100-damage
+- id: skill_aoshi
+  element: Normal
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_add_mark_mianyiyichang
+- id: skill_mangshi
+  element: Psychic
+  category: Physical
+  power: 90
+  rage: 20
+  accuracy: 95
+  tags:
+    - food
+  behaviors:
+    - useId: heal-quarter-max-hp-on-knockout
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: heal-quarter-max-hp-on-knockout
+- id: skill_nieyao
+  element: Psychic
+  category: Special
+  power: 90
+  rage: 20
+  accuracy: 95
+  sureHit: true
+- id: skill_baoshi
+  element: Psychic
+  category: Physical
+  power: 100
+  rage: 25
+  accuracy: 95
+  tags:
+    - food
+  behaviors:
+    - useId: apply-vulnerability-on-hit-below-100
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: apply-vulnerability-on-hit-below-100
+- id: skill_hanchanzhishi
+  element: Psychic
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 95
+  behaviors:
+    - useId: fear-at-35-percent-or-lower-defense
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: fear-at-35-percent-or-lower-defense
+- id: skill_wangshi
+  element: Psychic
+  category: Physical
+  power: 75
+  rage: 15
+  accuracy: 95
+  tags:
+    - food
+  behaviors:
+    - useId: add-50-power-after-opponent-acts
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: add-50-power-after-opponent-acts
+- id: skill_haoshixukong
+  element: Psychic
+  category: Climax
+  power: 170
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+    - useId: add-nine-percent-max-hp-damage-capped-at-115
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: add-nine-percent-max-hp-damage-capped-at-115
+- id: skill_shixiongzhen
+  element: Psychic
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  target: self
+  tags:
+    - food
+  behaviors:
+    - useId: grant-rage-on-cast-mark
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: grant-rage-on-cast-mark
+- id: skill_jieshi
+  element: Normal
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  target: self
+  tags:
+    - food
+  effect:
+    - effect_skill_raise_atk_1_stage
+  behaviors:
+    - useId: raise-defense-at-50-percent
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: raise-defense-at-50-percent
+- id: skill_xushi
+  element: Psychic
+  category: Physical
+  power: 100
+  rage: 20
+  accuracy: 95
+  tags:
+    - food
+  effect:
+    - effect_skill_reduce_opponent_rage_20
+- id: skill_dashiyan
+  element: Psychic
+  category: Physical
+  power: 115
+  rage: 35
+  accuracy: 100
+  sureHit: true
+  tags:
+    - food
+  behaviors:
+    - useId: clear-one-boost-and-gain-one-stage-at-50-percent
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: clear-one-boost-and-gain-one-stage-at-50-percent

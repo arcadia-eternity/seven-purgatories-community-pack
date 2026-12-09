@@ -1,0 +1,168 @@
+- id: mark_ability_yingmo
+  target:
+    kind: marks
+    id: mark_ability_yingmo
+  icon:
+    namespace: base
+    id: mark:default-ability
+- id: mark_emblem_yingzi
+  target:
+    kind: marks
+    id: mark_emblem_yingzi
+  icon:
+    namespace: base
+    id: mark:default-emblem
+- id: mark_yingzi
+  target:
+    kind: marks
+    id: mark_yingzi
+  icon: mark-icon-3457
+- id: mark_wuying
+  target:
+    kind: marks
+    id: mark_wuying
+  icon: mark-icon-3458
+- id: mark_yingzitishen
+  target:
+    kind: marks
+    id: mark_yingzitishen
+  icon: mark-icon-3459
+- id: mark_ability_baoshi
+  target:
+    kind: marks
+    id: mark_ability_baoshi
+  icon:
+    namespace: base
+    id: mark:default-ability
+- id: mark_emblem_tanshi
+  target:
+    kind: marks
+    id: mark_emblem_tanshi
+  icon:
+    namespace: base
+    id: mark:default-emblem
+- id: mark_shixiongzhen
+  target:
+    kind: marks
+    id: mark_shixiongzhen
+  icon: mark-icon-3477
+- id: mark_yishang_sanhuihe
+  target:
+    kind: marks
+    id: mark_yishang_sanhuihe
+  icon:
+    namespace: base
+    id: mark:mark_yishang
+- id: mark_ability_xuwu
+  target:
+    kind: marks
+    id: mark_ability_xuwu
+  icon:
+    namespace: base
+    id: mark:default-ability
+- id: mark_emblem_qiyue
+  target:
+    kind: marks
+    id: mark_emblem_qiyue
+  icon:
+    namespace: base
+    id: mark:default-emblem
+- id: mark_moguiqiyue
+  target:
+    kind: marks
+    id: mark_moguiqiyue
+  icon: mark-icon-3507
+- id: mark_ability_duoluo
+  target:
+    kind: marks
+    id: mark_ability_duoluo
+  icon:
+    namespace: base
+    id: mark:default-ability
+- id: mark_emblem_kesi
+  target:
+    kind: marks
+    id: mark_emblem_kesi
+  icon:
+    namespace: base
+    id: mark:default-emblem
+- id: mark_kongjuqianzou
+  target:
+    kind: marks
+    id: mark_kongjuqianzou
+  icon: mark-icon-3550
+- id: mark_huifu_1_4
+  target:
+    kind: marks
+    id: mark_huifu_1_4
+  icon:
+    namespace: base
+    id: mark:mark_huifu
+- id: mark_ability_nushi
+  target:
+    kind: marks
+    id: mark_ability_nushi
+  icon:
+    namespace: base
+    id: mark:default-ability
+- id: mark_emblem_lizhi
+  target:
+    kind: marks
+    id: mark_emblem_lizhi
+  icon:
+    namespace: base
+    id: mark:default-emblem
+- id: mark_nutong
+  target:
+    kind: marks
+    id: mark_nutong
+  icon: mark-icon-3589
+- id: mark_jihen
+  target:
+    kind: marks
+    id: mark_jihen
+  icon: mark-icon-3607
+- id: mark_dihui
+  target:
+    kind: marks
+    id: mark_dihui
+  icon: mark-icon-3608
+- id: mark_ability_jidu
+  target:
+    kind: marks
+    id: mark_ability_jidu
+  icon: mark-icon-3609
+- id: mark_emblem_yinan
+  target:
+    kind: marks
+    id: mark_emblem_yinan
+  icon: mark-icon-3610
+- id: mark_ability_aoqi
+  target:
+    kind: marks
+    id: mark_ability_aoqi
+  icon:
+    namespace: base
+    id: mark:default-ability
+- id: mark_emblem_kongbu
+  target:
+    kind: marks
+    id: mark_emblem_kongbu
+  icon:
+    namespace: base
+    id: mark:default-emblem
+- id: mark_liemoxueyin
+  target:
+    kind: marks
+    id: mark_liemoxueyin
+  icon: mark-icon-3625
+- id: mark_anyingjisheng
+  target:
+    kind: marks
+    id: mark_anyingjisheng
+  icon: mark-icon-3627
+- id: mark_moji
+  target:
+    kind: marks
+    id: mark_moji
+  icon: mark-icon-3626

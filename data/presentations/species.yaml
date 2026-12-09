@@ -1,0 +1,231 @@
+- id: pet_momo
+  target:
+    kind: species
+    id: pet_momo
+  icon: pet-icon-320
+  portrait: pet-portrait-320
+  cry: pet-cry-320
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-320
+    fallback: pet-portrait-320
+- id: pet_moli
+  target:
+    kind: species
+    id: pet_moli
+  icon: pet-icon-321
+  portrait: pet-portrait-321
+  cry: pet-cry-321
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-321
+    fallback: pet-portrait-321
+- id: pet_moliya
+  target:
+    kind: species
+    id: pet_moliya
+  icon: pet-icon-322
+  portrait: pet-portrait-322
+  cry: pet-cry-322
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-322
+    fallback: pet-portrait-322
+- id: pet_buli
+  target:
+    kind: species
+    id: pet_buli
+  icon: pet-icon-323
+  portrait: pet-portrait-323
+  cry: pet-cry-323
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-323
+    fallback: pet-portrait-323
+- id: pet_bulimi
+  target:
+    kind: species
+    id: pet_bulimi
+  icon: pet-icon-324
+  portrait: pet-portrait-324
+  cry: pet-cry-324
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-324
+    fallback: pet-portrait-324
+- id: pet_bulimiya
+  target:
+    kind: species
+    id: pet_bulimiya
+  icon: pet-icon-325
+  portrait: pet-portrait-325
+  cry: pet-cry-325
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-325
+    fallback: pet-portrait-325
+- id: pet_lili
+  target:
+    kind: species
+    id: pet_lili
+  icon: pet-icon-326
+  portrait: pet-portrait-326
+  cry: pet-cry-326
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-326
+    fallback: pet-portrait-326
+- id: pet_lita
+  target:
+    kind: species
+    id: pet_lita
+  icon: pet-icon-327
+  portrait: pet-portrait-327
+  cry: pet-cry-327
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-327
+    fallback: pet-portrait-327
+- id: pet_yilita
+  target:
+    kind: species
+    id: pet_yilita
+  icon: pet-icon-328
+  portrait: pet-portrait-328
+  cry: pet-cry-328
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-328
+    fallback: pet-portrait-328
+- id: pet_taina
+  target:
+    kind: species
+    id: pet_taina
+  icon: pet-icon-329
+  portrait: pet-portrait-329
+  cry: pet-cry-329
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-329
+    fallback: pet-portrait-329
+- id: pet_tairuina
+  target:
+    kind: species
+    id: pet_tairuina
+  icon: pet-icon-330
+  portrait: pet-portrait-330
+  cry: pet-cry-330
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-330
+    fallback: pet-portrait-330
+- id: pet_tairuinasi
+  target:
+    kind: species
+    id: pet_tairuinasi
+  icon: pet-icon-331
+  portrait: pet-portrait-331
+  cry: pet-cry-331
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-331
+    fallback: pet-portrait-331
+- id: pet_aier
+  target:
+    kind: species
+    id: pet_aier
+  icon: pet-icon-332
+  portrait: pet-portrait-332
+  cry: pet-cry-332
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-332
+    fallback: pet-portrait-332
+- id: pet_aiersi
+  target:
+    kind: species
+    id: pet_aiersi
+  icon: pet-icon-333
+  portrait: pet-portrait-333
+  cry: pet-cry-333
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-333
+    fallback: pet-portrait-333
+- id: pet_aiersasi
+  target:
+    kind: species
+    id: pet_aiersasi
+  icon: pet-icon-334
+  portrait: pet-portrait-334
+  cry: pet-cry-334
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-334
+    fallback: pet-portrait-334
+- id: pet_hanni
+  target:
+    kind: species
+    id: pet_hanni
+  icon: pet-icon-335
+  portrait: pet-portrait-335
+  cry: pet-cry-335
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-335
+    fallback: pet-portrait-335
+- id: pet_hannisi
+  target:
+    kind: species
+    id: pet_hannisi
+  icon: pet-icon-336
+  portrait: pet-portrait-336
+  cry: pet-cry-336
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-336
+    fallback: pet-portrait-336
+- id: pet_hanniba
+  target:
+    kind: species
+    id: pet_hanniba
+  icon: pet-icon-337
+  portrait: pet-portrait-337
+  cry: pet-cry-337
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-337
+    fallback: pet-portrait-337
+- id: pet_yili
+  target:
+    kind: species
+    id: pet_yili
+  icon: pet-icon-338
+  portrait: pet-portrait-338
+  cry: pet-cry-338
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-338
+    fallback: pet-portrait-338
+- id: pet_yilipu
+  target:
+    kind: species
+    id: pet_yilipu
+  icon: pet-icon-339
+  portrait: pet-portrait-339
+  cry: pet-cry-339
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-339
+    fallback: pet-portrait-339
+- id: pet_yilidan
+  target:
+    kind: species
+    id: pet_yilidan
+  icon: pet-icon-340
+  portrait: pet-portrait-340
+  cry: pet-cry-340
+  battle:
+    renderer: seer2-swf
+    source: pet-fight-340
+    fallback: pet-portrait-340

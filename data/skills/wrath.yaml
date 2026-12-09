@@ -1,0 +1,189 @@
+- id: skill_nuqi
+  element: Psychic
+  category: Special
+  power: 60
+  rage: 5
+  accuracy: 100
+  effect:
+    - effect_skill_reduce_opponent_spd_1_stage_5_percent
+- id: skill_fenkai
+  element: Psychic
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_raise_spa_1_stage
+- id: skill_nutong
+  element: Psychic
+  category: Special
+  power: 70
+  rage: 15
+  accuracy: 95
+  behaviors:
+    - useId: grant-wrathful-gaze
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: grant-wrathful-gaze
+- id: skill_fennuxuantie
+  element: Psychic
+  category: Special
+  power: 75
+  rage: 15
+  accuracy: 95
+  behaviors:
+    - useId: add-half-current-rage-as-power
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: add-half-current-rage-as-power
+- id: skill_fennuxingchui
+  element: Psychic
+  category: Physical
+  power: 85
+  rage: 15
+  accuracy: 95
+  behaviors:
+    - useId: add-current-rage-as-fixed-damage
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: add-current-rage-as-fixed-damage
+- id: skill_nuqimingyan
+  element: Psychic
+  category: Special
+  power: 85
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: gain-quarter-damage-as-rage-with-wrathful-gaze
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: gain-quarter-damage-as-rage-with-wrathful-gaze
+- id: skill_fennucishi
+  element: Psychic
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  target: opponent
+  behaviors:
+    - useId: drain-20-rage-and-heal-quarter-if-target-has-40
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: drain-20-rage-and-heal-quarter-if-target-has-40
+- id: skill_nujiafangyu
+  element: Psychic
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_raise_spd_1_stage
+- id: skill_kuangbaofeixing
+  element: Psychic
+  category: Special
+  power: 55
+  rage: 15
+  accuracy: 95
+  priority: 1
+- id: skill_kuangbaoshouchui
+  element: Normal
+  category: Special
+  power: 100
+  rage: 20
+  accuracy: 100
+  sureHit: true
+- id: skill_quansuo
+  element: Psychic
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_raise_def_1_stage
+  behaviors:
+    - useId: raise-special-defense-with-wrathful-gaze
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: raise-special-defense-with-wrathful-gaze
+- id: skill_nubukee
+  element: Psychic
+  category: Climax
+  power: 165
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  behaviors:
+    - useId: gain-35-rage-half-chance
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: gain-35-rage-half-chance
+- id: skill_baonuxuantie
+  element: Psychic
+  category: Special
+  power: 90
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: gain-half-current-rage-crit-with-wrathful-gaze
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: gain-half-current-rage-crit-with-wrathful-gaze
+- id: skill_xuanzhuanlianchui
+  element: Psychic
+  category: Special
+  power: 70
+  rage: 25
+  accuracy: 95
+  behaviors:
+    - useId: extra-strike-at-rage-chance-with-wrathful-gaze
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: extra-strike-at-rage-chance-with-wrathful-gaze
+- id: skill_shiqulizhi
+  element: Psychic
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  behaviors:
+    - useId: spend-defensive-boosts-to-fill-rage
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: spend-defensive-boosts-to-fill-rage
+- id: skill_baonuxingchui
+  element: Psychic
+  category: Special
+  power: 40
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: add-current-rage-as-power
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: add-current-rage-as-power

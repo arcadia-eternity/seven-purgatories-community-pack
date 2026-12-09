@@ -1,0 +1,80 @@
+formatVersion: 1
+groups:
+  - id: desire
+    species:
+      - pet_momo
+      - pet_moli
+      - pet_moliya
+  - id: gluttony
+    species:
+      - pet_buli
+      - pet_bulimi
+      - pet_bulimiya
+  - id: greed
+    species:
+      - pet_lili
+      - pet_lita
+      - pet_yilita
+  - id: weakness
+    species:
+      - pet_taina
+      - pet_tairuina
+      - pet_tairuinasi
+  - id: wrath
+    species:
+      - pet_aier
+      - pet_aiersi
+      - pet_aiersasi
+  - id: envy
+    species:
+      - pet_hanni
+      - pet_hannisi
+      - pet_hanniba
+  - id: pride
+    species:
+      - pet_yili
+      - pet_yilipu
+      - pet_yilidan
+relations:
+  - from: pet_momo
+    to: pet_moli
+    kind: evolution
+  - from: pet_moli
+    to: pet_moliya
+    kind: evolution
+  - from: pet_buli
+    to: pet_bulimi
+    kind: evolution
+  - from: pet_bulimi
+    to: pet_bulimiya
+    kind: evolution
+  - from: pet_lili
+    to: pet_lita
+    kind: evolution
+  - from: pet_lita
+    to: pet_yilita
+    kind: evolution
+  - from: pet_taina
+    to: pet_tairuina
+    kind: evolution
+  - from: pet_tairuina
+    to: pet_tairuinasi
+    kind: evolution
+  - from: pet_aier
+    to: pet_aiersi
+    kind: evolution
+  - from: pet_aiersi
+    to: pet_aiersasi
+    kind: evolution
+  - from: pet_hanni
+    to: pet_hannisi
+    kind: evolution
+  - from: pet_hannisi
+    to: pet_hanniba
+    kind: evolution
+  - from: pet_yili
+    to: pet_yilipu
+    kind: evolution
+  - from: pet_yilipu
+    to: pet_yilidan
+    kind: evolution

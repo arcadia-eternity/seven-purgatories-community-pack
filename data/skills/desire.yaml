@@ -1,0 +1,200 @@
+- id: skill_yinghua
+  element: Shadow
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_raise_spe_1_stage
+- id: skill_yingziboduo
+  element: Shadow
+  category: Special
+  power: 65
+  rage: 10
+  accuracy: 95
+  behaviors:
+    - useId: gain-shadow-and-inflict-shadowless-if-absent
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: gain-shadow-and-inflict-shadowless-if-absent
+- id: skill_yingzhichu
+  element: Shadow
+  category: Physical
+  power: 85
+  rage: 15
+  accuracy: 95
+  behaviors:
+    - useId: spend-shadow-to-boost-damage-half
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: spend-shadow-to-boost-damage-half
+- id: skill_yinghuanrao
+  element: Shadow
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_raise_spd_1_stage
+  behaviors:
+    - useId: gain-one-shadow-20-percent
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: gain-one-shadow-20-percent
+- id: skill_yingzhijingu
+  element: Shadow
+  category: Status
+  power: 0
+  rage: 25
+  accuracy: 85
+  target: opponent
+  behaviors:
+    - useId: spend-two-shadows-to-confine
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: spend-two-shadows-to-confine
+- id: skill_yingzitishen
+  element: Shadow
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  target: self
+  behaviors:
+    - useId: spend-shadow-to-grant-substitute
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: spend-shadow-to-grant-substitute
+- id: skill_yingzimofang
+  element: Shadow
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 95
+  target: opponent
+  behaviors:
+    - useId: spend-shadow-to-copy-boost-from-shadowless
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: spend-shadow-to-copy-boost-from-shadowless
+- id: skill_heiren
+  element: Normal
+  category: Physical
+  power: 80
+  rage: 15
+  accuracy: 95
+  behaviors:
+    - useId: spend-shadow-for-50-power
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: spend-shadow-for-50-power
+- id: skill_feisanbianfu
+  element: Shadow
+  category: Special
+  power: 40
+  rage: 20
+  accuracy: 95
+  multihit: [2, 3]
+  behaviors:
+    - useId: gain-one-shadow-on-two-strikes
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: gain-one-shadow-on-two-strikes
+- id: skill_jiaodaoying
+  element: Shadow
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  target: self
+  effect:
+    - effect_skill_raise_atk_1_stage
+  behaviors:
+    - useId: gain-one-shadow-20-percent
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: gain-one-shadow-20-percent
+- id: skill_yingfashi
+  element: Shadow
+  category: Climax
+  power: 170
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  effect:
+    - effect_skill_reduce_opponent_def_1_stage
+  behaviors:
+    - useId: gain-one-shadow-20-percent
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: gain-one-shadow-20-percent
+- id: skill_juying
+  element: Shadow
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  behaviors:
+    - useId: gain-one-to-three-shadows
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: gain-one-to-three-shadows
+- id: skill_xixuebianfu
+  element: Shadow
+  category: Special
+  power: 95
+  rage: 25
+  accuracy: 95
+  effect:
+    - effect_skill_heal_50_percent_damage_dealt
+- id: skill_yingzhiheiqiang
+  element: Shadow
+  category: Physical
+  power: 90
+  rage: 20
+  accuracy: 95
+  behaviors:
+    - useId: spend-two-shadows-for-critical
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: spend-two-shadows-for-critical
+- id: skill_yingmodenixi
+  element: Normal
+  category: Physical
+  power: 100
+  rage: 30
+  accuracy: 100
+  behaviors:
+    - useId: spend-six-shadows-for-quadruple-power-and-sure-hit
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: spend-six-shadows-for-quadruple-power-and-sure-hit

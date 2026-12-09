@@ -1,0 +1,171 @@
+- id: skill_guilian
+  element: Shadow
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  effect:
+  - effect_skill_raise_spa_1_stage
+- id: skill_liemoxueyin
+  element: Shadow
+  category: Special
+  power: 70
+  rage: 10
+  accuracy: 95
+  behaviors:
+  - useId: inflict-demon-hunting-seal
+    definitionId:
+      $ref:
+        projectId: seven-purgatories-community
+        kind: behavior
+        id: inflict-demon-hunting-seal
+- id: skill_jianqie
+  element: Normal
+  category: Special
+  power: 75
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: boost-damage-half-against-sealed-target
+    definitionId:
+      $ref:
+        projectId: seven-purgatories-community
+        kind: behavior
+        id: boost-damage-half-against-sealed-target
+- id: skill_xiqulinghun
+  element: Shadow
+  category: Special
+  power: 85
+  rage: 20
+  accuracy: 95
+- id: skill_heiandanmu
+  element: Shadow
+  category: Special
+  power: 45
+  rage: 25
+  accuracy: 95
+  multihit:
+  - 2
+  - 3
+- id: skill_moyanchongji
+  element: Shadow
+  category: Special
+  power: 95
+  rage: 25
+  accuracy: 95
+  ignoreOpponentStageStrategy: positive
+- id: skill_yingyi
+  element: Shadow
+  category: Status
+  power: 0
+  rage: 10
+  accuracy: 100
+  target: self
+  effect:
+  - effect_skill_raise_spe_1_stage
+- id: skill_shifangemo
+  element: Shadow
+  category: Status
+  power: 0
+  rage: 15
+  accuracy: 100
+  target: self
+  effect:
+  - effect_skill_set_field_yemu
+- id: skill_liemoshaying
+  element: Shadow
+  category: Special
+  power: 55
+  rage: 15
+  accuracy: 95
+  priority: 1
+  behaviors:
+  - useId: sure-hit-against-sealed-target
+    definitionId:
+      $ref:
+        projectId: seven-purgatories-community
+        kind: behavior
+        id: sure-hit-against-sealed-target
+- id: skill_anyingjisheng
+  element: Shadow
+  category: Physical
+  power: 65
+  rage: 15
+  accuracy: 95
+  behaviors:
+  - useId: inflict-shadow-parasite
+    definitionId:
+      $ref:
+        projectId: seven-purgatories-community
+        kind: behavior
+        id: inflict-shadow-parasite
+- id: skill_emoshenpanri
+  element: Shadow
+  category: Climax
+  power: 170
+  rage: 100
+  accuracy: 100
+  sureHit: true
+  effect:
+  - effect_skill_set_field_yemu
+  behaviors:
+  - useId: fear-ten-percent-plus-emblem
+    definitionId:
+      $ref:
+        projectId: seven-purgatories-community
+        kind: behavior
+        id: fear-ten-percent-plus-emblem
+- id: skill_kongbuguanghuan
+  element: Shadow
+  category: Special
+  power: 90
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: gain-thirty-power-with-fewer-boosts
+    definitionId:
+      $ref:
+        projectId: seven-purgatories-community
+        kind: behavior
+        id: gain-thirty-power-with-fewer-boosts
+- id: skill_anyinglaolong
+  element: Shadow
+  category: Special
+  power: 90
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: lower-target-speed-thirty-percent
+    definitionId:
+      $ref:
+        projectId: seven-purgatories-community
+        kind: behavior
+        id: lower-target-speed-thirty-percent
+- id: skill_moji
+  element: Shadow
+  category: Status
+  power: 0
+  rage: 20
+  accuracy: 100
+  target: opponent
+  behaviors:
+  - useId: inflict-demonic-sacrifice
+    definitionId:
+      $ref:
+        projectId: seven-purgatories-community
+        kind: behavior
+        id: inflict-demonic-sacrifice
+- id: skill_shimo
+  element: Shadow
+  category: Special
+  power: 90
+  rage: 20
+  accuracy: 95
+  behaviors:
+  - useId: boost-random-stat-on-direct-defeat
+    definitionId:
+      $ref:
+        projectId: seven-purgatories-community
+        kind: behavior
+        id: boost-random-stat-on-direct-defeat

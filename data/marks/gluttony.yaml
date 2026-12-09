@@ -1,0 +1,60 @@
+- id: mark_ability_baoshi
+  tags:
+    - ability
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  behaviors:
+    - useId: heal-nine-percent-current-hp-on-hit-below-100
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: heal-nine-percent-current-hp-on-hit-below-100
+- id: mark_emblem_tanshi
+  tags:
+    - emblem
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  behaviors:
+    - useId: clear-status-on-food-skill
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: clear-status-on-food-skill
+- id: mark_yishang_sanhuihe
+  config:
+    duration: 3
+    persistent: false
+    durationClock:
+      kind: globalRound
+      start: nextRound
+    stackable: false
+    stackStrategy: refresh
+  behaviors:
+    - useId: increase-damage-half-on-counting-rounds
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: increase-damage-half-on-counting-rounds
+- id: mark_shixiongzhen
+  config:
+    duration: 5
+    persistent: false
+    durationClock:
+      kind: globalRound
+      start: nextRound
+    stackable: false
+    stackStrategy: refresh
+  behaviors:
+    - useId: gain-15-rage-when-using-a-skill
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: gain-15-rage-when-using-a-skill

@@ -1,0 +1,47 @@
+- id: mark_jihen
+  config:
+    persistent: true
+  behaviors:
+    - useId: crit-after-taking-more-damage
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: crit-after-taking-more-damage
+- id: mark_dihui
+  config:
+    persistent: true
+    transferOnSwitch: true
+  behaviors:
+    - useId: damage-incoming-ally-on-voluntary-switch
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: damage-incoming-ally-on-voluntary-switch
+- id: mark_ability_jidu
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags: [ability]
+  behaviors:
+    - useId: reduce-damage-when-all-stages-trail
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: reduce-damage-when-all-stages-trail
+- id: mark_emblem_yinan
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags: [emblem]
+  behaviors:
+    - useId: reduce-next-round-damage-after-miss
+      definitionId:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: behavior
+          id: reduce-next-round-damage-after-miss

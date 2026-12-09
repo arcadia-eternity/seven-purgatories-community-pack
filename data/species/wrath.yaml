@@ -1,0 +1,307 @@
+- id: pet_aier
+  num: 332
+  element: Psychic
+  baseStats:
+    hp: 80
+    atk: 115
+    def: 112
+    spa: 121
+    spd: 112
+    spe: 105
+  heightRange:
+    - 20
+    - 25
+  weightRange:
+    - 4
+    - 9
+  genderRatio:
+    - 0
+    - 10
+  ability:
+    - $ref:
+        projectId: seven-purgatories-community
+        kind: mark
+        id: mark_ability_nushi
+  emblem:
+    - $ref:
+        projectId: seven-purgatories-community
+        kind: mark
+        id: mark_emblem_lizhi
+  learnable_skills:
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_zhuangji
+      level: 1
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_nuqi
+      level: 5
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_fenkai
+      level: 10
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_nutong
+      level: 16
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_fennuxuantie
+      level: 21
+      hidden: false
+- id: pet_aiersi
+  num: 333
+  element: Psychic
+  baseStats:
+    hp: 120
+    atk: 130
+    def: 137
+    spa: 151
+    spd: 142
+    spe: 130
+  heightRange:
+    - 70
+    - 75
+  weightRange:
+    - 14
+    - 19
+  genderRatio:
+    - 0
+    - 10
+  ability:
+    - $ref:
+        projectId: seven-purgatories-community
+        kind: mark
+        id: mark_ability_nushi
+  emblem:
+    - $ref:
+        projectId: seven-purgatories-community
+        kind: mark
+        id: mark_emblem_lizhi
+  learnable_skills:
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_zhuangji
+      level: 1
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_nuqi
+      level: 5
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_fenkai
+      level: 10
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_nutong
+      level: 16
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_fennuxuantie
+      level: 21
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_fennuxingchui
+      level: 26
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_nuqimingyan
+      level: 31
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_fennucishi
+      level: 36
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_nujiafangyu
+      level: 41
+      hidden: false
+- id: pet_aiersasi
+  num: 334
+  element: Psychic
+  baseStats:
+    hp: 180
+    atk: 165
+    def: 162
+    spa: 181
+    spd: 172
+    spe: 155
+  heightRange:
+    - 97
+    - 102
+  weightRange:
+    - 35
+    - 40
+  genderRatio:
+    - 0
+    - 10
+  ability:
+    - $ref:
+        projectId: seven-purgatories-community
+        kind: mark
+        id: mark_ability_nushi
+  emblem:
+    - $ref:
+        projectId: seven-purgatories-community
+        kind: mark
+        id: mark_emblem_lizhi
+  learnable_skills:
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_zhuangji
+      level: 1
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_nuqi
+      level: 5
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_fenkai
+      level: 10
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_nutong
+      level: 16
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_fennuxuantie
+      level: 21
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_fennuxingchui
+      level: 26
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_nuqimingyan
+      level: 31
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_fennucishi
+      level: 36
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_nujiafangyu
+      level: 41
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_kuangbaofeixing
+      level: 46
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_kuangbaoshouchui
+      level: 51
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_quansuo
+      level: 56
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_nubukee
+      level: 60
+      hidden: false
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_baonuxuantie
+      level: 60
+      hidden: true
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_xuanzhuanlianchui
+      level: 60
+      hidden: true
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_shiqulizhi
+      level: 60
+      hidden: true
+    - skill_id:
+        $ref:
+          projectId: seven-purgatories-community
+          kind: skill
+          id: skill_baonuxingchui
+      level: 60
+      hidden: true
