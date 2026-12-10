@@ -55,9 +55,6 @@ mark_emblem_lizhi:
 mark_nutong:
   name: 怒瞳
   description: 恢复受到伤害10%的怒气
-mark_jihen:
-  name: 记恨
-  description: 造成伤害＜对手时暴击率提升35%
 mark_dihui:
   name: 诋毁
   description: 若主动换场则使上场精灵直接损失90体力值

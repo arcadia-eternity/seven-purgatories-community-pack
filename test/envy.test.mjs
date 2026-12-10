@@ -8,11 +8,11 @@ const skill = name => ns + 'skill_' + name
 const mark = name => ns + 'mark_' + name
 const has = (pet, id) => pet.marks.some(m => m.isActive && m.baseId === id)
 
-async function mirror(t, leftMoves, rightMoves, reserve) {
+async function mirror(t, leftMoves, rightMoves, rightReserve, leftReserve) {
   const s = await scenario(t, {
     left: 'pet_hanniba', right: 'pet_hanniba',
     leftMoves: leftMoves.map(skill), rightMoves: rightMoves.map(skill),
-    rightReserve: reserve, seed: 'hannibal',
+    leftReserve, rightReserve, seed: 'hannibal',
   })
   const events = []
   s.a.activePet.currentHp = s.b.activePet.currentHp = 5000000
@@ -22,7 +22,7 @@ async function mirror(t, leftMoves, rightMoves, reserve) {
   async function round(left, right) {
     events.length = 0
     for (const player of [s.a, s.b]) player.currentRage = 100
-    await s.round(left && skill(left), right === 'switch' ? 'switch' : right && skill(right))
+    await s.round(left === 'switch' ? left : left && skill(left), right === 'switch' ? right : right && skill(right))
     return [...events]
   }
   return { ...s, round }
@@ -31,7 +31,7 @@ async function mirror(t, leftMoves, rightMoves, reserve) {
 test('记恨在回合末比较双方伤害 只为满足条件的下一回合增加暴击率', async t => {
   const { a, b, round } = await mirror(t, ['jihen', 'ansha'], ['ansha'])
   const opening = await round('jihen', 'ansha')
-  assert.ok(has(a.activePet, mark('jihen')))
+  assert.equal(has(a.activePet, mark('jihen')), false)
   const sent = opening.find(e => e.target === b.activePet.id)
   const received = opening.find(e => e.target === a.activePet.id)
   assert.ok(sent && received && received.damage > sent.damage)
@@ -39,6 +39,28 @@ test('记恨在回合末比较双方伤害 只为满足条件的下一回合增�
   assert.equal((await round('ansha'))[0].isCrit, true)
   b.activePet.currentHp = 5000000
   assert.equal((await round('ansha'))[0].isCrit, false)
+})
+
+test('记恨命中后只激活使用者的技能实例 换下后重置', async t => {
+  const { a, b, round } = await mirror(t, ['jihen', 'ansha'], ['jihen', 'ansha'], undefined, 'pet_hanni')
+  const owner = a.activePet
+  const rival = b.activePet
+  const hitOn = (events, pet) => events.find(event => event.target === pet.id)
+
+  owner.skills[0].accuracy = 0
+  await round('jihen', 'ansha')
+  assert.equal(hitOn(await round('ansha'), rival)?.isCrit, false)
+
+  owner.skills[0].accuracy = 100
+  await round('jihen', 'ansha')
+  assert.equal(hitOn(await round(undefined, 'ansha'), owner)?.isCrit, false)
+  assert.equal(hitOn(await round('ansha'), rival)?.isCrit, true)
+
+  await round('switch')
+  await round('switch')
+  assert.equal(a.activePet, owner)
+  await round(undefined, 'ansha')
+  assert.equal(hitOn(await round('ansha'), rival)?.isCrit, false)
 })
 
 test('嫉妒逐项比较五种能力 有高有低时不减伤 技能只清除物防强化', async t => {

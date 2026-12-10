@@ -22,12 +22,12 @@
   rage: 10
   accuracy: 95
   behaviors:
-    - useId: grant-grudge-on-hit
+    - useId: crit-after-taking-more-damage
       definitionId:
         $ref:
           projectId: seven-purgatories-community
           kind: behavior
-          id: grant-grudge-on-hit
+          id: crit-after-taking-more-damage
 - id: skill_heixi
   element: Shadow
   category: Physical

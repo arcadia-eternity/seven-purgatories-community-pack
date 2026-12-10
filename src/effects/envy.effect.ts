@@ -10,21 +10,19 @@ function mark(content: EffectModuleContext, name: string, base = false): BaseMar
   return prototype
 }
 
-@effect({ id: 'grant-grudge-on-hit', sourceKind: 'skill' })
-export class GrantGrudge {
-  @on(T.OnHit)
-  static apply(ctx: Frame<T.OnHit>, content: EffectModuleContext) {
-    if (conditions.selfUsesSkill(ctx)) ops.addMark(mark(content, 'mark_jihen'))(ctx, [ctx.parent.pet])
-  }
-}
-
+const grudgeActive = defineEffectState({ id: 'seven-purgatories-community:grudge-active', type: 'boolean', default: false })
 const grudgeRound = defineEffectState({ id: 'seven-purgatories-community:grudge-critical-round', type: 'number', default: -1 })
 
-@effect({ id: 'crit-after-taking-more-damage', sourceKind: 'petMark' })
+@effect({ id: 'crit-after-taking-more-damage', sourceKind: 'skill' })
 export class GrudgeCritical {
+  @on(T.OnHit)
+  static activate(ctx: Frame<T.OnHit>) {
+    if (conditions.selfUsesSkill(ctx)) ctx.ops.setEffectState(grudgeActive, true)
+  }
+
   @on(T.TurnEnd)
   static compare(ctx: Frame<T.TurnEnd>) {
-    if (!conditions.ownerIsActive(ctx)) return
+    if (!conditions.ownerIsActive(ctx) || !ctx.getEffectState(grudgeActive)) return
     const owner = ctx.read(targets.ownerPet.first())
     const rival = ctx.read(targets.opponentActive.first())
     let ownDamage = 0
@@ -43,6 +41,13 @@ export class GrudgeCritical {
   static raiseCritical(ctx: Frame<T.AfterUseSkillCheck>) {
     if (conditions.ownerUsesSkill(ctx) && ctx.parent.battle.currentTurn === ctx.getEffectState(grudgeRound))
       ops.addCritRate(35)(ctx, [ctx.parent])
+  }
+
+  @on(T.OnSwitchOut)
+  static reset(ctx: Frame<T.OnSwitchOut>) {
+    if (ctx.parent.switchOutPet !== ctx.read(targets.ownerPet.first())) return
+    ctx.ops.setEffectState(grudgeActive, false)
+    ctx.ops.setEffectState(grudgeRound, grudgeRound.default)
   }
 }
 

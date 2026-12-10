@@ -246,7 +246,7 @@ skill_anling:
   description: <buff>强化自身物攻1级</buff>
 skill_jihen:
   name: 记恨
-  description: 使自身获得<mark>seven-purgatories-community:mark_jihen</mark>
+  description: 命中后在场期间 若本回合造成的伤害低于对手 则下回合暴击率提升35个百分点
 skill_heixi:
   name: 黑袭
   description: 未暴击时增加45点威力

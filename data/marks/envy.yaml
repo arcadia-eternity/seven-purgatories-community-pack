@@ -1,13 +1,3 @@
-- id: mark_jihen
-  config:
-    persistent: true
-  behaviors:
-    - useId: crit-after-taking-more-damage
-      definitionId:
-        $ref:
-          projectId: seven-purgatories-community
-          kind: behavior
-          id: crit-after-taking-more-damage
 - id: mark_dihui
   config:
     persistent: true

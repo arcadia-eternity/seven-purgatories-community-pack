@@ -117,11 +117,6 @@
     kind: marks
     id: mark_nutong
   icon: mark-icon-3589
-- id: mark_jihen
-  target:
-    kind: marks
-    id: mark_jihen
-  icon: mark-icon-3607
 - id: mark_dihui
   target:
     kind: marks

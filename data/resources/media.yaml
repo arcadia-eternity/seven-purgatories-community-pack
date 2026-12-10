@@ -390,10 +390,6 @@
   kind: image
   source: https://seer2-resource.yuuinih.com/png/markImage/3589.png
   sha256: 25b56dafec57b1c3cf9bc9584657c5524c2cbe525515e66b120132da29277494
-- id: mark-icon-3607
-  kind: image
-  source: https://seer2-resource.yuuinih.com/png/markImage/3607.png
-  sha256: d69f39fbbf569c9d193b18f3d2b1f5cec91f1d94c22c99d4912bb2379e3ba7b9
 - id: mark-icon-3608
   kind: image
   source: https://seer2-resource.yuuinih.com/png/markImage/3608.png
