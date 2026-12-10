@@ -1,0 +1,5810 @@
+{
+  "data": {
+    "species": [
+      {
+        "id": "pet_aier",
+        "num": 332,
+        "element": "Psychic",
+        "baseStats": {
+          "hp": 80,
+          "atk": 115,
+          "def": 112,
+          "spa": 121,
+          "spd": 112,
+          "spe": 105
+        },
+        "heightRange": [
+          20,
+          25
+        ],
+        "weightRange": [
+          4,
+          9
+        ],
+        "genderRatio": [
+          0,
+          10
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_nushi"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_lizhi"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_zhuangji"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_nuqi"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_fenkai"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_nutong"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_fennuxuantie"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_aiersasi",
+        "num": 334,
+        "element": "Psychic",
+        "baseStats": {
+          "hp": 180,
+          "atk": 165,
+          "def": 162,
+          "spa": 181,
+          "spd": 172,
+          "spe": 155
+        },
+        "heightRange": [
+          97,
+          102
+        ],
+        "weightRange": [
+          35,
+          40
+        ],
+        "genderRatio": [
+          0,
+          10
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_nushi"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_lizhi"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_zhuangji"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_nuqi"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_fenkai"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_nutong"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_fennuxuantie"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_fennuxingchui"
+              }
+            },
+            "level": 26,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_nuqimingyan"
+              }
+            },
+            "level": 31,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_fennucishi"
+              }
+            },
+            "level": 36,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_nujiafangyu"
+              }
+            },
+            "level": 41,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_kuangbaofeixing"
+              }
+            },
+            "level": 46,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_kuangbaoshouchui"
+              }
+            },
+            "level": 51,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_quansuo"
+              }
+            },
+            "level": 56,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_nubukee"
+              }
+            },
+            "level": 60,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_baonuxuantie"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_xuanzhuanlianchui"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_shiqulizhi"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_baonuxingchui"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          }
+        ]
+      },
+      {
+        "id": "pet_aiersi",
+        "num": 333,
+        "element": "Psychic",
+        "baseStats": {
+          "hp": 120,
+          "atk": 130,
+          "def": 137,
+          "spa": 151,
+          "spd": 142,
+          "spe": 130
+        },
+        "heightRange": [
+          70,
+          75
+        ],
+        "weightRange": [
+          14,
+          19
+        ],
+        "genderRatio": [
+          0,
+          10
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_nushi"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_lizhi"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_zhuangji"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_nuqi"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_fenkai"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_nutong"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_fennuxuantie"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_fennuxingchui"
+              }
+            },
+            "level": 26,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_nuqimingyan"
+              }
+            },
+            "level": 31,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_fennucishi"
+              }
+            },
+            "level": 36,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_nujiafangyu"
+              }
+            },
+            "level": 41,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_buli",
+        "num": 323,
+        "element": "Psychic",
+        "baseStats": {
+          "hp": 84,
+          "atk": 120,
+          "def": 110,
+          "spa": 114,
+          "spd": 110,
+          "spe": 114
+        },
+        "heightRange": [
+          28,
+          33
+        ],
+        "weightRange": [
+          4,
+          9
+        ],
+        "genderRatio": [
+          10,
+          0
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_baoshi"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_tanshi"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_zhuangji"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_ziguang"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_eshi"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_shihun"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_rougou"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_bulimi",
+        "num": 324,
+        "element": "Psychic",
+        "baseStats": {
+          "hp": 124,
+          "atk": 150,
+          "def": 140,
+          "spa": 139,
+          "spd": 135,
+          "spe": 134
+        },
+        "heightRange": [
+          68,
+          73
+        ],
+        "weightRange": [
+          21,
+          26
+        ],
+        "genderRatio": [
+          10,
+          0
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_baoshi"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_tanshi"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_zhuangji"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_ziguang"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_eshi"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_shihun"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_rougou"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_fulan"
+              }
+            },
+            "level": 26,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_aoshi"
+              }
+            },
+            "level": 31,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_mangshi"
+              }
+            },
+            "level": 36,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_nieyao"
+              }
+            },
+            "level": 41,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_bulimiya",
+        "num": 325,
+        "element": "Psychic",
+        "baseStats": {
+          "hp": 184,
+          "atk": 180,
+          "def": 170,
+          "spa": 164,
+          "spd": 160,
+          "spe": 154
+        },
+        "heightRange": [
+          105,
+          110
+        ],
+        "weightRange": [
+          58,
+          63
+        ],
+        "genderRatio": [
+          10,
+          0
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_baoshi"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_tanshi"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_zhuangji"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_ziguang"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_eshi"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_shihun"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_rougou"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_fulan"
+              }
+            },
+            "level": 26,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_aoshi"
+              }
+            },
+            "level": 31,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_mangshi"
+              }
+            },
+            "level": 36,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_nieyao"
+              }
+            },
+            "level": 41,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_baoshi"
+              }
+            },
+            "level": 46,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_hanchanzhishi"
+              }
+            },
+            "level": 51,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_wangshi"
+              }
+            },
+            "level": 56,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_haoshixukong"
+              }
+            },
+            "level": 60,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_shixiongzhen"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_jieshi"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_xushi"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_dashiyan"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          }
+        ]
+      },
+      {
+        "id": "pet_hanni",
+        "num": 335,
+        "element": "Shadow",
+        "baseStats": {
+          "hp": 80,
+          "atk": 119,
+          "def": 111,
+          "spa": 110,
+          "spd": 111,
+          "spe": 123
+        },
+        "heightRange": [
+          20,
+          25
+        ],
+        "weightRange": [
+          4,
+          9
+        ],
+        "genderRatio": [
+          0,
+          10
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_jidu"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_yinan"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_zhuangji"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_heiji"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_anling"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_jihen"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_heixi"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_hanniba",
+        "num": 337,
+        "element": "Shadow",
+        "baseStats": {
+          "hp": 181,
+          "atk": 179,
+          "def": 171,
+          "spa": 160,
+          "spd": 161,
+          "spe": 163
+        },
+        "heightRange": [
+          97,
+          102
+        ],
+        "weightRange": [
+          35,
+          40
+        ],
+        "genderRatio": [
+          0,
+          10
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_jidu"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_yinan"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_zhuangji"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_heiji"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_anling"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_jihen"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_heixi"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_shunxi"
+              }
+            },
+            "level": 26,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_dihui"
+              }
+            },
+            "level": 31,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_jidu"
+              }
+            },
+            "level": 36,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_jinzhang"
+              }
+            },
+            "level": 41,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_yemu"
+              }
+            },
+            "level": 46,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_tonghen"
+              }
+            },
+            "level": 51,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_jipo"
+              }
+            },
+            "level": 56,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_henzhirugu"
+              }
+            },
+            "level": 60,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_ansha"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_guili"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_chaoyue"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yayi"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          }
+        ]
+      },
+      {
+        "id": "pet_hannisi",
+        "num": 336,
+        "element": "Shadow",
+        "baseStats": {
+          "hp": 121,
+          "atk": 149,
+          "def": 141,
+          "spa": 135,
+          "spd": 136,
+          "spe": 143
+        },
+        "heightRange": [
+          70,
+          75
+        ],
+        "weightRange": [
+          14,
+          19
+        ],
+        "genderRatio": [
+          0,
+          10
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_jidu"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_yinan"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_zhuangji"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_heiji"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_anling"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_jihen"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_heixi"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_shunxi"
+              }
+            },
+            "level": 26,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_dihui"
+              }
+            },
+            "level": 31,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_jidu"
+              }
+            },
+            "level": 36,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_jinzhang"
+              }
+            },
+            "level": 41,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_lili",
+        "num": 326,
+        "element": "Shadow",
+        "baseStats": {
+          "hp": 79,
+          "atk": 116,
+          "def": 108,
+          "spa": 114,
+          "spd": 109,
+          "spe": 110
+        },
+        "heightRange": [
+          20,
+          25
+        ],
+        "weightRange": [
+          4,
+          9
+        ],
+        "genderRatio": [
+          10,
+          0
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_xuwu"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_qiyue"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_lizhua"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_moguang"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_mohua"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_moguiqiyue"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_emozhizhao"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_lita",
+        "num": 327,
+        "element": "Shadow",
+        "baseStats": {
+          "hp": 119,
+          "atk": 141,
+          "def": 133,
+          "spa": 150,
+          "spd": 139,
+          "spe": 135
+        },
+        "heightRange": [
+          70,
+          75
+        ],
+        "weightRange": [
+          14,
+          19
+        ],
+        "genderRatio": [
+          10,
+          0
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_xuwu"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_qiyue"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_lizhua"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_moguang"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_mohua"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_moguiqiyue"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_emozhizhao"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_anyingchongji"
+              }
+            },
+            "level": 26,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_moyan"
+              }
+            },
+            "level": 31,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_kutong"
+              }
+            },
+            "level": 36,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yizhiduoqu"
+              }
+            },
+            "level": 41,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_moli",
+        "num": 321,
+        "element": "Shadow",
+        "baseStats": {
+          "hp": 120,
+          "atk": 148,
+          "def": 133,
+          "spa": 143,
+          "spd": 138,
+          "spe": 135
+        },
+        "heightRange": [
+          75,
+          80
+        ],
+        "weightRange": [
+          20,
+          25
+        ],
+        "genderRatio": [
+          10,
+          0
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_yingmo"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_yingzi"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_zhuangji"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_yingxi"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yinghua"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yingziboduo"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yingzhichu"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yinghuanrao"
+              }
+            },
+            "level": 26,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yingzhijingu"
+              }
+            },
+            "level": 31,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yingzitishen"
+              }
+            },
+            "level": 36,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yingzimofang"
+              }
+            },
+            "level": 41,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_moliya",
+        "num": 322,
+        "element": "Shadow",
+        "baseStats": {
+          "hp": 180,
+          "atk": 178,
+          "def": 158,
+          "spa": 168,
+          "spd": 168,
+          "spe": 160
+        },
+        "heightRange": [
+          120,
+          125
+        ],
+        "weightRange": [
+          60,
+          66
+        ],
+        "genderRatio": [
+          10,
+          0
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_yingmo"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_yingzi"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_zhuangji"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_yingxi"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yinghua"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yingziboduo"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yingzhichu"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yinghuanrao"
+              }
+            },
+            "level": 26,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yingzhijingu"
+              }
+            },
+            "level": 31,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yingzitishen"
+              }
+            },
+            "level": 36,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yingzimofang"
+              }
+            },
+            "level": 41,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_heiren"
+              }
+            },
+            "level": 46,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_feisanbianfu"
+              }
+            },
+            "level": 51,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_jiaodaoying"
+              }
+            },
+            "level": 56,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yingfashi"
+              }
+            },
+            "level": 60,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_juying"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_xixuebianfu"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yingzhiheiqiang"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yingmodenixi"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          }
+        ]
+      },
+      {
+        "id": "pet_momo",
+        "num": 320,
+        "element": "Shadow",
+        "baseStats": {
+          "hp": 80,
+          "atk": 118,
+          "def": 108,
+          "spa": 118,
+          "spd": 108,
+          "spe": 110
+        },
+        "heightRange": [
+          33,
+          38
+        ],
+        "weightRange": [
+          8,
+          12
+        ],
+        "genderRatio": [
+          10,
+          0
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_yingmo"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_yingzi"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_zhuangji"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_yingxi"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yinghua"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yingziboduo"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yingzhichu"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_taina",
+        "num": 329,
+        "element": "Shadow",
+        "baseStats": {
+          "hp": 80,
+          "atk": 116,
+          "def": 112,
+          "spa": 119,
+          "spd": 112,
+          "spe": 123
+        },
+        "heightRange": [
+          20,
+          25
+        ],
+        "weightRange": [
+          4,
+          9
+        ],
+        "genderRatio": [
+          10,
+          0
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_duoluo"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_kesi"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_zhuangji"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_longzhao"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_chihuan"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_wulizhiyan"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_jueqingdaji"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_tairuina",
+        "num": 330,
+        "element": "Shadow",
+        "baseStats": {
+          "hp": 120,
+          "atk": 141,
+          "def": 137,
+          "spa": 149,
+          "spd": 137,
+          "spe": 143
+        },
+        "heightRange": [
+          70,
+          75
+        ],
+        "weightRange": [
+          14,
+          19
+        ],
+        "genderRatio": [
+          10,
+          0
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_duoluo"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_kesi"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_zhuangji"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_longzhao"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_chihuan"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_wulizhiyan"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_jueqingdaji"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_mohuasiguang"
+              }
+            },
+            "level": 26,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_anzhijuexing"
+              }
+            },
+            "level": 31,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_mizhifengbao"
+              }
+            },
+            "level": 36,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yemushike"
+              }
+            },
+            "level": 41,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_tairuinasi",
+        "num": 331,
+        "element": "Shadow",
+        "baseStats": {
+          "hp": 180,
+          "atk": 166,
+          "def": 162,
+          "spa": 179,
+          "spd": 162,
+          "spe": 163
+        },
+        "heightRange": [
+          97,
+          102
+        ],
+        "weightRange": [
+          35,
+          40
+        ],
+        "genderRatio": [
+          10,
+          0
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_duoluo"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_kesi"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_zhuangji"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_longzhao"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_chihuan"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_wulizhiyan"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_jueqingdaji"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_mohuasiguang"
+              }
+            },
+            "level": 26,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_anzhijuexing"
+              }
+            },
+            "level": 31,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_mizhifengbao"
+              }
+            },
+            "level": 36,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yemushike"
+              }
+            },
+            "level": 41,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_anyingsilie"
+              }
+            },
+            "level": 46,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yingzhisinve"
+              }
+            },
+            "level": 51,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yingzhichuanji"
+              }
+            },
+            "level": 56,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_zuzhoufengbao"
+              }
+            },
+            "level": 60,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_anyingdoupeng"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_kongjumihuo"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_wulitunshi"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_xuruozhansha"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          }
+        ]
+      },
+      {
+        "id": "pet_yili",
+        "num": 338,
+        "element": "Shadow",
+        "baseStats": {
+          "hp": 82,
+          "atk": 110,
+          "def": 114,
+          "spa": 122,
+          "spd": 115,
+          "spe": 103
+        },
+        "heightRange": [
+          20,
+          25
+        ],
+        "weightRange": [
+          4,
+          9
+        ],
+        "genderRatio": [
+          0,
+          10
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_aoqi"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_kongbu"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_lizhua"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_moguang"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_guilian"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_liemoxueyin"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_jianqie"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_yilidan",
+        "num": 340,
+        "element": "Shadow",
+        "baseStats": {
+          "hp": 182,
+          "atk": 160,
+          "def": 164,
+          "spa": 182,
+          "spd": 165,
+          "spe": 163
+        },
+        "heightRange": [
+          97,
+          102
+        ],
+        "weightRange": [
+          35,
+          40
+        ],
+        "genderRatio": [
+          0,
+          10
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_aoqi"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_kongbu"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_lizhua"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_moguang"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_guilian"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_liemoxueyin"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_jianqie"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_xiqulinghun"
+              }
+            },
+            "level": 26,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_heiandanmu"
+              }
+            },
+            "level": 31,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_moyanchongji"
+              }
+            },
+            "level": 36,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yingyi"
+              }
+            },
+            "level": 41,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_shifangemo"
+              }
+            },
+            "level": 46,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_liemoshaying"
+              }
+            },
+            "level": 51,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_anyingjisheng"
+              }
+            },
+            "level": 56,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_emoshenpanri"
+              }
+            },
+            "level": 60,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_kongbuguanghuan"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_anyinglaolong"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_moji"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_shimo"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          }
+        ]
+      },
+      {
+        "id": "pet_yilipu",
+        "num": 339,
+        "element": "Shadow",
+        "baseStats": {
+          "hp": 122,
+          "atk": 135,
+          "def": 139,
+          "spa": 152,
+          "spd": 140,
+          "spe": 133
+        },
+        "heightRange": [
+          70,
+          75
+        ],
+        "weightRange": [
+          14,
+          19
+        ],
+        "genderRatio": [
+          0,
+          10
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_aoqi"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_kongbu"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_lizhua"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_moguang"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_guilian"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_liemoxueyin"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_jianqie"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_xiqulinghun"
+              }
+            },
+            "level": 26,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_heiandanmu"
+              }
+            },
+            "level": 31,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_moyanchongji"
+              }
+            },
+            "level": 36,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yingyi"
+              }
+            },
+            "level": 41,
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "pet_yilita",
+        "num": 328,
+        "element": "Shadow",
+        "baseStats": {
+          "hp": 179,
+          "atk": 166,
+          "def": 158,
+          "spa": 180,
+          "spd": 169,
+          "spe": 160
+        },
+        "heightRange": [
+          97,
+          102
+        ],
+        "weightRange": [
+          35,
+          40
+        ],
+        "genderRatio": [
+          10,
+          0
+        ],
+        "ability": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_ability_xuwu"
+            }
+          }
+        ],
+        "emblem": [
+          {
+            "$ref": {
+              "projectId": "seven-purgatories-community",
+              "kind": "mark",
+              "id": "mark_emblem_qiyue"
+            }
+          }
+        ],
+        "learnable_skills": [
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "base",
+                "kind": "skill",
+                "id": "skill_lizhua"
+              }
+            },
+            "level": 1,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_moguang"
+              }
+            },
+            "level": 5,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_mohua"
+              }
+            },
+            "level": 10,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_moguiqiyue"
+              }
+            },
+            "level": 16,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_emozhizhao"
+              }
+            },
+            "level": 21,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_anyingchongji"
+              }
+            },
+            "level": 26,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_moyan"
+              }
+            },
+            "level": 31,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_kutong"
+              }
+            },
+            "level": 36,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_yizhiduoqu"
+              }
+            },
+            "level": 41,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_heianlongzhao"
+              }
+            },
+            "level": 46,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_heianguanghuan"
+              }
+            },
+            "level": 51,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_moying"
+              }
+            },
+            "level": 56,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_huanmeiemengzhao"
+              }
+            },
+            "level": 60,
+            "hidden": false
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_anyingkutong"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_shengmingfenliu"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_xishengzhili"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          },
+          {
+            "skill_id": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "skill",
+                "id": "skill_shimoshengyan"
+              }
+            },
+            "level": 60,
+            "hidden": true
+          }
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "id": "skill_anling",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_atk_1_stage"
+        ]
+      },
+      {
+        "id": "skill_ansha",
+        "element": "Shadow",
+        "category": "Physical",
+        "power": 110,
+        "rage": 25,
+        "accuracy": 95,
+        "sureHit": true
+      },
+      {
+        "id": "skill_anyingchongji",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 85,
+        "rage": 15,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "add-40-power-with-contract",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "add-40-power-with-contract"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_anyingdoupeng",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 100,
+        "rage": 15,
+        "target": "self",
+        "effect": [
+          "effect_skill_add_mark_rouhua_50"
+        ]
+      },
+      {
+        "id": "skill_anyingjisheng",
+        "element": "Shadow",
+        "category": "Physical",
+        "power": 65,
+        "rage": 15,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "inflict-shadow-parasite",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "inflict-shadow-parasite"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_anyingkutong",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 95,
+        "target": "opponent",
+        "effect": [
+          "effect_skill_reduce_opponent_def_1_stage"
+        ],
+        "behaviors": [
+          {
+            "useId": "lower-special-attack-with-contract",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "lower-special-attack-with-contract"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_anyinglaolong",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 90,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "lower-target-speed-thirty-percent",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "lower-target-speed-thirty-percent"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_anyingsilie",
+        "element": "Shadow",
+        "category": "Physical",
+        "power": 85,
+        "accuracy": 95,
+        "rage": 20,
+        "behaviors": [
+          {
+            "useId": "inflict-strong-bleeding-except-on-normal",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "inflict-strong-bleeding-except-on-normal"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_anzhijuexing",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 95,
+        "rage": 15,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_spa_1_stage"
+        ],
+        "behaviors": [
+          {
+            "useId": "raise-attack-if-opponent-weakened",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "raise-attack-if-opponent-weakened"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_aoshi",
+        "element": "Normal",
+        "category": "Status",
+        "power": 0,
+        "rage": 15,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_add_mark_mianyiyichang"
+        ]
+      },
+      {
+        "id": "skill_baonuxingchui",
+        "element": "Psychic",
+        "category": "Special",
+        "power": 40,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "add-current-rage-as-power",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "add-current-rage-as-power"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_baonuxuantie",
+        "element": "Psychic",
+        "category": "Special",
+        "power": 90,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "gain-half-current-rage-crit-with-wrathful-gaze",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "gain-half-current-rage-crit-with-wrathful-gaze"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_baoshi",
+        "element": "Psychic",
+        "category": "Physical",
+        "power": 100,
+        "rage": 25,
+        "accuracy": 95,
+        "tags": [
+          "food"
+        ],
+        "behaviors": [
+          {
+            "useId": "apply-vulnerability-on-hit-below-100",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "apply-vulnerability-on-hit-below-100"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_chaoyue",
+        "element": "Shadow",
+        "category": "Physical",
+        "power": 100,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "heal-defeated-target-pre-hit-hp",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "heal-defeated-target-pre-hit-hp"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_chihuan",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 100,
+        "rage": 10,
+        "target": "opponent",
+        "effect": [
+          "effect_skill_reduce_opponent_spe_1_stage"
+        ]
+      },
+      {
+        "id": "skill_dashiyan",
+        "element": "Psychic",
+        "category": "Physical",
+        "power": 115,
+        "rage": 35,
+        "accuracy": 100,
+        "sureHit": true,
+        "tags": [
+          "food"
+        ],
+        "behaviors": [
+          {
+            "useId": "clear-one-boost-and-gain-one-stage-at-50-percent",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "clear-one-boost-and-gain-one-stage-at-50-percent"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_dihui",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 80,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "inflict-slander-on-hit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "inflict-slander-on-hit"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_emoshenpanri",
+        "element": "Shadow",
+        "category": "Climax",
+        "power": 170,
+        "rage": 100,
+        "accuracy": 100,
+        "sureHit": true,
+        "effect": [
+          "effect_skill_set_field_yemu"
+        ],
+        "behaviors": [
+          {
+            "useId": "fear-ten-percent-plus-emblem",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "fear-ten-percent-plus-emblem"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_emozhizhao",
+        "element": "Shadow",
+        "category": "Physical",
+        "power": 75,
+        "rage": 15,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "inflict-strong-bleeding-with-contract",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "inflict-strong-bleeding-with-contract"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_eshi",
+        "element": "Normal",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "target": "self",
+        "tags": [
+          "food"
+        ],
+        "effect": [
+          "effect_skill_raise_atk_1_stage"
+        ]
+      },
+      {
+        "id": "skill_feisanbianfu",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 40,
+        "rage": 20,
+        "accuracy": 95,
+        "multihit": [
+          2,
+          3
+        ],
+        "behaviors": [
+          {
+            "useId": "gain-one-shadow-on-two-strikes",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "gain-one-shadow-on-two-strikes"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_fenkai",
+        "element": "Psychic",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_spa_1_stage"
+        ]
+      },
+      {
+        "id": "skill_fennucishi",
+        "element": "Psychic",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "target": "opponent",
+        "behaviors": [
+          {
+            "useId": "drain-20-rage-and-heal-quarter-if-target-has-40",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "drain-20-rage-and-heal-quarter-if-target-has-40"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_fennuxingchui",
+        "element": "Psychic",
+        "category": "Physical",
+        "power": 85,
+        "rage": 15,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "add-current-rage-as-fixed-damage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "add-current-rage-as-fixed-damage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_fennuxuantie",
+        "element": "Psychic",
+        "category": "Special",
+        "power": 75,
+        "rage": 15,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "add-half-current-rage-as-power",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "add-half-current-rage-as-power"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_fulan",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 80,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "pay-50-hp-for-100-damage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "pay-50-hp-for-100-damage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_guili",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_def_and_spd_1_stage"
+        ]
+      },
+      {
+        "id": "skill_guilian",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_spa_1_stage"
+        ]
+      },
+      {
+        "id": "skill_hanchanzhishi",
+        "element": "Psychic",
+        "category": "Status",
+        "power": 0,
+        "rage": 15,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "fear-at-35-percent-or-lower-defense",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "fear-at-35-percent-or-lower-defense"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_haoshixukong",
+        "element": "Psychic",
+        "category": "Climax",
+        "power": 170,
+        "rage": 100,
+        "accuracy": 100,
+        "sureHit": true,
+        "behaviors": [
+          {
+            "useId": "add-nine-percent-max-hp-damage-capped-at-115",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "add-nine-percent-max-hp-damage-capped-at-115"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_heiandanmu",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 45,
+        "rage": 25,
+        "accuracy": 95,
+        "multihit": [
+          2,
+          3
+        ]
+      },
+      {
+        "id": "skill_heianguanghuan",
+        "element": "Normal",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_spe_1_stage"
+        ],
+        "behaviors": [
+          {
+            "useId": "recover-20-rage-with-contract",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "recover-20-rage-with-contract"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_heianlongzhao",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 100,
+        "rage": 20,
+        "accuracy": 100,
+        "sureHit": true
+      },
+      {
+        "id": "skill_heiji",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 60,
+        "rage": 5,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_spe_1_stage_5_percent"
+        ]
+      },
+      {
+        "id": "skill_heiren",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 80,
+        "rage": 15,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "spend-shadow-for-50-power",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "spend-shadow-for-50-power"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_heixi",
+        "element": "Shadow",
+        "category": "Physical",
+        "power": 75,
+        "rage": 15,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "add-45-power-unless-critical",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "add-45-power-unless-critical"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_henzhirugu",
+        "element": "Shadow",
+        "category": "Climax",
+        "power": 165,
+        "rage": 100,
+        "accuracy": 100,
+        "sureHit": true,
+        "behaviors": [
+          {
+            "useId": "inflict-30-bleeding-unless-critical",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "inflict-30-bleeding-unless-critical"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_huanmeiemengzhao",
+        "element": "Shadow",
+        "category": "Climax",
+        "power": 170,
+        "rage": 100,
+        "accuracy": 100,
+        "sureHit": true,
+        "effect": [
+          "effect_skill_add_mark_meihuo_5_percent"
+        ]
+      },
+      {
+        "id": "skill_jianqie",
+        "element": "Normal",
+        "category": "Special",
+        "power": 75,
+        "rage": 15,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "boost-damage-half-against-sealed-target",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "boost-damage-half-against-sealed-target"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_jiaodaoying",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "rage": 15,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_atk_1_stage"
+        ],
+        "behaviors": [
+          {
+            "useId": "gain-one-shadow-20-percent",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "gain-one-shadow-20-percent"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_jidu",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 75,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "clear-target-positive-defense-stage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "clear-target-positive-defense-stage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_jieshi",
+        "element": "Normal",
+        "category": "Status",
+        "power": 0,
+        "rage": 15,
+        "accuracy": 100,
+        "target": "self",
+        "tags": [
+          "food"
+        ],
+        "effect": [
+          "effect_skill_raise_atk_1_stage"
+        ],
+        "behaviors": [
+          {
+            "useId": "raise-defense-at-50-percent",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "raise-defense-at-50-percent"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_jihen",
+        "element": "Shadow",
+        "category": "Physical",
+        "power": 70,
+        "rage": 10,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "crit-after-taking-more-damage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "crit-after-taking-more-damage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_jinzhang",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_spe_1_stage"
+        ]
+      },
+      {
+        "id": "skill_jipo",
+        "element": "Shadow",
+        "category": "Physical",
+        "power": 55,
+        "rage": 15,
+        "accuracy": 95,
+        "priority": 1
+      },
+      {
+        "id": "skill_jueqingdaji",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 80,
+        "accuracy": 95,
+        "rage": 20,
+        "behaviors": [
+          {
+            "useId": "add-40-power-against-weakened-target",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "add-40-power-against-weakened-target"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_juying",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "target": "self",
+        "behaviors": [
+          {
+            "useId": "gain-one-to-three-shadows",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "gain-one-to-three-shadows"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_kongbuguanghuan",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 90,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "gain-thirty-power-with-fewer-boosts",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "gain-thirty-power-with-fewer-boosts"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_kongjumihuo",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 95,
+        "rage": 20,
+        "target": "opponent",
+        "behaviors": [
+          {
+            "useId": "inflict-fear-prelude",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "inflict-fear-prelude"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_kuangbaofeixing",
+        "element": "Psychic",
+        "category": "Special",
+        "power": 55,
+        "rage": 15,
+        "accuracy": 95,
+        "priority": 1
+      },
+      {
+        "id": "skill_kuangbaoshouchui",
+        "element": "Normal",
+        "category": "Special",
+        "power": 100,
+        "rage": 20,
+        "accuracy": 100,
+        "sureHit": true
+      },
+      {
+        "id": "skill_kutong",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 95,
+        "target": "opponent",
+        "effect": [
+          "effect_skill_reduce_opponent_atk_1_stage"
+        ]
+      },
+      {
+        "id": "skill_liemoshaying",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 55,
+        "rage": 15,
+        "accuracy": 95,
+        "priority": 1,
+        "behaviors": [
+          {
+            "useId": "sure-hit-against-sealed-target",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "sure-hit-against-sealed-target"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_liemoxueyin",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 70,
+        "rage": 10,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "inflict-demon-hunting-seal",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "inflict-demon-hunting-seal"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_longzhao",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 60,
+        "accuracy": 95,
+        "rage": 5,
+        "effect": [
+          "effect_skill_reduce_opponent_spd_1_stage_5_percent"
+        ]
+      },
+      {
+        "id": "skill_mangshi",
+        "element": "Psychic",
+        "category": "Physical",
+        "power": 90,
+        "rage": 20,
+        "accuracy": 95,
+        "tags": [
+          "food"
+        ],
+        "behaviors": [
+          {
+            "useId": "heal-quarter-max-hp-on-knockout",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "heal-quarter-max-hp-on-knockout"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_mizhifengbao",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 95,
+        "rage": 20,
+        "target": "opponent",
+        "behaviors": [
+          {
+            "useId": "lower-two-distinct-target-stats",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "lower-two-distinct-target-stats"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_moguang",
+        "element": "Normal",
+        "category": "Special",
+        "power": 60,
+        "rage": 5,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_spa_1_stage_5_percent"
+        ]
+      },
+      {
+        "id": "skill_moguiqiyue",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 65,
+        "rage": 10,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "gain-devil-contract",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "gain-devil-contract"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_mohua",
+        "element": "Normal",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_spa_1_stage"
+        ]
+      },
+      {
+        "id": "skill_mohuasiguang",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 90,
+        "accuracy": 95,
+        "rage": 20,
+        "behaviors": [
+          {
+            "useId": "add-30-direct-damage-against-weakened-target",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "add-30-direct-damage-against-weakened-target"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_moji",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "target": "opponent",
+        "behaviors": [
+          {
+            "useId": "inflict-demonic-sacrifice",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "inflict-demonic-sacrifice"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_moyan",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "rage": 25,
+        "accuracy": 95,
+        "target": "opponent",
+        "effect": [
+          "effect_skill_add_mark_opponent_zuzhou_on_hit"
+        ]
+      },
+      {
+        "id": "skill_moyanchongji",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 95,
+        "rage": 25,
+        "accuracy": 95,
+        "ignoreOpponentStageStrategy": "positive"
+      },
+      {
+        "id": "skill_moying",
+        "element": "Shadow",
+        "category": "Physical",
+        "power": 85,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "gain-priority-with-contract",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "gain-priority-with-contract"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_nieyao",
+        "element": "Psychic",
+        "category": "Special",
+        "power": 90,
+        "rage": 20,
+        "accuracy": 95,
+        "sureHit": true
+      },
+      {
+        "id": "skill_nubukee",
+        "element": "Psychic",
+        "category": "Climax",
+        "power": 165,
+        "rage": 100,
+        "accuracy": 100,
+        "sureHit": true,
+        "behaviors": [
+          {
+            "useId": "gain-35-rage-half-chance",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "gain-35-rage-half-chance"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_nujiafangyu",
+        "element": "Psychic",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_spd_1_stage"
+        ]
+      },
+      {
+        "id": "skill_nuqi",
+        "element": "Psychic",
+        "category": "Special",
+        "power": 60,
+        "rage": 5,
+        "accuracy": 100,
+        "effect": [
+          "effect_skill_reduce_opponent_spd_1_stage_5_percent"
+        ]
+      },
+      {
+        "id": "skill_nuqimingyan",
+        "element": "Psychic",
+        "category": "Special",
+        "power": 85,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "gain-quarter-damage-as-rage-with-wrathful-gaze",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "gain-quarter-damage-as-rage-with-wrathful-gaze"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_nutong",
+        "element": "Psychic",
+        "category": "Special",
+        "power": 70,
+        "rage": 15,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "grant-wrathful-gaze",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "grant-wrathful-gaze"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_quansuo",
+        "element": "Psychic",
+        "category": "Status",
+        "power": 0,
+        "rage": 20,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_def_1_stage"
+        ],
+        "behaviors": [
+          {
+            "useId": "raise-special-defense-with-wrathful-gaze",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "raise-special-defense-with-wrathful-gaze"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_rougou",
+        "element": "Psychic",
+        "category": "Physical",
+        "power": 70,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "fear-after-three-consecutive-attempts",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "fear-after-three-consecutive-attempts"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shengmingfenliu",
+        "element": "Normal",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "target": "self",
+        "behaviors": [
+          {
+            "useId": "convert-remaining-rage-to-hp",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "convert-remaining-rage-to-hp"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shifangemo",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "rage": 15,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_set_field_yemu"
+        ]
+      },
+      {
+        "id": "skill_shihun",
+        "element": "Psychic",
+        "category": "Special",
+        "power": 75,
+        "rage": 15,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "add-thirteen-percent-max-hp-damage-capped-at-115",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "add-thirteen-percent-max-hp-damage-capped-at-115"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shimo",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 90,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "boost-random-stat-on-direct-defeat",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "boost-random-stat-on-direct-defeat"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shimoshengyan",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 100,
+        "rage": 40,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "consume-contract-for-critical",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "consume-contract-for-critical"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shiqulizhi",
+        "element": "Psychic",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "target": "self",
+        "behaviors": [
+          {
+            "useId": "spend-defensive-boosts-to-fill-rage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "spend-defensive-boosts-to-fill-rage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shixiongzhen",
+        "element": "Psychic",
+        "category": "Status",
+        "power": 0,
+        "rage": 15,
+        "accuracy": 100,
+        "target": "self",
+        "tags": [
+          "food"
+        ],
+        "behaviors": [
+          {
+            "useId": "grant-rage-on-cast-mark",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "grant-rage-on-cast-mark"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_shunxi",
+        "element": "Shadow",
+        "category": "Physical",
+        "power": 85,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "heal-half-hp-loss-unless-critical",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "heal-half-hp-loss-unless-critical"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_tonghen",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 105,
+        "rage": 25,
+        "accuracy": 95,
+        "effect": [
+          "effect_skill_reduce_opponent_def_1_stage_10_percent"
+        ]
+      },
+      {
+        "id": "skill_wangshi",
+        "element": "Psychic",
+        "category": "Physical",
+        "power": 75,
+        "rage": 15,
+        "accuracy": 95,
+        "tags": [
+          "food"
+        ],
+        "behaviors": [
+          {
+            "useId": "add-50-power-after-opponent-acts",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "add-50-power-after-opponent-acts"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_wulitunshi",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 100,
+        "rage": 20,
+        "target": "opponent",
+        "effect": [
+          "effect_skill_reduce_opponent_atk_1_stage",
+          "effect_skill_reduce_opponent_spa_1_stage"
+        ]
+      },
+      {
+        "id": "skill_wulizhiyan",
+        "element": "Shadow",
+        "category": "Physical",
+        "power": 65,
+        "accuracy": 95,
+        "rage": 10,
+        "effect": [
+          "effect_skill_reduce_one_random_target_stat_stage"
+        ]
+      },
+      {
+        "id": "skill_xiqulinghun",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 85,
+        "rage": 20,
+        "accuracy": 95
+      },
+      {
+        "id": "skill_xishengzhili",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 100,
+        "rage": 30,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "pay-50-hp-for-50-power-with-contract",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "pay-50-hp-for-50-power-with-contract"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_xixuebianfu",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 95,
+        "rage": 25,
+        "accuracy": 95,
+        "effect": [
+          "effect_skill_heal_50_percent_damage_dealt"
+        ]
+      },
+      {
+        "id": "skill_xuanzhuanlianchui",
+        "element": "Psychic",
+        "category": "Special",
+        "power": 70,
+        "rage": 25,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "extra-strike-at-rage-chance-with-wrathful-gaze",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "extra-strike-at-rage-chance-with-wrathful-gaze"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_xuruozhansha",
+        "element": "Normal",
+        "category": "Special",
+        "power": 100,
+        "accuracy": 95,
+        "rage": 20,
+        "behaviors": [
+          {
+            "useId": "double-power-at-five-target-weakening-stages",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "double-power-at-five-target-weakening-stages"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_xushi",
+        "element": "Psychic",
+        "category": "Physical",
+        "power": 100,
+        "rage": 20,
+        "accuracy": 95,
+        "tags": [
+          "food"
+        ],
+        "effect": [
+          "effect_skill_reduce_opponent_rage_20"
+        ]
+      },
+      {
+        "id": "skill_yayi",
+        "element": "Shadow",
+        "category": "Physical",
+        "power": 30,
+        "rage": 35,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "hit-once-per-living-opponent",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "hit-once-per-living-opponent"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_yemushike",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 100,
+        "rage": 20,
+        "target": "self",
+        "effect": [
+          "effect_skill_set_field_yemu"
+        ]
+      },
+      {
+        "id": "skill_yingfashi",
+        "element": "Shadow",
+        "category": "Climax",
+        "power": 170,
+        "rage": 100,
+        "accuracy": 100,
+        "sureHit": true,
+        "effect": [
+          "effect_skill_reduce_opponent_def_1_stage"
+        ],
+        "behaviors": [
+          {
+            "useId": "gain-one-shadow-20-percent",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "gain-one-shadow-20-percent"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_yinghua",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_spe_1_stage"
+        ]
+      },
+      {
+        "id": "skill_yinghuanrao",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "rage": 15,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_spd_1_stage"
+        ],
+        "behaviors": [
+          {
+            "useId": "gain-one-shadow-20-percent",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "gain-one-shadow-20-percent"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_yingmodenixi",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 100,
+        "rage": 30,
+        "accuracy": 100,
+        "behaviors": [
+          {
+            "useId": "spend-six-shadows-for-quadruple-power-and-sure-hit",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "spend-six-shadows-for-quadruple-power-and-sure-hit"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_yingyi",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 100,
+        "target": "self",
+        "effect": [
+          "effect_skill_raise_spe_1_stage"
+        ]
+      },
+      {
+        "id": "skill_yingzhichu",
+        "element": "Shadow",
+        "category": "Physical",
+        "power": 85,
+        "rage": 15,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "spend-shadow-to-boost-damage-half",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "spend-shadow-to-boost-damage-half"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_yingzhichuanji",
+        "element": "Shadow",
+        "category": "Physical",
+        "power": 75,
+        "accuracy": 95,
+        "rage": 15,
+        "priority": 1
+      },
+      {
+        "id": "skill_yingzhiheiqiang",
+        "element": "Shadow",
+        "category": "Physical",
+        "power": 90,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "spend-two-shadows-for-critical",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "spend-two-shadows-for-critical"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_yingzhijingu",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "rage": 25,
+        "accuracy": 85,
+        "target": "opponent",
+        "behaviors": [
+          {
+            "useId": "spend-two-shadows-to-confine",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "spend-two-shadows-to-confine"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_yingzhisinve",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 100,
+        "accuracy": 100,
+        "rage": 20,
+        "sureHit": true
+      },
+      {
+        "id": "skill_yingziboduo",
+        "element": "Shadow",
+        "category": "Special",
+        "power": 65,
+        "rage": 10,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "gain-shadow-and-inflict-shadowless-if-absent",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "gain-shadow-and-inflict-shadowless-if-absent"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_yingzimofang",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "rage": 10,
+        "accuracy": 95,
+        "target": "opponent",
+        "behaviors": [
+          {
+            "useId": "spend-shadow-to-copy-boost-from-shadowless",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "spend-shadow-to-copy-boost-from-shadowless"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_yingzitishen",
+        "element": "Shadow",
+        "category": "Status",
+        "power": 0,
+        "rage": 15,
+        "accuracy": 100,
+        "target": "self",
+        "behaviors": [
+          {
+            "useId": "spend-shadow-to-grant-substitute",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "spend-shadow-to-grant-substitute"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_yizhiduoqu",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 80,
+        "rage": 20,
+        "accuracy": 95,
+        "behaviors": [
+          {
+            "useId": "drain-10-rage-with-contract",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "drain-10-rage-with-contract"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "skill_zhuangji",
+        "element": "Normal",
+        "category": "Physical",
+        "power": 35,
+        "rage": 0,
+        "accuracy": 95,
+        "sureHit": true
+      },
+      {
+        "id": "skill_ziguang",
+        "element": "Psychic",
+        "category": "Special",
+        "power": 60,
+        "rage": 5,
+        "accuracy": 95,
+        "effect": [
+          "effect_skill_reduce_opponent_spe_1_stage_5_percent"
+        ]
+      },
+      {
+        "id": "skill_zuzhoufengbao",
+        "element": "Shadow",
+        "category": "Climax",
+        "power": 160,
+        "accuracy": 100,
+        "rage": 100,
+        "sureHit": true,
+        "behaviors": [
+          {
+            "useId": "grant-quarter-recovery-next-round",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "grant-quarter-recovery-next-round"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "marks": [
+      {
+        "id": "mark_ability_aoqi",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "ability"
+        ],
+        "behaviors": [
+          {
+            "useId": "reduce-incoming-damage-with-more-boosts",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "reduce-incoming-damage-with-more-boosts"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_ability_baoshi",
+        "tags": [
+          "ability"
+        ],
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "behaviors": [
+          {
+            "useId": "heal-nine-percent-current-hp-on-hit-below-100",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "heal-nine-percent-current-hp-on-hit-below-100"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_ability_duoluo",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "ability"
+        ],
+        "behaviors": [
+          {
+            "useId": "heal-30-on-attack-against-weakened-target",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "heal-30-on-attack-against-weakened-target"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_ability_jidu",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "ability"
+        ],
+        "behaviors": [
+          {
+            "useId": "reduce-damage-when-all-stages-trail",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "reduce-damage-when-all-stages-trail"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_ability_nushi",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "behaviors": [
+          {
+            "useId": "gain-10-rage-on-opposing-status-skill",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "gain-10-rage-on-opposing-status-skill"
+              }
+            }
+          }
+        ],
+        "tags": [
+          "ability"
+        ]
+      },
+      {
+        "id": "mark_ability_xuwu",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "ability"
+        ],
+        "behaviors": [
+          {
+            "useId": "reduce-incoming-normal-accuracy-by-35",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "reduce-incoming-normal-accuracy-by-35"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_ability_yingmo",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "behaviors": [
+          {
+            "useId": "heal-20-per-shadow-gained",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "heal-20-per-shadow-gained"
+              }
+            }
+          }
+        ],
+        "tags": [
+          "ability"
+        ]
+      },
+      {
+        "id": "mark_anyingjisheng",
+        "config": {
+          "persistent": true
+        },
+        "behaviors": [
+          {
+            "useId": "prevent-owner-healing",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "prevent-owner-healing"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_dihui",
+        "config": {
+          "persistent": true,
+          "transferOnSwitch": true
+        },
+        "behaviors": [
+          {
+            "useId": "damage-incoming-ally-on-voluntary-switch",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "damage-incoming-ally-on-voluntary-switch"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_emblem_kesi",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "emblem"
+        ],
+        "behaviors": [
+          {
+            "useId": "lower-random-opposing-stat-on-defeat",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "lower-random-opposing-stat-on-defeat"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_emblem_kongbu",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "emblem"
+        ]
+      },
+      {
+        "id": "mark_emblem_lizhi",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "emblem"
+        ]
+      },
+      {
+        "id": "mark_emblem_qiyue",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "emblem"
+        ]
+      },
+      {
+        "id": "mark_emblem_tanshi",
+        "tags": [
+          "emblem"
+        ],
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "behaviors": [
+          {
+            "useId": "clear-status-on-food-skill",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "clear-status-on-food-skill"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_emblem_yinan",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "tags": [
+          "emblem"
+        ],
+        "behaviors": [
+          {
+            "useId": "reduce-next-round-damage-after-miss",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "reduce-next-round-damage-after-miss"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_emblem_yingzi",
+        "config": {
+          "persistent": true,
+          "keepOnSwitchOut": true,
+          "destroyable": false
+        },
+        "behaviors": [
+          {
+            "useId": "gain-one-shadow-on-battle-start",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "gain-one-shadow-on-battle-start"
+              }
+            }
+          }
+        ],
+        "tags": [
+          "emblem"
+        ]
+      },
+      {
+        "id": "mark_huifu_1_4",
+        "config": {
+          "persistent": false,
+          "duration": 1,
+          "stackable": true,
+          "stackStrategy": "refresh",
+          "durationClock": {
+            "kind": "globalRound",
+            "start": "nextRound"
+          }
+        },
+        "behaviors": [
+          {
+            "useId": "heal-quarter-max-hp-on-expiry",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "heal-quarter-max-hp-on-expiry"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_kongjuqianzou",
+        "config": {
+          "persistent": false,
+          "duration": 1,
+          "stackable": true,
+          "stackStrategy": "refresh",
+          "durationClock": {
+            "kind": "globalRound"
+          }
+        },
+        "behaviors": [
+          {
+            "useId": "inflict-fear-on-expiry",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "inflict-fear-on-expiry"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_liemoxueyin",
+        "config": {
+          "persistent": true
+        },
+        "behaviors": [
+          {
+            "useId": "lose-hp-per-boost-and-drain-on-soul-absorption",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "lose-hp-per-boost-and-drain-on-soul-absorption"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_moguiqiyue",
+        "config": {
+          "persistent": true
+        },
+        "behaviors": [
+          {
+            "useId": "grant-contract-stat-bonuses",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "grant-contract-stat-bonuses"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_moji",
+        "config": {
+          "persistent": true
+        },
+        "behaviors": [
+          {
+            "useId": "lower-incoming-random-stat-on-voluntary-switch",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "lower-incoming-random-stat-on-voluntary-switch"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_nutong",
+        "config": {
+          "persistent": false,
+          "duration": 5,
+          "stackable": false,
+          "stackStrategy": "refresh"
+        },
+        "behaviors": [
+          {
+            "useId": "gain-tenth-damage-taken-as-rage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "gain-tenth-damage-taken-as-rage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_shixiongzhen",
+        "config": {
+          "duration": 5,
+          "persistent": false,
+          "durationClock": {
+            "kind": "globalRound",
+            "start": "nextRound"
+          },
+          "stackable": false,
+          "stackStrategy": "refresh"
+        },
+        "behaviors": [
+          {
+            "useId": "gain-15-rage-when-using-a-skill",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "gain-15-rage-when-using-a-skill"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_wuying",
+        "config": {
+          "duration": 1,
+          "persistent": false,
+          "durationClock": {
+            "kind": "globalRound",
+            "start": "nextRound"
+          }
+        },
+        "behaviors": [
+          {
+            "useId": "reduce-owner-speed-by-20",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "reduce-owner-speed-by-20"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_yingzi",
+        "config": {
+          "persistent": true,
+          "stackable": true,
+          "maxStacks": 6,
+          "defaultStacks": 1,
+          "stackStrategy": "stack"
+        }
+      },
+      {
+        "id": "mark_yingzitishen",
+        "config": {
+          "persistent": true
+        },
+        "behaviors": [
+          {
+            "useId": "halve-next-incoming-damage",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "halve-next-incoming-damage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "mark_yishang_sanhuihe",
+        "config": {
+          "duration": 3,
+          "persistent": false,
+          "durationClock": {
+            "kind": "globalRound",
+            "start": "nextRound"
+          },
+          "stackable": false,
+          "stackStrategy": "refresh"
+        },
+        "behaviors": [
+          {
+            "useId": "increase-damage-half-on-counting-rounds",
+            "definitionId": {
+              "$ref": {
+                "projectId": "seven-purgatories-community",
+                "kind": "behavior",
+                "id": "increase-damage-half-on-counting-rounds"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "behaviors": []
+  }
+}
