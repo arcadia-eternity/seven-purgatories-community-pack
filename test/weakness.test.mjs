@@ -43,19 +43,22 @@ async function battleFor(t, moves, normal = false) {
       const move = player.activePet.skills.find(s => s.baseId === id)
       assert.ok(move, id)
       assert.ok(battle.setSelection({ type: 'use-skill', player: player.id, skill: move.id, target: move.base.target ?? 'opponent' }))
+      return false
     } else {
       player.setDisabledSelections(player.getAvailableSkills())
       assert.ok(battle.setSelection({ type: 'do-nothing', player: player.id }))
-      player.setDisabledSelections([])
+      return true
     }
   }
   async function round(left, right, end = false) {
     const from = events.length
     a.currentRage = b.currentRage = 100
     const finished = end ? running : nextTurn(battle)
-    select(a, left && skill(left))
-    select(b, right && (normal ? right : skill(right)))
+    const idlePlayers = []
+    if (select(a, left && skill(left))) idlePlayers.push(a)
+    if (select(b, right && (normal ? right : skill(right)))) idlePlayers.push(b)
     await finished
+    for (const player of idlePlayers) player.setDisabledSelections([])
     return events.slice(from)
   }
   return { a: a.activePet, b: b.activePet, round }

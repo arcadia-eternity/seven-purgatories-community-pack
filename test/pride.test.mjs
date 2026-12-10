@@ -1,6 +1,5 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { AttackTargetOpinion } from '@arcadia-eternity/content-sdk/testing'
 import { createSuite } from './scenario.mjs'
 
 const { scenario } = createSuite()
@@ -15,6 +14,8 @@ async function duel(t, left, right, options = {}) {
   const game = await scenario(t, {
     left: 'pet_yilidan', right: 'pet_yilidan', leftMoves: left.map(move), rightMoves: right.map(move), ...options,
   })
+  game.a.activePet.currentHp = 5000000
+  game.b.activePet.currentHp = 5000000
   game.battle.random = () => 0.4
   return game
 }
@@ -86,18 +87,7 @@ test('暗影牢笼在命中时削弱速度，食魔直接击倒后随机强化�
   await round(move('anyinglaolong'))
   assert.ok(has(b.activePet, 'stat_stage_spe_down'))
   b.activePet.currentHp = 1
-  // The KO enters the replacement input window before a new turn can start.
-  const ended = new Promise(resolve => {
-    battle.registerListener(event => {
-      if (event.type === 'TURN_END') resolve()
-    })
-  })
-  const cast = a.activePet.skills.find(s => s.baseId === move('shimo'))
-  assert.ok(battle.setSelection({ type: 'use-skill', player: a.id, skill: cast.id, target: cast.base.target ?? AttackTargetOpinion.opponent }))
-  b.setDisabledSelections(b.getAvailableSkills())
-  assert.ok(battle.setSelection({ type: 'do-nothing', player: b.id }))
-  b.setDisabledSelections([])
-  await ended
+  await round(move('shimo'))
   assert.equal(stages(a.activePet, '_up'), 1)
 })
 

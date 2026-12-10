@@ -5,7 +5,7 @@ import {
 } from '@arcadia-eternity/content-sdk/testing'
 
 const prefix = 'seven-purgatories-community:'
-setGlobalLogger({ debug() {}, info() {}, warn() {}, error() {} })
+setGlobalLogger({ debug() {}, info() {}, warn() {}, error(...args) { console.error(...args) } })
 
 let project
 before(async () => {
@@ -36,6 +36,16 @@ export function createSuite() {
     const failures = []
     battle.registerListener(event => {
       if (['EFFECT_APPLY_FAIL', 'ERROR'].includes(event.type)) failures.push(event)
+      if (event.type === 'FORCED_SWITCH') {
+        for (const playerId of event.data.player) {
+          const player = playerId === battle.playerA.id ? battle.playerA : battle.playerB
+          const replacement = player.team.find(pet => pet !== player.activePet && pet.isAlive)
+          if (replacement) battle.setSelection({ type: 'switch-pet', player: player.id, pet: replacement.id })
+        }
+      }
+      if (event.type === 'FAINT_SWITCH') {
+        battle.setSelection({ type: 'do-nothing', player: event.data.player })
+      }
     })
     const running = battle.startBattle().catch(cancelled)
     await battle.waitForInputReady()
@@ -48,9 +58,9 @@ export function createSuite() {
     function choose(player, moveId) {
       if (moveId === undefined) {
         player.setDisabledSelections(player.getAvailableSkills())
-        try {
-          assert.equal(battle.setSelection({ type: 'do-nothing', player: player.id }), true)
-        } finally { player.setDisabledSelections([]) }
+        assert.equal(battle.setSelection({ type: 'do-nothing', player: player.id }), true)
+        player.setDisabledSelections([])
+        return
       } else if (moveId === 'switch') {
         const replacement = player.team.find(pet => pet !== player.activePet && pet.isAlive)
         assert.ok(replacement)

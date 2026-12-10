@@ -73,12 +73,17 @@ export class FearAfterThreeAttempts {
 
 @effect({ id: 'pay-50-hp-for-100-damage', sourceKind: 'skill' })
 export class PayHpForDamage {
+  @on(T.AfterUseSkillCheck)
+  static pay(ctx: Frame<T.AfterUseSkillCheck>) {
+    if (conditions.selfUsesSkill(ctx))
+      targets.ownerPet.apply(ops.dealDamage(50, { policy: { skillModifiers: true } }))(ctx)
+  }
+
   @on(T.OnBeforeCalculateDamage)
   static apply(ctx: Frame<T.OnBeforeCalculateDamage>) {
     if (!conditions.selfUsesSkill(ctx) || ctx.parent.origin.trigger === 'effect') return
     const pet = ctx.read(targets.damageOriginPet.first())
     if (pet) {
-      ops.dealDamage(50)(ctx, [pet])
       ops.modifyDamage({ percent: 0, delta: 100 })(ctx, [ctx.parent])
     }
   }

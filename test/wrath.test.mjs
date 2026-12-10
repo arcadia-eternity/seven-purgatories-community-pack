@@ -28,6 +28,8 @@ async function encounter(t, moves, { bench = false } = {}) {
     players, runtimeIds: true,
     battleOptions: { rng: { next: () => roll, nextInt: min => min } },
   })
+  battle.playerA.activePet.currentHp = 5000000
+  battle.playerB.activePet.currentHp = 5000000
   const events = []
   const errors = []
   battle.registerListener(event => {
@@ -55,11 +57,13 @@ async function encounter(t, moves, { bench = false } = {}) {
   async function round(left, right) {
     events.length = 0
     const done = nextTurn(battle)
+    const idlePlayers = []
     for (const [p, name] of [[a, left === 'switch' ? left : left && skill(left)], [b, right]]) {
       assert.equal(battle.setSelection(select(p, name)), true)
-      if (!name) p.setDisabledSelections([])
+      if (!name) idlePlayers.push(p)
     }
     await done
+    for (const player of idlePlayers) player.setDisabledSelections([])
     return events.slice()
   }
   return { a, b, round, sample(value) { roll = value } }
@@ -98,7 +102,7 @@ test('怒瞳持续五回合 所受与造成的实际伤害分别返还十分之�
   a.currentRage = 30
   let events = await round('nuqimingyan')
   assert.deepEqual(rage(events, a), [])
-  b.activePet.currentHp = b.activePet.stat.maxHp
+  b.activePet.currentHp = 5000000
   await round('nutong')
   assert.equal(a.activePet.marks.find(m => m.baseId === mark('nutong')).duration, 4)
   a.currentRage = 30
@@ -133,7 +137,7 @@ test('失去理智须持有防御强化 理智以同一次判定保留或削减�
 test('暴怒玄铁及旋转连锤用支付怒气后的数值判定暴击与连击', async t => {
   const { a, b, round } = await encounter(t, ['nutong', 'baonuxuantie', 'xuanzhuanlianchui'])
   async function attack(name, start) {
-    b.activePet.currentHp = b.activePet.stat.maxHp
+    b.activePet.currentHp = 5000000
     a.currentRage = start
     return hits(await round(name), b.activePet)
   }
@@ -149,7 +153,7 @@ test('玄铁和星锤按当次余怒加威力与固伤 怒不可遏的回复只�
   const { a, b, round, sample } = await encounter(t, ['fennuxuantie', 'baonuxingchui', 'fennuxingchui', 'nubukee'])
   async function attack(name, balance) {
     a.currentRage = balance
-    b.activePet.currentHp = b.activePet.stat.maxHp
+    b.activePet.currentHp = 5000000
     return round(name)
   }
   const getDamage = async (name, balance) => hits(await attack(name, balance), b.activePet)[0]
@@ -170,7 +174,7 @@ test('怒气修复服的特防弱化只在命中且触发5%概率时发生', asy
   for (const [roll, expected] of [[0.35, 0], [0.02, 1]]) {
     sample(roll)
     a.currentRage = 20
-    b.activePet.currentHp = b.activePet.stat.maxHp
+    b.activePet.currentHp = 5000000
     await round('nuqi')
     assert.equal(stage(b.activePet, 'stat_stage_spd_down'), expected)
   }

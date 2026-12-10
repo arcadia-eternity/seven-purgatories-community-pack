@@ -12,12 +12,14 @@ async function duel(t, left, right = ['moguang']) {
   const result = await scenario(t, {
     left: 'pet_yilita', right: 'pet_yilita', leftMoves: left.map(move), rightMoves: right.map(move),
   })
+  result.a.activePet.currentHp = 5000000
+  result.b.activePet.currentHp = 5000000
   result.battle.random = () => 0.5
   const events = []
   result.battle.registerListener(event => events.push(event))
   async function cast(id, rival) {
     events.length = 0
-    result.b.activePet.currentHp = result.b.activePet.stat.maxHp
+    result.b.activePet.currentHp = 5000000
     await result.round(id && move(id), rival && move(rival))
   }
   return { ...result, cast, events }

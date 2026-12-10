@@ -40,9 +40,8 @@ export class GainRageFromDamageTaken {
 export class GainRageOnOpposingStatus {
   @on(T.AfterUseSkillCheck)
   static gain(ctx: Frame<T.AfterUseSkillCheck>) {
-    if (!conditions.ownerIsActive(ctx) || ctx.parent.category !== 'Status') return
-    if (ctx.parent.origin === ctx.read(targets.opponentPlayer.first()))
-      targets.ownerPet.apply(ops.addRage(10))(ctx)
+    if (!conditions.ownerIsActive(ctx) || conditions.ownerUsesSkill(ctx) || ctx.parent.category !== 'Status') return
+    targets.ownerPet.apply(ops.addRage(10))(ctx)
   }
 }
 
