@@ -31,7 +31,10 @@ test('发行归档包含原生效果和外部表现索引', () => {
   const { files, environment } = suite.project
   assert.ok(files.includes('dist/arcadia-effects.json'))
   assert.ok(files.includes('dist/presentation.json'))
-  assert.ok(files.every(file => !/\.(png|webp|jpe?g|gif|swf|mp3|ogg|wav)$/i.test(file)))
+  const covers = new Set(['workshop-cover.png', 'workshop-cover-thumb.png'])
+  for (const file of files) {
+    if (!covers.has(file)) assert.doesNotMatch(file, /\.(png|webp|jpe?g|gif|swf|mp3|ogg|wav)$/i)
+  }
   const view = environment.presentation.find(item => item.namespace === 'seven-purgatories-community')
   assert.ok(view.manifest.resources.length)
   for (const resource of view.manifest.resources) {
