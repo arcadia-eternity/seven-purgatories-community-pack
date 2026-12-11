@@ -1,6 +1,6 @@
 {
   "name": "@arcadia-eternity/seven-purgatories-community",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "七宗炼狱社区复刻包",
   "license": "MIT",
   "type": "module",
@@ -16,6 +16,13 @@
     "sdkApi": 6,
     "presentation": "dist/presentation.json",
     "effectArtifact": "dist/arcadia-effects.json"
+  },
+  "arcadiaDisplayName": {
+    "defaultLocale": "zh-CN",
+    "names": {
+      "zh-CN": "七宗炼狱",
+      "en": "Seven Purgatories"
+    }
   },
   "dependencies": {
     "@arcadia-eternity/data-pack-base": "^6.2.0"
