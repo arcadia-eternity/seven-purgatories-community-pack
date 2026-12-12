@@ -296,7 +296,7 @@
       - seven-purgatories-community:skill_kuangbaofeixing
       - seven-purgatories-community:skill_nubukee
     ability: seven-purgatories-community:mark_ability_nushi
-    emblem: null
+    emblem: seven-purgatories-community:mark_emblem_lizhi
     inheritedSkill: null
 - id: preset_aiersasi_hp_atk_spe_nutong_fenkai_nuqimingyan_fennuxingchui
   format: arcadia.pet-preset
@@ -320,5 +320,5 @@
       - seven-purgatories-community:skill_fennuxingchui
       - seven-purgatories-community:skill_nubukee
     ability: seven-purgatories-community:mark_ability_nushi
-    emblem: null
+    emblem: seven-purgatories-community:mark_emblem_lizhi
     inheritedSkill: null

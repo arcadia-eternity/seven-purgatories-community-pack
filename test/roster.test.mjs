@@ -27,6 +27,29 @@ test('七条普通进化链逐阶学习并继承招式，最终形态各有四�
   }
 })
 
+test('推荐配置装备所属精灵的纹章', () => {
+  const { presets, species } = suite.project.environment.data
+  const builds = presets.filter(row => row.id.startsWith(ns))
+  assert.ok(builds.length)
+  for (const preset of builds) {
+    const pet = species.find(row => row.id === preset.species)
+    assert.ok(pet.emblem.includes(preset.fields.emblem), preset.id)
+  }
+})
+
+test('各进化阶段的特性和纹章使用基础包对应的默认图标', () => {
+  const { data, presentation } = suite.project.environment
+  const { manifest } = presentation.find(item => item.namespace === 'seven-purgatories-community')
+  for (const pet of data.species.filter(row => row.id.startsWith(ns))) {
+    for (const slot of ['ability', 'emblem']) {
+      for (const mark of pet[slot]) {
+        const binding = manifest.bindings.find(row => row.target.kind === 'marks' && ns + row.target.id === mark)
+        assert.deepEqual(binding?.icon, { namespace: 'base', id: `mark:default-${slot}` }, `${pet.id} ${mark}`)
+      }
+    }
+  }
+})
+
 test('发行归档包含原生效果和外部表现索引', () => {
   const { files, environment } = suite.project
   assert.ok(files.includes('dist/arcadia-effects.json'))

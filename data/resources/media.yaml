@@ -394,14 +394,6 @@
   kind: image
   source: https://seer2-resource.yuuinih.com/png/markImage/3608.png
   sha256: 4d52c3778b3a9c4040258715dc901e5c24b8cfe87cc884f36cbb66262915732d
-- id: mark-icon-3609
-  kind: image
-  source: https://seer2-resource.yuuinih.com/png/markImage/3609.png
-  sha256: 1ee232e1d4f5f2b93e0d3320358755d33d7d373d215c5529c2b3f02196fae8f8
-- id: mark-icon-3610
-  kind: image
-  source: https://seer2-resource.yuuinih.com/png/markImage/3610.png
-  sha256: 3492224ed26c7419ace97b247fd28c10030aff0c5f4fa121c33c4984377507c4
 - id: mark-icon-3625
   kind: image
   source: https://seer2-resource.yuuinih.com/png/markImage/3625.png

@@ -126,12 +126,16 @@
   target:
     kind: marks
     id: mark_ability_jidu
-  icon: mark-icon-3609
+  icon:
+    namespace: base
+    id: mark:default-ability
 - id: mark_emblem_yinan
   target:
     kind: marks
     id: mark_emblem_yinan
-  icon: mark-icon-3610
+  icon:
+    namespace: base
+    id: mark:default-emblem
 - id: mark_ability_aoqi
   target:
     kind: marks
