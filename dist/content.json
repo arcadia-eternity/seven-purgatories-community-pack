@@ -5805,6 +5805,443 @@
         ]
       }
     ],
-    "behaviors": []
+    "behaviors": [],
+    "presets": [
+      {
+        "id": "preset_aiersasi_hp_atk_spe_nutong_fenkai_nuqimingyan_fennuxingchui",
+        "format": "arcadia.pet-preset",
+        "version": 1,
+        "name": "双刀流",
+        "species": "seven-purgatories-community:pet_aiersasi",
+        "role": "aiersasi_hp_atk_spe_nutong_fenkai_nuqimingyan_fennuxingchui",
+        "fields": {
+          "nature": "Lonely",
+          "evs": {
+            "hp": 128,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 128
+          },
+          "skills": [
+            "seven-purgatories-community:skill_nutong",
+            "seven-purgatories-community:skill_fenkai",
+            "seven-purgatories-community:skill_nuqimingyan",
+            "seven-purgatories-community:skill_fennuxingchui",
+            "seven-purgatories-community:skill_nubukee"
+          ],
+          "ability": "seven-purgatories-community:mark_ability_nushi",
+          "emblem": null,
+          "inheritedSkill": null
+        }
+      },
+      {
+        "id": "preset_aiersasi_hp_spa_nutong_fenkai_baonuxuantie_kuangbaofeixing",
+        "format": "arcadia.pet-preset",
+        "version": 1,
+        "name": "耐久特攻",
+        "species": "seven-purgatories-community:pet_aiersasi",
+        "role": "aiersasi_hp_spa_nutong_fenkai_baonuxuantie_kuangbaofeixing",
+        "fields": {
+          "nature": "Modest",
+          "evs": {
+            "hp": 252,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 4,
+            "spe": 0
+          },
+          "skills": [
+            "seven-purgatories-community:skill_nutong",
+            "seven-purgatories-community:skill_fenkai",
+            "seven-purgatories-community:skill_baonuxuantie",
+            "seven-purgatories-community:skill_kuangbaofeixing",
+            "seven-purgatories-community:skill_nubukee"
+          ],
+          "ability": "seven-purgatories-community:mark_ability_nushi",
+          "emblem": null,
+          "inheritedSkill": null
+        }
+      },
+      {
+        "id": "preset_hanniba_atk_spe_anling_yayi_shunxi_jidu",
+        "format": "arcadia.pet-preset",
+        "version": 1,
+        "name": "物攻高速 · 嫉妒",
+        "species": "seven-purgatories-community:pet_hanniba",
+        "role": "hanniba_atk_spe_anling_yayi_shunxi",
+        "fields": {
+          "nature": "Jolly",
+          "evs": {
+            "hp": 4,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "skills": [
+            "seven-purgatories-community:skill_anling",
+            "seven-purgatories-community:skill_yayi",
+            "seven-purgatories-community:skill_shunxi",
+            "seven-purgatories-community:skill_jidu",
+            "seven-purgatories-community:skill_henzhirugu"
+          ],
+          "ability": "seven-purgatories-community:mark_ability_jidu",
+          "emblem": "seven-purgatories-community:mark_emblem_yinan",
+          "inheritedSkill": null
+        }
+      },
+      {
+        "id": "preset_hanniba_atk_spe_anling_yayi_shunxi_jipo",
+        "format": "arcadia.pet-preset",
+        "version": 1,
+        "name": "物攻高速 · 急迫",
+        "species": "seven-purgatories-community:pet_hanniba",
+        "role": "hanniba_atk_spe_anling_yayi_shunxi",
+        "fields": {
+          "nature": "Jolly",
+          "evs": {
+            "hp": 4,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "skills": [
+            "seven-purgatories-community:skill_anling",
+            "seven-purgatories-community:skill_yayi",
+            "seven-purgatories-community:skill_shunxi",
+            "seven-purgatories-community:skill_jipo",
+            "seven-purgatories-community:skill_henzhirugu"
+          ],
+          "ability": "seven-purgatories-community:mark_ability_jidu",
+          "emblem": "seven-purgatories-community:mark_emblem_yinan",
+          "inheritedSkill": null
+        }
+      },
+      {
+        "id": "preset_hanniba_hp_atk_anling_jinzhang_yayi_jidu",
+        "format": "arcadia.pet-preset",
+        "version": 1,
+        "name": "耐久物攻",
+        "species": "seven-purgatories-community:pet_hanniba",
+        "role": "hanniba_hp_atk_anling_jinzhang_yayi_jidu",
+        "fields": {
+          "nature": "Adamant",
+          "evs": {
+            "hp": 252,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 4,
+            "spe": 0
+          },
+          "skills": [
+            "seven-purgatories-community:skill_anling",
+            "seven-purgatories-community:skill_jinzhang",
+            "seven-purgatories-community:skill_yayi",
+            "seven-purgatories-community:skill_jidu",
+            "seven-purgatories-community:skill_henzhirugu"
+          ],
+          "ability": "seven-purgatories-community:mark_ability_jidu",
+          "emblem": "seven-purgatories-community:mark_emblem_yinan",
+          "inheritedSkill": null
+        }
+      },
+      {
+        "id": "preset_moliya_hp_atk_jiaodaoying_juying_yingzhiheiqiang_yinghua",
+        "format": "arcadia.pet-preset",
+        "version": 1,
+        "name": "耐久物攻 · 影化",
+        "species": "seven-purgatories-community:pet_moliya",
+        "role": "moliya_hp_atk_jiaodaoying_juying_yingzhiheiqiang",
+        "fields": {
+          "nature": "Adamant",
+          "evs": {
+            "hp": 252,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 4,
+            "spe": 0
+          },
+          "skills": [
+            "seven-purgatories-community:skill_jiaodaoying",
+            "seven-purgatories-community:skill_juying",
+            "seven-purgatories-community:skill_yingzhiheiqiang",
+            "seven-purgatories-community:skill_yinghua",
+            "seven-purgatories-community:skill_yingfashi"
+          ],
+          "ability": "seven-purgatories-community:mark_ability_yingmo",
+          "emblem": "seven-purgatories-community:mark_emblem_yingzi",
+          "inheritedSkill": null
+        }
+      },
+      {
+        "id": "preset_moliya_hp_atk_jiaodaoying_juying_yingzhiheiqiang_yingmodenixi",
+        "format": "arcadia.pet-preset",
+        "version": 1,
+        "name": "耐久物攻 · 影魔的逆袭",
+        "species": "seven-purgatories-community:pet_moliya",
+        "role": "moliya_hp_atk_jiaodaoying_juying_yingzhiheiqiang",
+        "fields": {
+          "nature": "Adamant",
+          "evs": {
+            "hp": 252,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 4,
+            "spe": 0
+          },
+          "skills": [
+            "seven-purgatories-community:skill_jiaodaoying",
+            "seven-purgatories-community:skill_juying",
+            "seven-purgatories-community:skill_yingzhiheiqiang",
+            "seven-purgatories-community:skill_yingmodenixi",
+            "seven-purgatories-community:skill_yingfashi"
+          ],
+          "ability": "seven-purgatories-community:mark_ability_yingmo",
+          "emblem": "seven-purgatories-community:mark_emblem_yingzi",
+          "inheritedSkill": null
+        }
+      },
+      {
+        "id": "preset_tairuinasi_atk_spe_wulitunshi_mizhifengbao_anyingsilie_chihuan",
+        "format": "arcadia.pet-preset",
+        "version": 1,
+        "name": "物刀流 · 迟缓",
+        "species": "seven-purgatories-community:pet_tairuinasi",
+        "role": "tairuinasi_atk_spe_wulitunshi_mizhifengbao_anyingsilie",
+        "fields": {
+          "nature": "Jolly",
+          "evs": {
+            "hp": 4,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "skills": [
+            "seven-purgatories-community:skill_wulitunshi",
+            "seven-purgatories-community:skill_mizhifengbao",
+            "seven-purgatories-community:skill_anyingsilie",
+            "seven-purgatories-community:skill_chihuan",
+            "seven-purgatories-community:skill_zuzhoufengbao"
+          ],
+          "ability": "seven-purgatories-community:mark_ability_duoluo",
+          "emblem": "seven-purgatories-community:mark_emblem_kesi",
+          "inheritedSkill": null
+        }
+      },
+      {
+        "id": "preset_tairuinasi_atk_spe_wulitunshi_mizhifengbao_anyingsilie_yingzhichuanji",
+        "format": "arcadia.pet-preset",
+        "version": 1,
+        "name": "物刀流 · 影之穿击",
+        "species": "seven-purgatories-community:pet_tairuinasi",
+        "role": "tairuinasi_atk_spe_wulitunshi_mizhifengbao_anyingsilie",
+        "fields": {
+          "nature": "Jolly",
+          "evs": {
+            "hp": 4,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "skills": [
+            "seven-purgatories-community:skill_wulitunshi",
+            "seven-purgatories-community:skill_mizhifengbao",
+            "seven-purgatories-community:skill_anyingsilie",
+            "seven-purgatories-community:skill_yingzhichuanji",
+            "seven-purgatories-community:skill_zuzhoufengbao"
+          ],
+          "ability": "seven-purgatories-community:mark_ability_duoluo",
+          "emblem": "seven-purgatories-community:mark_emblem_kesi",
+          "inheritedSkill": null
+        }
+      },
+      {
+        "id": "preset_tairuinasi_spa_spe_anyingsilie_yingzhisinve_mizhifengbao_anzhijuexing",
+        "format": "arcadia.pet-preset",
+        "version": 1,
+        "name": "特刀流 · 暗之觉醒",
+        "species": "seven-purgatories-community:pet_tairuinasi",
+        "role": "tairuinasi_spa_spe_anyingsilie_yingzhisinve_mizhifengbao",
+        "fields": {
+          "nature": "Timid",
+          "evs": {
+            "hp": 4,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "skills": [
+            "seven-purgatories-community:skill_anyingsilie",
+            "seven-purgatories-community:skill_yingzhisinve",
+            "seven-purgatories-community:skill_mizhifengbao",
+            "seven-purgatories-community:skill_anzhijuexing",
+            "seven-purgatories-community:skill_zuzhoufengbao"
+          ],
+          "ability": "seven-purgatories-community:mark_ability_duoluo",
+          "emblem": "seven-purgatories-community:mark_emblem_kesi",
+          "inheritedSkill": null
+        }
+      },
+      {
+        "id": "preset_tairuinasi_spa_spe_anyingsilie_yingzhisinve_mizhifengbao_wulitunshi",
+        "format": "arcadia.pet-preset",
+        "version": 1,
+        "name": "特刀流 · 无力吞噬",
+        "species": "seven-purgatories-community:pet_tairuinasi",
+        "role": "tairuinasi_spa_spe_anyingsilie_yingzhisinve_mizhifengbao",
+        "fields": {
+          "nature": "Timid",
+          "evs": {
+            "hp": 4,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "skills": [
+            "seven-purgatories-community:skill_anyingsilie",
+            "seven-purgatories-community:skill_yingzhisinve",
+            "seven-purgatories-community:skill_mizhifengbao",
+            "seven-purgatories-community:skill_wulitunshi",
+            "seven-purgatories-community:skill_zuzhoufengbao"
+          ],
+          "ability": "seven-purgatories-community:mark_ability_duoluo",
+          "emblem": "seven-purgatories-community:mark_emblem_kesi",
+          "inheritedSkill": null
+        }
+      },
+      {
+        "id": "preset_tairuinasi_spa_spe_anyingsilie_yingzhisinve_mizhifengbao_xuruozhansha",
+        "format": "arcadia.pet-preset",
+        "version": 1,
+        "name": "特刀流 · 虚弱斩杀",
+        "species": "seven-purgatories-community:pet_tairuinasi",
+        "role": "tairuinasi_spa_spe_anyingsilie_yingzhisinve_mizhifengbao",
+        "fields": {
+          "nature": "Timid",
+          "evs": {
+            "hp": 4,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "skills": [
+            "seven-purgatories-community:skill_anyingsilie",
+            "seven-purgatories-community:skill_yingzhisinve",
+            "seven-purgatories-community:skill_mizhifengbao",
+            "seven-purgatories-community:skill_xuruozhansha",
+            "seven-purgatories-community:skill_zuzhoufengbao"
+          ],
+          "ability": "seven-purgatories-community:mark_ability_duoluo",
+          "emblem": "seven-purgatories-community:mark_emblem_kesi",
+          "inheritedSkill": null
+        }
+      },
+      {
+        "id": "preset_yilita_hp_atk_moguiqiyue_emozhizhao_anyingkutong_moying",
+        "format": "arcadia.pet-preset",
+        "version": 1,
+        "name": "物刀流",
+        "species": "seven-purgatories-community:pet_yilita",
+        "role": "yilita_hp_atk_moguiqiyue_emozhizhao_anyingkutong_moying",
+        "fields": {
+          "nature": "Adamant",
+          "evs": {
+            "hp": 252,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 4,
+            "spe": 0
+          },
+          "skills": [
+            "seven-purgatories-community:skill_moguiqiyue",
+            "seven-purgatories-community:skill_emozhizhao",
+            "seven-purgatories-community:skill_anyingkutong",
+            "seven-purgatories-community:skill_moying",
+            "seven-purgatories-community:skill_huanmeiemengzhao"
+          ],
+          "ability": "seven-purgatories-community:mark_ability_xuwu",
+          "emblem": "seven-purgatories-community:mark_emblem_qiyue",
+          "inheritedSkill": null
+        }
+      },
+      {
+        "id": "preset_yilita_hp_spa_heianguanghuan_mohua_moguiqiyue_anyingchongji",
+        "format": "arcadia.pet-preset",
+        "version": 1,
+        "name": "特刀流 · 暗影冲击",
+        "species": "seven-purgatories-community:pet_yilita",
+        "role": "yilita_hp_spa_heianguanghuan_mohua_moguiqiyue",
+        "fields": {
+          "nature": "Modest",
+          "evs": {
+            "hp": 252,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 4,
+            "spe": 0
+          },
+          "skills": [
+            "seven-purgatories-community:skill_heianguanghuan",
+            "seven-purgatories-community:skill_mohua",
+            "seven-purgatories-community:skill_anyingchongji",
+            "seven-purgatories-community:skill_moguiqiyue",
+            "seven-purgatories-community:skill_huanmeiemengzhao"
+          ],
+          "ability": "seven-purgatories-community:mark_ability_xuwu",
+          "emblem": "seven-purgatories-community:mark_emblem_qiyue",
+          "inheritedSkill": null
+        }
+      },
+      {
+        "id": "preset_yilita_hp_spa_heianguanghuan_mohua_moguiqiyue_heianlongzhao",
+        "format": "arcadia.pet-preset",
+        "version": 1,
+        "name": "特刀流 · 黑暗笼罩",
+        "species": "seven-purgatories-community:pet_yilita",
+        "role": "yilita_hp_spa_heianguanghuan_mohua_moguiqiyue",
+        "fields": {
+          "nature": "Modest",
+          "evs": {
+            "hp": 252,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 4,
+            "spe": 0
+          },
+          "skills": [
+            "seven-purgatories-community:skill_heianguanghuan",
+            "seven-purgatories-community:skill_mohua",
+            "seven-purgatories-community:skill_heianlongzhao",
+            "seven-purgatories-community:skill_moguiqiyue",
+            "seven-purgatories-community:skill_huanmeiemengzhao"
+          ],
+          "ability": "seven-purgatories-community:mark_ability_xuwu",
+          "emblem": "seven-purgatories-community:mark_emblem_qiyue",
+          "inheritedSkill": null
+        }
+      }
+    ]
   }
 }
