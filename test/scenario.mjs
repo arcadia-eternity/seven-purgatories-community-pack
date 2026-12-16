@@ -51,6 +51,7 @@ export function createSuite() {
     await battle.waitForInputReady()
     t.after(async () => {
       await battle.cleanup()
+      project.untrack(battle)
       await running
       assert.deepEqual(failures, [])
     })

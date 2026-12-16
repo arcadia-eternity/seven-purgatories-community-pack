@@ -101,7 +101,7 @@ try {
     glob(['test/**/*.test.{mjs,js,cjs}', 'tests/**/*.test.{mjs,js,cjs}'], { cwd: staged }),
   )
   assert.ok(scenarios.length, 'No battle scenarios found')
-  const results = await run(process.execPath, ['--test', '--test-isolation=none', '--test-reporter=tap', ...scenarios], {
+  const results = await run(process.execPath, ['--test', '--test-concurrency=1', '--test-reporter=tap', ...scenarios], {
     cwd: staged,
     env: {
       ...process.env,
