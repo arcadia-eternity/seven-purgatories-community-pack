@@ -5649,7 +5649,8 @@
       {
         "id": "mark_moguiqiyue",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {
@@ -5755,6 +5756,7 @@
         "id": "mark_yingzi",
         "config": {
           "persistent": true,
+          "keepOnSwitchOut": true,
           "stackable": true,
           "maxStacks": 6,
           "defaultStacks": 1,
