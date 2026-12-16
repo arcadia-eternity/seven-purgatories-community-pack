@@ -147,3 +147,21 @@ test('影之禁锢在不足两层时保留影子，付足两层时阻止对手�
   await round(undefined, 'skill_zhuangji')
   assert.equal(a.activePet.currentHp, hp)
 })
+
+test('影子在换场后保留原有层数', async t => {
+  const { a, battle, round } = await scenario(t, {
+    left: 'pet_moliya', leftMoves: [skill('juying')], leftReserve: 'pet_yilidan',
+    right: 'pet_moliya', rightMoves: ['skill_zhuangji'],
+  })
+  battle.random = () => 0.5
+  const pet = a.activePet
+  a.currentRage = 100
+  await round(skill('juying'))
+  const saved = shadows(pet)
+  assert.ok(saved > 1)
+  await round('switch')
+  assert.equal(shadows(pet), saved)
+  await round('switch')
+  assert.equal(a.activePet, pet)
+  assert.equal(shadows(pet), saved)
+})

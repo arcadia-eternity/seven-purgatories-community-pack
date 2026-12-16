@@ -20,6 +20,7 @@
 - id: mark_moguiqiyue
   config:
     persistent: true
+    keepOnSwitchOut: true
   behaviors:
     - useId: grant-contract-stat-bonuses
       definitionId:

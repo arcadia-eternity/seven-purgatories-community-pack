@@ -21,7 +21,7 @@ async function duel(t, left, right, options = {}) {
 }
 
 test('猎魔血印按强化级数扣血，吸取灵魂仅回复命中当回合的实际损失', async t => {
-  const { a, b, round } = await duel(t, ['liemoxueyin', 'xiqulinghun'], ['guilian', 'yingyi'])
+  const { a, b, round } = await duel(t, ['liemoxueyin', 'xiqulinghun'], ['guilian', 'yingyi'], { rightReserve: 'pet_yilidan' })
   const caster = a.activePet
   const victim = b.activePet
   caster.currentHp = 100
@@ -35,6 +35,11 @@ test('猎魔血印按强化级数扣血，吸取灵魂仅回复命中当回合�
   assert.equal(caster.currentHp, 160)
   await round()
   assert.equal(caster.currentHp, 160)
+  const remaining = victim.currentHp
+  await round(undefined, 'switch')
+  assert.equal(has(victim, mark('liemoxueyin')), false)
+  assert.equal(has(b.activePet, mark('liemoxueyin')), false)
+  assert.equal(victim.currentHp, remaining)
 })
 
 test('暗影寄生阻止吸取灵魂回复，魔祭在主动换场时削弱新精灵', async t => {
