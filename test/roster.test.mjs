@@ -37,14 +37,22 @@ test('推荐配置装备所属精灵的纹章', () => {
   }
 })
 
-test('各进化阶段的特性和纹章使用基础包对应的默认图标', () => {
+test('各进化阶段使用所属进化链的专属特性和纹章图标', () => {
   const { data, presentation } = suite.project.environment
   const { manifest } = presentation.find(item => item.namespace === 'seven-purgatories-community')
   for (const pet of data.species.filter(row => row.id.startsWith(ns))) {
-    for (const slot of ['ability', 'emblem']) {
+    const family = Math.floor((pet.num - 320) / 3)
+    for (const [slot, folder, number] of [
+      ['ability', 'feature', 1166 + family],
+      ['emblem', 'emblem', 300166 + family],
+    ]) {
+      assert.ok(pet[slot].length, pet.id)
       for (const mark of pet[slot]) {
         const binding = manifest.bindings.find(row => row.target.kind === 'marks' && ns + row.target.id === mark)
-        assert.deepEqual(binding?.icon, { namespace: 'base', id: `mark:default-${slot}` }, `${pet.id} ${mark}`)
+        assert.equal(binding?.icon, `${folder}-icon-${number}`, `${pet.id} ${mark}`)
+        const icon = manifest.resources.find(row => row.id === binding.icon)
+        assert.equal(icon?.source, `https://seer2-resource.yuuinih.com/png/${folder}/${number}.png`, mark)
+        assert.match(icon.sha256, /^[a-f0-9]{64}$/, mark)
       }
     }
   }
