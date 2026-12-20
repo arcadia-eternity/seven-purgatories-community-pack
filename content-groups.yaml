@@ -39,42 +39,56 @@ relations:
   - from: pet_momo
     to: pet_moli
     kind: evolution
+    level: 26
   - from: pet_moli
     to: pet_moliya
     kind: evolution
+    level: 46
   - from: pet_buli
     to: pet_bulimi
     kind: evolution
+    level: 26
   - from: pet_bulimi
     to: pet_bulimiya
     kind: evolution
+    level: 46
   - from: pet_lili
     to: pet_lita
     kind: evolution
+    level: 26
   - from: pet_lita
     to: pet_yilita
     kind: evolution
+    level: 46
   - from: pet_taina
     to: pet_tairuina
     kind: evolution
+    level: 26
   - from: pet_tairuina
     to: pet_tairuinasi
     kind: evolution
+    level: 46
   - from: pet_aier
     to: pet_aiersi
     kind: evolution
+    level: 26
   - from: pet_aiersi
     to: pet_aiersasi
     kind: evolution
+    level: 46
   - from: pet_hanni
     to: pet_hannisi
     kind: evolution
+    level: 26
   - from: pet_hannisi
     to: pet_hanniba
     kind: evolution
+    level: 46
   - from: pet_yili
     to: pet_yilipu
     kind: evolution
+    level: 26
   - from: pet_yilipu
     to: pet_yilidan
     kind: evolution
+    level: 46
