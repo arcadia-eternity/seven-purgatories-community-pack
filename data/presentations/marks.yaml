@@ -2,16 +2,12 @@
   target:
     kind: marks
     id: mark_ability_yingmo
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1166
 - id: mark_emblem_yingzi
   target:
     kind: marks
     id: mark_emblem_yingzi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300166
 - id: mark_yingzi
   target:
     kind: marks
@@ -31,16 +27,12 @@
   target:
     kind: marks
     id: mark_ability_baoshi
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1167
 - id: mark_emblem_tanshi
   target:
     kind: marks
     id: mark_emblem_tanshi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300167
 - id: mark_shixiongzhen
   target:
     kind: marks
@@ -57,16 +49,12 @@
   target:
     kind: marks
     id: mark_ability_xuwu
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1168
 - id: mark_emblem_qiyue
   target:
     kind: marks
     id: mark_emblem_qiyue
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300168
 - id: mark_moguiqiyue
   target:
     kind: marks
@@ -76,16 +64,12 @@
   target:
     kind: marks
     id: mark_ability_duoluo
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1169
 - id: mark_emblem_kesi
   target:
     kind: marks
     id: mark_emblem_kesi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300169
 - id: mark_kongjuqianzou
   target:
     kind: marks
@@ -102,16 +86,12 @@
   target:
     kind: marks
     id: mark_ability_nushi
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1170
 - id: mark_emblem_lizhi
   target:
     kind: marks
     id: mark_emblem_lizhi
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300170
 - id: mark_nutong
   target:
     kind: marks
@@ -126,30 +106,22 @@
   target:
     kind: marks
     id: mark_ability_jidu
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1171
 - id: mark_emblem_yinan
   target:
     kind: marks
     id: mark_emblem_yinan
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300171
 - id: mark_ability_aoqi
   target:
     kind: marks
     id: mark_ability_aoqi
-  icon:
-    namespace: base
-    id: mark:default-ability
+  icon: feature-icon-1172
 - id: mark_emblem_kongbu
   target:
     kind: marks
     id: mark_emblem_kongbu
-  icon:
-    namespace: base
-    id: mark:default-emblem
+  icon: emblem-icon-300172
 - id: mark_liemoxueyin
   target:
     kind: marks
