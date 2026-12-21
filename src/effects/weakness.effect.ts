@@ -202,7 +202,7 @@ export class HealOnAttackAgainstWeakenedTarget {
         if (
           conditions.ownerUsesSkill(ctx) &&
           hit.category !== 'Status' &&
-          hit.currentHitCount === 1 &&
+          hit.landedHitCount === 1 &&
           weakeningStages(hit.actualTarget) > 0
         )
           ops.heal(healAmount)(ctx, [hit.pet])

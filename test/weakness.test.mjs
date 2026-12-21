@@ -61,7 +61,7 @@ async function battleFor(t, moves, normal = false) {
     for (const player of idlePlayers) player.setDisabledSelections([])
     return events.slice(from)
   }
-  return { a: a.activePet, b: b.activePet, round }
+  return { a: a.activePet, b: b.activePet, battle, round }
 }
 
 test('堕落只在攻击弱化目标时回复一次，魔化死光在同一次伤害附加30点', async t => {
@@ -141,4 +141,21 @@ test('暗影撕裂对普通系不加流血，刻死在持有者实际战败时�
   await round(undefined, 'skill_zhuangji', true)
   assert.equal(a.isAlive, false)
   assert.deepEqual(decreases(b).map(m => m.level), [-1])
+})
+
+test('堕落在首段落空后按首次命中回复一次', async t => {
+  const { a, b, battle, round } = await battleFor(t, ['wulitunshi', 'mohuasiguang'])
+  await round('wulitunshi')
+  assert.ok(decreases(b).length > 0)
+  a.currentHp = 100
+  // Simulate a combo modifier on a skill 泰瑞纳斯 can learn.
+  a.skills.find(move => move.baseId === skill('mohuasiguang')).multihit = 3
+  a.attributeSystem.updateBaseValue('spa', 1)
+  battle.random = () => 0.99
+  battle.registerListener(event => {
+    if (event.type === 'SKILL_MISS') battle.random = () => 0.5
+  })
+  const events = await round('mohuasiguang')
+  assert.equal(events.filter(e => e.type === 'SKILL_MISS').length, 1)
+  assert.deepEqual(events.filter(e => e.type === 'HEAL' && e.data.target === a.id).map(e => e.data.amount), [30])
 })
