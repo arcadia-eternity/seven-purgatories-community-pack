@@ -5687,6 +5687,7 @@
         "id": "mark_nutong",
         "config": {
           "persistent": false,
+          "keepOnSwitchOut": true,
           "duration": 5,
           "stackable": false,
           "stackStrategy": "refresh"
@@ -5709,6 +5710,7 @@
         "config": {
           "duration": 5,
           "persistent": false,
+          "keepOnSwitchOut": true,
           "durationClock": {
             "kind": "globalRound",
             "start": "nextRound"
@@ -5766,7 +5768,8 @@
       {
         "id": "mark_yingzitishen",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {

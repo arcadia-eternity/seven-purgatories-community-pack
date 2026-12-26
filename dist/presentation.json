@@ -3000,7 +3000,7 @@
         },
         "mark_yingzitishen": {
           "name": "影子替身",
-          "description": "<damage>受到伤害减半</damage>"
+          "description": "<damage>受到伤害减半</damage>。换场保留"
         },
         "mark_ability_baoshi": {
           "name": "暴食",
@@ -3012,7 +3012,7 @@
         },
         "mark_shixiongzhen": {
           "name": "食凶阵",
-          "description": "每回合使用技能都能增加<rage>15点怒气</rage>"
+          "description": "每回合使用技能都能增加<rage>15点怒气</rage>。换场保留"
         },
         "mark_yishang_sanhuihe": {
           "name": "易伤",
@@ -3056,7 +3056,7 @@
         },
         "mark_nutong": {
           "name": "怒瞳",
-          "description": "<rage>恢复受到伤害10%的怒气</rage>"
+          "description": "<rage>恢复受到伤害10%的怒气</rage>。换场保留"
         },
         "mark_dihui": {
           "name": "诋毁",
