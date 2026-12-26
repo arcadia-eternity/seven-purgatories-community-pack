@@ -2984,7 +2984,7 @@
       "mark": {
         "mark_ability_yingmo": {
           "name": "影魔",
-          "description": "每获得1个<mark>seven-purgatories-community:mark_yingzi</mark>恢复20点体力"
+          "description": "每获得1个<mark>seven-purgatories-community:mark_yingzi</mark><heal>恢复20点体力</heal>"
         },
         "mark_emblem_yingzi": {
           "name": "影子纹章",
@@ -2992,23 +2992,23 @@
         },
         "mark_yingzi": {
           "name": "影子",
-          "description": "最多6个"
+          "description": "最多<strong>6个</strong>"
         },
         "mark_wuying": {
           "name": "无影",
-          "description": "速度值降低20点1回合"
+          "description": "<debuff>速度值降低20点</debuff>1回合"
         },
         "mark_yingzitishen": {
           "name": "影子替身",
-          "description": "受到伤害减半"
+          "description": "<damage>受到伤害减半</damage>"
         },
         "mark_ability_baoshi": {
           "name": "暴食",
-          "description": "造成伤害＜100点时恢复自身当前体力的9%"
+          "description": "造成伤害＜100点时<heal>恢复自身当前体力的9%</heal>"
         },
         "mark_emblem_tanshi": {
           "name": "贪食",
-          "description": "使食系技能解除自身不良"
+          "description": "使食系技能解除自身<status>不良</status>"
         },
         "mark_shixiongzhen": {
           "name": "食凶阵",
@@ -3020,15 +3020,15 @@
         },
         "mark_ability_xuwu": {
           "name": "虚无",
-          "description": "普通系技能对自身命中率减少35%"
+          "description": "普通系技能对自身<debuff>命中率减少35%</debuff>"
         },
         "mark_emblem_qiyue": {
           "name": "契约纹章",
-          "description": "使<mark>seven-purgatories-community:mark_moguiqiyue</mark>额外增加自身50点特防值"
+          "description": "使<mark>seven-purgatories-community:mark_moguiqiyue</mark>额外<buff>增加自身50点特防值</buff>"
         },
         "mark_moguiqiyue": {
           "name": "魔鬼契约",
-          "description": "特攻值增加75点"
+          "description": "<buff>特攻值增加75点</buff>"
         },
         "mark_ability_duoluo": {
           "name": "堕落",
@@ -3048,31 +3048,31 @@
         },
         "mark_ability_nushi": {
           "name": "怒视",
-          "description": "对手使用属性技能时恢复自身10点怒气"
+          "description": "对手使用属性技能时<rage>恢复自身10点怒气</rage>"
         },
         "mark_emblem_lizhi": {
           "name": "理智",
-          "description": "使失去理智50%不弱化"
+          "description": "使失去理智50%<buff>不弱化</buff>"
         },
         "mark_nutong": {
           "name": "怒瞳",
-          "description": "恢复受到伤害10%的怒气"
+          "description": "<rage>恢复受到伤害10%的怒气</rage>"
         },
         "mark_dihui": {
           "name": "诋毁",
-          "description": "若主动换场则使上场精灵直接损失90体力值"
+          "description": "若主动换场则使上场精灵直接<damage>损失90体力值</damage>"
         },
         "mark_ability_jidu": {
           "name": "嫉妒",
-          "description": "自身所有强弱化等级均≤对手且至少1项＜对手时受到伤害减少10%"
+          "description": "自身所有强弱化等级均≤对手且至少1项＜对手时<damage>受到伤害减少10%</damage>"
         },
         "mark_emblem_yinan": {
           "name": "阴暗纹章",
-          "description": "Miss时下回合受到伤害减少75%"
+          "description": "Miss时下回合<damage>受到伤害减少75%</damage>"
         },
         "mark_ability_aoqi": {
           "name": "傲气",
-          "description": "强化＞对手时受到伤害减少5%"
+          "description": "强化＞对手时<damage>受到伤害减少5%</damage>"
         },
         "mark_emblem_kongbu": {
           "name": "恐怖纹章",
@@ -3080,15 +3080,15 @@
         },
         "mark_liemoxueyin": {
           "name": "猎魔血印",
-          "description": "每回合失去20点体力 自身每级强化使自身受到伤害增加20点"
+          "description": "每回合<damage>失去20点体力</damage> 自身每级强化使自身<damage>受到伤害增加20点</damage>"
         },
         "mark_anyingjisheng": {
           "name": "暗影寄生",
-          "description": "无法恢复体力"
+          "description": "<debuff>无法恢复体力</debuff>"
         },
         "mark_moji": {
           "name": "魔祭",
-          "description": "主动换场将使上场精灵随机降低一项能力"
+          "description": "主动换场将使上场精灵<debuff>随机降低一项能力</debuff>"
         }
       },
       "skill": {
@@ -3102,7 +3102,7 @@
         },
         "skill_yingzhichu": {
           "name": "影之触",
-          "description": "消耗1个<mark>seven-purgatories-community:mark_yingzi</mark>使伤害增加50%"
+          "description": "消耗1个<mark>seven-purgatories-community:mark_yingzi</mark>使<damage>伤害增加50%</damage>"
         },
         "skill_yinghuanrao": {
           "name": "影环绕",
@@ -3118,15 +3118,15 @@
         },
         "skill_yingzimofang": {
           "name": "影子模仿",
-          "description": "对手具有<mark>seven-purgatories-community:mark_wuying</mark>时消耗1个<mark>seven-purgatories-community:mark_yingzi</mark>复制对手1项强化"
+          "description": "对手具有<mark>seven-purgatories-community:mark_wuying</mark>时消耗1个<mark>seven-purgatories-community:mark_yingzi</mark><buff>复制对手1项强化</buff>"
         },
         "skill_heiren": {
           "name": "黑刃",
-          "description": "消耗1个<mark>seven-purgatories-community:mark_yingzi</mark>增加50点威力"
+          "description": "消耗1个<mark>seven-purgatories-community:mark_yingzi</mark><damage>增加50点威力</damage>"
         },
         "skill_feisanbianfu": {
           "name": "飞散蝙蝠",
-          "description": "连击2~3次 连击2次时无视Miss使自身获得1个<mark>seven-purgatories-community:mark_yingzi</mark>"
+          "description": "<buff>连击2~3次</buff> <buff>连击2次</buff>时无视Miss使自身获得1个<mark>seven-purgatories-community:mark_yingzi</mark>"
         },
         "skill_jiaodaoying": {
           "name": "角刀影",
@@ -3146,11 +3146,11 @@
         },
         "skill_yingzhiheiqiang": {
           "name": "影之黑枪",
-          "description": "消耗2个<mark>seven-purgatories-community:mark_yingzi</mark>必定暴击"
+          "description": "消耗2个<mark>seven-purgatories-community:mark_yingzi</mark><buff>必定暴击</buff>"
         },
         "skill_yingmodenixi": {
           "name": "影魔的逆袭",
-          "description": "消耗6个<mark>seven-purgatories-community:mark_yingzi</mark>威力4倍且<guaranteedHit>必中</guaranteedHit>"
+          "description": "消耗6个<mark>seven-purgatories-community:mark_yingzi</mark><damage>威力4倍</damage>且<guaranteedHit>必中</guaranteedHit>"
         },
         "skill_zhuangji": {
           "name": "撞击",
@@ -3166,7 +3166,7 @@
         },
         "skill_shihun": {
           "name": "噬魂",
-          "description": "附加自身最大体力13%的伤害 最多115点"
+          "description": "<damage>附加自身最大体力13%的伤害</damage> 最多115点"
         },
         "skill_rougou": {
           "name": "肉钩",
@@ -3174,15 +3174,15 @@
         },
         "skill_fulan": {
           "name": "腐烂",
-          "description": "消耗50点体力附加100点伤害"
+          "description": "<damage>消耗50点体力，附加100点伤害</damage>"
         },
         "skill_aoshi": {
           "name": "傲视",
-          "description": "使自身获得<markName>异常免疫</markName>"
+          "description": "使自身获得<mark>mark_mianyiyichang</mark>"
         },
         "skill_mangshi": {
           "name": "莽食",
-          "description": "【🍽️】击败对手时恢复自身最大体力的25%"
+          "description": "【🍽️】击败对手时<heal>恢复自身最大体力的25%</heal>"
         },
         "skill_nieyao": {
           "name": "啮咬",
@@ -3202,7 +3202,7 @@
         },
         "skill_haoshixukong": {
           "name": "浩噬虚空",
-          "description": "<guaranteedHit>必中</guaranteedHit> 附加自身最大体力9%的伤害 最多115点"
+          "description": "<guaranteedHit>必中</guaranteedHit> <damage>附加自身最大体力9%的伤害</damage> 最多115点"
         },
         "skill_shixiongzhen": {
           "name": "食凶阵",
@@ -3218,7 +3218,7 @@
         },
         "skill_dashiyan": {
           "name": "大食宴",
-          "description": "【🍽️】<guaranteedHit>必中</guaranteedHit> 50%清除对手1项强化并强化自身1级"
+          "description": "【🍽️】<guaranteedHit>必中</guaranteedHit> 50%<buff>清除对手1项强化</buff>并<buff>强化自身1级</buff>"
         },
         "skill_moguang": {
           "name": "魔光",
@@ -3278,7 +3278,7 @@
         },
         "skill_xishengzhili": {
           "name": "牺牲之力",
-          "description": "具有<mark>seven-purgatories-community:mark_moguiqiyue</mark>时消耗50点体力<damage>增加50点威力</damage>"
+          "description": "具有<mark>seven-purgatories-community:mark_moguiqiyue</mark>时<damage>消耗50点体力，增加50点威力</damage>"
         },
         "skill_shimoshengyan": {
           "name": "噬魔盛宴",
@@ -3298,11 +3298,11 @@
         },
         "skill_jueqingdaji": {
           "name": "绝情打击",
-          "description": "对手具有弱化时增加40点威力"
+          "description": "对手具有弱化时<damage>增加40点威力</damage>"
         },
         "skill_mohuasiguang": {
           "name": "魔化死光",
-          "description": "对手具有弱化时附加30点固伤"
+          "description": "对手具有弱化时<damage>附加30点固伤</damage>"
         },
         "skill_anzhijuexing": {
           "name": "暗之觉醒",
@@ -3326,7 +3326,7 @@
         },
         "skill_yingzhichuanji": {
           "name": "影之穿击",
-          "description": "先制+1"
+          "description": "<buff>先制+1</buff>"
         },
         "skill_zuzhoufengbao": {
           "name": "诅咒风暴",
@@ -3346,7 +3346,7 @@
         },
         "skill_xuruozhansha": {
           "name": "虚弱斩杀",
-          "description": "对手总弱化＞4级时威力2倍"
+          "description": "对手总弱化＞4级时<damage>威力2倍</damage>"
         },
         "skill_nuqi": {
           "name": "怒气",
@@ -3362,19 +3362,19 @@
         },
         "skill_fennuxuantie": {
           "name": "愤怒玄铁",
-          "description": "附加自身怒气值50%的威力"
+          "description": "<damage>附加自身怒气值50%的威力</damage>"
         },
         "skill_fennuxingchui": {
           "name": "愤怒星锤",
-          "description": "附加自身怒气值的固伤"
+          "description": "<damage>附加自身怒气值的固伤</damage>"
         },
         "skill_nuqimingyan": {
           "name": "怒气冥焰",
-          "description": "具有<mark>seven-purgatories-community:mark_nutong</mark>时恢复造成伤害25%的怒气"
+          "description": "具有<mark>seven-purgatories-community:mark_nutong</mark>时<rage>恢复造成伤害25%的怒气</rage>"
         },
         "skill_fennucishi": {
           "name": "愤怒磁石",
-          "description": "吸收对手20点怒气并<heal>恢复自身最大体力的25%</heal> 对手怒气＜40点时无效"
+          "description": "<rage>吸收对手20点怒气</rage>并<heal>恢复自身最大体力的25%</heal> 对手<rage>怒气＜40点</rage>时无效"
         },
         "skill_nujiafangyu": {
           "name": "怒甲防御",
@@ -3382,7 +3382,7 @@
         },
         "skill_kuangbaofeixing": {
           "name": "狂暴飞星",
-          "description": "<strong>先制+1</strong>"
+          "description": "<buff>先制+1</buff>"
         },
         "skill_kuangbaoshouchui": {
           "name": "狂暴手锤",
@@ -3394,23 +3394,23 @@
         },
         "skill_nubukee": {
           "name": "怒不可遏",
-          "description": "<guaranteedHit>必中</guaranteedHit> 50%恢复自身35点怒气"
+          "description": "<guaranteedHit>必中</guaranteedHit> 50%<rage>恢复自身35点怒气</rage>"
         },
         "skill_baonuxuantie": {
           "name": "暴怒玄铁",
-          "description": "具有<mark>seven-purgatories-community:mark_nutong</mark>时附加自身怒气值50%的暴击率"
+          "description": "具有<mark>seven-purgatories-community:mark_nutong</mark>时<buff>附加自身怒气值50%的暴击率</buff>"
         },
         "skill_xuanzhuanlianchui": {
           "name": "旋转连锤",
-          "description": "具有<mark>seven-purgatories-community:mark_nutong</mark>时以自身怒气值的概率连击2次"
+          "description": "具有<mark>seven-purgatories-community:mark_nutong</mark>时以<rage>自身怒气值</rage>的概率<buff>连击2次</buff>"
         },
         "skill_shiqulizhi": {
           "name": "失去理智",
-          "description": "具有防御类强化时弱化1级并回满怒气"
+          "description": "具有防御类强化时<debuff>弱化1级</debuff>并<rage>回满怒气</rage> 持有<mark>seven-purgatories-community:mark_emblem_lizhi</mark>时有50%概率<buff>保留强化</buff>"
         },
         "skill_baonuxingchui": {
           "name": "暴怒星锤",
-          "description": "附加自身怒气值的威力"
+          "description": "<damage>附加自身怒气值的威力</damage>"
         },
         "skill_heiji": {
           "name": "黑寂",
@@ -3422,11 +3422,11 @@
         },
         "skill_jihen": {
           "name": "记恨",
-          "description": "命中后在场期间 若本回合造成的伤害低于对手 则下回合暴击率提升35个百分点"
+          "description": "命中后在场期间 若本回合造成的伤害低于对手 则下回合<buff>暴击率提升35个百分点</buff>"
         },
         "skill_heixi": {
           "name": "黑袭",
-          "description": "未暴击时增加45点威力"
+          "description": "未暴击时<damage>增加45点威力</damage>"
         },
         "skill_shunxi": {
           "name": "吮袭",
@@ -3438,7 +3438,7 @@
         },
         "skill_jidu": {
           "name": "嫉妒",
-          "description": "清除对手物防强化"
+          "description": "<buff>清除对手物防强化</buff>"
         },
         "skill_jinzhang": {
           "name": "紧张",
@@ -3450,7 +3450,7 @@
         },
         "skill_jipo": {
           "name": "急迫",
-          "description": "先制+1"
+          "description": "<buff>先制+1</buff>"
         },
         "skill_henzhirugu": {
           "name": "恨之入骨",
@@ -3466,11 +3466,11 @@
         },
         "skill_chaoyue": {
           "name": "超越",
-          "description": "击败对手时<heal>恢复自身=对手剩余的体力</heal>"
+          "description": "击败对手时<heal>回复体力</heal>，回复量等于对手受击前的剩余体力"
         },
         "skill_yayi": {
           "name": "压抑",
-          "description": "连击数=对手存活精灵数"
+          "description": "<buff>连击数=对手存活精灵数</buff>"
         },
         "skill_guilian": {
           "name": "鬼炼",
@@ -3482,19 +3482,19 @@
         },
         "skill_jianqie": {
           "name": "剪切",
-          "description": "对手具有<mark>seven-purgatories-community:mark_liemoxueyin</mark>时造成伤害提高50%"
+          "description": "对手具有<mark>seven-purgatories-community:mark_liemoxueyin</mark>时<damage>造成伤害提高50%</damage>"
         },
         "skill_xiqulinghun": {
           "name": "吸取灵魂",
-          "description": "吸收对手因<mark>seven-purgatories-community:mark_liemoxueyin</mark>损失的体力"
+          "description": "命中后，回合结束时<heal>回复体力</heal>，回复量等于对手本回合因<mark>seven-purgatories-community:mark_liemoxueyin</mark>损失的体力"
         },
         "skill_heiandanmu": {
           "name": "黑暗弹幕",
-          "description": "连击2~3次"
+          "description": "<buff>连击2~3次</buff>"
         },
         "skill_moyanchongji": {
           "name": "魔眼冲击",
-          "description": "无视对手双防强化"
+          "description": "<buff>无视对手双防强化</buff>"
         },
         "skill_yingyi": {
           "name": "影移",
@@ -3506,7 +3506,7 @@
         },
         "skill_liemoshaying": {
           "name": "猎魔煞影",
-          "description": "先制+1 对手具有<mark>seven-purgatories-community:mark_liemoxueyin</mark>时<guaranteedHit>必中</guaranteedHit>"
+          "description": "<buff>先制+1</buff> 对手具有<mark>seven-purgatories-community:mark_liemoxueyin</mark>时<guaranteedHit>必中</guaranteedHit>"
         },
         "skill_anyingjisheng": {
           "name": "暗影寄生",
@@ -3514,7 +3514,7 @@
         },
         "skill_emoshenpanri": {
           "name": "恶魔审判日",
-          "description": "<guaranteedHit>必中</guaranteedHit> 10%使对手<mark>mark_kongju</mark> 使环境变为<mark>mark_global_yemu</mark>"
+          "description": "<guaranteedHit>必中</guaranteedHit> 10%使对手<mark>mark_kongju</mark> 持有<mark>seven-purgatories-community:mark_emblem_kongbu</mark>时概率提高至20% 使环境变为<mark>mark_global_yemu</mark>"
         },
         "skill_kongbuguanghuan": {
           "name": "恐怖光环",
