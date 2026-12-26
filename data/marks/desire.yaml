@@ -47,6 +47,7 @@
 - id: mark_yingzitishen
   config:
     persistent: true
+    keepOnSwitchOut: true
   behaviors:
     - useId: halve-next-incoming-damage
       definitionId:

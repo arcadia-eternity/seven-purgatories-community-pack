@@ -46,6 +46,7 @@
   config:
     duration: 5
     persistent: false
+    keepOnSwitchOut: true
     durationClock:
       kind: globalRound
       start: nextRound

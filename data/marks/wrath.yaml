@@ -20,6 +20,7 @@
 - id: mark_nutong
   config:
     persistent: false
+    keepOnSwitchOut: true
     duration: 5
     stackable: false
     stackStrategy: refresh

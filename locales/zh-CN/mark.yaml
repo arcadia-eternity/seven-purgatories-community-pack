@@ -12,7 +12,7 @@ mark_wuying:
   description: <debuff>速度值降低20点</debuff>1回合
 mark_yingzitishen:
   name: 影子替身
-  description: <damage>受到伤害减半</damage>
+  description: <damage>受到伤害减半</damage>。换场保留
 mark_ability_baoshi:
   name: 暴食
   description: 造成伤害＜100点时<heal>恢复自身当前体力的9%</heal>
@@ -21,7 +21,7 @@ mark_emblem_tanshi:
   description: 使食系技能解除自身<status>不良</status>
 mark_shixiongzhen:
   name: 食凶阵
-  description: 每回合使用技能都能增加<rage>15点怒气</rage>
+  description: 每回合使用技能都能增加<rage>15点怒气</rage>。换场保留
 mark_yishang_sanhuihe:
   name: 易伤
   description: 受到伤害增加<damage>50%</damage>
@@ -54,7 +54,7 @@ mark_emblem_lizhi:
   description: 使失去理智50%<buff>不弱化</buff>
 mark_nutong:
   name: 怒瞳
-  description: <rage>恢复受到伤害10%的怒气</rage>
+  description: <rage>恢复受到伤害10%的怒气</rage>。换场保留
 mark_dihui:
   name: 诋毁
   description: 若主动换场则使上场精灵直接<damage>损失90体力值</damage>
