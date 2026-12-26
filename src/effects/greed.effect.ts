@@ -112,17 +112,17 @@ export class DrainRageWithContract {
       triggers: [T.OnHit],
       parameters: { rageLoss },
       operations: [
-        { operation: 'reduceRage', target: 'opponentPlayer', parameters: { rageLoss } },
-        { operation: 'addRage', target: 'selfPlayer' },
+        { operation: 'reduceRage', target: 'skillTarget', parameters: { rageLoss } },
+        { operation: 'addRage', target: 'self' },
       ],
       markRelations: [{ operation: 'check', target: 'self', markId: content.id('mark_moguiqiyue') }],
       apply(ctx) {
-        const opponent = ctx.read(targets.opponentPlayer.first())
+        const opponent = ctx.parent.actualTarget
         if (!opponent || !conditions.selfUsesSkill(ctx) || !activeMark(ctx.parent.pet, CONTRACT)) return
         const before = opponent.currentRage
         ops.reduceRage(rageLoss)(ctx, [opponent])
         const drained = before - opponent.currentRage
-        if (drained > 0) ops.addRage(drained)(ctx, [ctx.parent.origin])
+        if (drained > 0) ops.addRage(drained)(ctx, [ctx.parent.pet])
       },
     })
   }
@@ -137,7 +137,7 @@ export class RecoverRageWithContract {
       triggers: [T.OnHit],
       markRelations: [{ operation: 'check', target: 'self', markId: content.id('mark_moguiqiyue') }],
       when: ctx => Boolean(conditions.selfUsesSkill(ctx) && activeMark(ctx.parent.pet, CONTRACT)),
-      apply: targets.selfPlayer.apply(ops.addRage(20)),
+      apply: targets.ownerPet.apply(ops.addRage(20)),
     })
   }
 }
@@ -178,16 +178,16 @@ export class ConvertRemainingRageToHp {
       sourceKind: 'skill',
       triggers: [T.OnHit],
       operations: [
-        { operation: 'reduceRage', target: 'selfPlayer' },
+        { operation: 'reduceRage', target: 'self' },
         { operation: 'heal', target: 'self' },
       ],
       markRelations: [{ operation: 'check', target: 'self', markId: content.id('mark_moguiqiyue') }],
       apply(ctx) {
         if (!conditions.selfUsesSkill(ctx)) return
-        const { origin, pet } = ctx.parent
-        const before = origin.currentRage
-        ops.reduceRage(before)(ctx, [origin])
-        const spent = before - origin.currentRage
+        const { pet } = ctx.parent
+        const before = pet.currentRage
+        ops.reduceRage(before)(ctx, [pet])
+        const spent = before - pet.currentRage
         if (spent > 0) ops.heal(Math.floor(spent * (activeMark(pet, CONTRACT) ? 2.5 : 2)))(ctx, [pet])
       },
     })

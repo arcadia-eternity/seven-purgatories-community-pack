@@ -62,7 +62,8 @@ export class GainRageOnOpposingStatus {
       parameters: { rageGain },
       operations: [{ operation: 'addRage', target: 'self', parameters: { rageGain } }],
       apply(ctx) {
-        if (!conditions.ownerIsActive(ctx) || conditions.ownerUsesSkill(ctx) || ctx.parent.category !== 'Status') return
+        if (!conditions.ownerIsActive(ctx) || ctx.parent.category !== 'Status') return
+        if (ctx.parent.origin !== ctx.read(targets.opponentPlayer.first())) return
         targets.ownerPet.apply(ops.addRage(rageGain))(ctx)
       },
     })
@@ -79,7 +80,7 @@ export class HalfRagePower {
       operations: ['addPower'],
       apply(ctx) {
         if (conditions.selfUsesSkill(ctx))
-          ops.addPower(Math.floor(ctx.parent.origin.currentRage / 2))(ctx, [ctx.parent])
+          ops.addPower(Math.floor(ctx.parent.pet.currentRage / 2))(ctx, [ctx.parent])
       },
     })
   }
@@ -94,7 +95,7 @@ export class RagePower {
       triggers: [T.BeforeHit],
       operations: ['addPower'],
       apply(ctx) {
-        if (conditions.selfUsesSkill(ctx)) ops.addPower(ctx.parent.origin.currentRage)(ctx, [ctx.parent])
+        if (conditions.selfUsesSkill(ctx)) ops.addPower(ctx.parent.pet.currentRage)(ctx, [ctx.parent])
       },
     })
   }
@@ -111,7 +112,7 @@ export class RageBonusDamage {
       apply(ctx) {
         if (!conditions.selfUsesSkill(ctx) || ctx.parent.origin.trigger === 'effect') return
         const cast = contexts.nearestSkillUse(ctx)
-        if (cast) ops.modifyDamage({ percent: 0, delta: cast.origin.currentRage })(ctx, [ctx.parent])
+        if (cast) ops.modifyDamage({ percent: 0, delta: cast.pet.currentRage })(ctx, [ctx.parent])
       },
     })
   }
@@ -124,13 +125,13 @@ export class GainRageFromDamageDealt {
       id: content.id('gain-quarter-damage-as-rage-with-wrathful-gaze'),
       sourceKind: 'skill',
       triggers: [T.OnDamage],
-      operations: [{ operation: 'addRage', target: 'selfPlayer' }],
+      operations: [{ operation: 'addRage', target: 'self' }],
       markRelations: [{ operation: 'check', target: 'self', markId: content.id('mark_nutong') }],
       apply(ctx) {
         if (!conditions.selfUsesSkill(ctx) || ctx.parent.origin.trigger === 'effect') return
         const cast = contexts.nearestSkillUse(ctx)
         if (cast && hasMark(cast.pet, content.id('mark_nutong')))
-          ops.addRage(Math.floor((ctx.parent.result?.hpLoss ?? 0) / 4))(ctx, [cast.origin])
+          ops.addRage(Math.floor((ctx.parent.result?.hpLoss ?? 0) / 4))(ctx, [cast.pet])
       },
     })
   }
@@ -147,16 +148,16 @@ export class DrainRageAndHeal {
       triggers: [T.OnHit],
       parameters: { healMaxHpPercent, rageLoss },
       operations: [
-        { operation: 'reduceRage', target: 'opponentPlayer', parameters: { rageLoss } },
-        { operation: 'addRage', target: 'selfPlayer' },
+        { operation: 'reduceRage', target: 'skillTarget', parameters: { rageLoss } },
+        { operation: 'addRage', target: 'self' },
         { operation: 'healByMaxHp', target: 'self', parameters: { healMaxHpPercent } },
       ],
       apply(ctx) {
-        const target = ctx.parent.actualTarget?.owner
+        const target = ctx.parent.actualTarget
         if (!conditions.selfUsesSkill(ctx) || !target || target.currentRage < 40) return
         const before = target.currentRage
         ops.reduceRage(rageLoss)(ctx, [target])
-        ops.addRage(Math.max(0, before - target.currentRage))(ctx, [ctx.parent.origin])
+        ops.addRage(Math.max(0, before - target.currentRage))(ctx, [ctx.parent.pet])
         ops.healByMaxHp(healMaxHpPercent)(ctx, [ctx.parent.pet])
       },
     })
@@ -186,9 +187,9 @@ export class GainRageHalfChance {
       sourceKind: 'skill',
       parameters: { chance },
       triggers: [T.OnHit],
-      operations: [{ operation: 'addRage', target: 'selfPlayer', parameters: { triggerChance: chance } }],
+      operations: [{ operation: 'addRage', target: 'self', parameters: { triggerChance: chance } }],
       apply(ctx) {
-        if (conditions.selfUsesSkill(ctx) && conditions.chance(chance)(ctx)) ops.addRage(35)(ctx, [ctx.parent.origin])
+        if (conditions.selfUsesSkill(ctx) && conditions.chance(chance)(ctx)) ops.addRage(35)(ctx, [ctx.parent.pet])
       },
     })
   }
@@ -205,7 +206,7 @@ export class GazeRageCrit {
       markRelations: [{ operation: 'check', target: 'self', markId: content.id('mark_nutong') }],
       apply(ctx) {
         if (conditions.selfUsesSkill(ctx) && hasMark(ctx.parent.pet, content.id('mark_nutong')))
-          ops.addCritRate(ctx.parent.origin.currentRage / 2)(ctx, [ctx.parent])
+          ops.addCritRate(ctx.parent.pet.currentRage / 2)(ctx, [ctx.parent])
       },
     })
   }
@@ -226,7 +227,7 @@ export class GazeRageExtraHit {
         if (
           conditions.selfUsesSkill(ctx) &&
           hasMark(ctx.parent.pet, content.id('mark_nutong')) &&
-          conditions.chance(ctx.parent.origin.currentRage + ctx.read(bonus))(ctx)
+          conditions.chance(ctx.parent.pet.currentRage + ctx.read(bonus))(ctx)
         )
           ops.addMultihitResult(1)(ctx, [ctx.parent])
       },
@@ -246,7 +247,7 @@ export class SpendDefensiveBoosts {
       operations: [
         { operation: 'changeStatStage', target: 'self', stat: 'def', direction: 'down' },
         { operation: 'changeStatStage', target: 'self', stat: 'spd', direction: 'down' },
-        { operation: 'addRage', target: 'selfPlayer' },
+        { operation: 'addRage', target: 'self' },
       ],
       markRelations: [
         { operation: 'check', target: 'self', markId: ['stat_stage_def_up', 'stat_stage_spd_up'] },
@@ -259,7 +260,8 @@ export class SpendDefensiveBoosts {
         if (!boosted.length) return
         if (!(hasMark(pet, content.id('mark_emblem_lizhi')) && conditions.chance(preserveBoostChance)(ctx)))
           for (const stat of boosted) ops.changeStatStage(stat, -1)(ctx, [pet])
-        ops.addRage(ctx.parent.origin.maxRage - ctx.parent.origin.currentRage)(ctx, [ctx.parent.origin])
+        const limit = (pet as Pet & { maxRage?: number }).maxRage ?? ctx.parent.origin.maxRage
+        ops.addRage(limit - pet.currentRage)(ctx, [pet])
       },
     })
   }

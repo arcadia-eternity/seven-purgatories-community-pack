@@ -271,7 +271,7 @@ export class RestoreRageOnCast {
       sourceKind: 'petMark',
       triggers: [T.AfterUseSkillCheck],
       when: ctx => Boolean(conditions.ownerUsesSkill(ctx) && conditions.markInCountingRound(ctx)),
-      apply: targets.selfPlayer.apply(ops.addRage(15)),
+      apply: targets.ownerPet.apply(ops.addRage(15)),
     })
   }
 }
