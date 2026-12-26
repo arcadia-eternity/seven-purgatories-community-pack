@@ -64,9 +64,10 @@ function setup(t, { move, mark, holder = 'rear' } = {}) {
   const turn = new TurnContext(battle)
   const run = phase => assert.equal(battle.phaseManager.run(phase).success, true)
   run(new BattleStartPhase(battle))
-  function cast(pet = rear) {
+  function cast(pet = rear, recipient) {
     const skill = pet.skills[0]
     const use = new UseSkillContext(turn, pet.owner, pet, skill.target, skill)
+    if (recipient) use.setActualTarget(recipient)
     use.hitOverrides.push({ willHit: true, priority: 1000 })
     run(new SkillPhase(use))
     assert.ok(use.landedHitCount > 0)
@@ -98,3 +99,16 @@ test('意志夺取击倒原目标时吸取实际余额，不能抽取升位搭�
   assert.equal(partner.owner.activePet, partner)
   assert.deepEqual([front.currentRage, rear.currentRage, target.currentRage, partner.currentRage], [20, 85, 50, 80])
 })
+
+for (const move of ['chaoyue', 'mangshi', 'shimo']) {
+  test(move + ' 击倒搭档不会获得击败对手的奖励', t => {
+    const { front, rear, cast } = setup(t, { move })
+    rear.currentHp = 100
+    rear.currentRage = 100
+    front.currentHp = 1
+    cast(rear, front)
+    assert.equal(front.isAlive, false)
+    assert.equal(rear.currentHp, 100)
+    assert.equal(rear.marks.some(mark => mark.baseId.startsWith('stat_stage_') && mark.baseId.endsWith('_up')), false)
+  })
+}

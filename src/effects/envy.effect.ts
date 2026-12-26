@@ -191,7 +191,7 @@ export class DefeatDrain {
         if (
           conditions.selfUsesSkill(ctx) &&
           killer &&
-          target !== killer &&
+          target.owner !== killer.owner &&
           parent.type === 'damage' &&
           parent.result?.origin.trigger !== 'effect' &&
           parent.result?.hpBefore

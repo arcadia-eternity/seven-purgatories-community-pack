@@ -141,7 +141,7 @@ export class HealQuarterOnKnockout {
       operations: [{ operation: 'healByMaxHp', target: 'self', parameters: { healMaxHpPercent } }],
       apply(ctx) {
         const pet = ctx.parent.killer
-        if (pet && ctx.parent.target !== pet && conditions.selfUsesSkill(ctx))
+        if (pet && ctx.parent.target.owner !== pet.owner && conditions.selfUsesSkill(ctx))
           ops.healByMaxHp(healMaxHpPercent)(ctx, [pet])
       },
     })

@@ -241,7 +241,7 @@ export class BoostRandomStatOnDirectDefeat {
       ),
       apply(ctx) {
         const skill = ctx.read(targets.sourceSkill.first())
-        if (!skill || ctx.parent.skill !== skill || !ctx.parent.killer || ctx.parent.killer === ctx.parent.target)
+        if (!skill || ctx.parent.skill !== skill || !ctx.parent.killer || ctx.parent.killer.owner === ctx.parent.target.owner)
           return
         const stat = combatStats[ctx.read(randomCombatStat)]
         if (stat) ops.changeStatStage(stat, 1)(ctx, [ctx.parent.killer])
