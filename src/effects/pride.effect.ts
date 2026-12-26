@@ -1,3 +1,4 @@
+import { combatStats, boosts } from './stat-stages'
 import {
   defineCodeEffect,
   numberParam,
@@ -15,7 +16,6 @@ import {
   contexts,
 } from '@arcadia-eternity/content-sdk'
 
-const combatStats = ['atk', 'def', 'spa', 'spd', 'spe'] as const
 const randomCombatStat = values.randomInt(0, combatStats.length - 1)
 
 function positiveStages(pet: Pet) {
@@ -154,6 +154,10 @@ export class GainPowerWithFewerBoosts {
       id: content.id('gain-thirty-power-with-fewer-boosts'),
       sourceKind: 'skill',
       triggers: [T.BeforeHit],
+      markRelations: [
+        { operation: 'check', target: 'self', markId: boosts },
+        { operation: 'check', target: 'skillTarget', markId: boosts },
+      ],
       when: ctx =>
         Boolean(
           conditions.selfUsesSkill(ctx) &&
@@ -212,7 +216,9 @@ export class LowerIncomingRandomStat {
       id: content.id('lower-incoming-random-stat-on-voluntary-switch'),
       sourceKind: 'petMark',
       triggers: [T.OnOwnerSwitchOut],
-      operations: [{ operation: 'changeStatStage', direction: 'down' }],
+      operations: combatStats.map(
+        stat => ({ operation: 'changeStatStage', target: 'ally', stat, direction: 'down' }) as const,
+      ),
       apply(ctx) {
         // Voluntary switches are turn actions. Faint replacements have the battle as their parent.
         if (ctx.parent.parent.type !== 'turn') return
@@ -230,7 +236,9 @@ export class BoostRandomStatOnDirectDefeat {
       id: content.id('boost-random-stat-on-direct-defeat'),
       sourceKind: 'skill',
       triggers: [T.OnDefeat],
-      operations: [{ operation: 'changeStatStage', target: 'self', direction: 'up' }],
+      operations: combatStats.map(
+        stat => ({ operation: 'changeStatStage', target: 'self', stat, direction: 'up' }) as const,
+      ),
       apply(ctx) {
         const skill = ctx.read(targets.sourceSkill.first())
         if (!skill || ctx.parent.skill !== skill || !ctx.parent.killer || ctx.parent.killer === ctx.parent.target)
@@ -250,6 +258,10 @@ export class ReduceDamageWithMoreBoosts {
       id: content.id('reduce-incoming-damage-with-more-boosts'),
       sourceKind: 'petMark',
       triggers: [T.OnBeforeCalculateDamage],
+      markRelations: [
+        { operation: 'check', target: 'self', markId: boosts },
+        { operation: 'check', target: 'opponent', markId: boosts },
+      ],
       parameters: { damagePercent },
       operations: [{ operation: 'modifyDamage', parameters: { damagePercent } }],
       apply(ctx) {
@@ -280,6 +292,7 @@ export class LoseHpPerBoostAndDrain {
       id: content.id('lose-hp-per-boost-and-drain-on-soul-absorption'),
       sourceKind: 'petMark',
       triggers: [T.OnHit, T.TurnEnd],
+      markRelations: [{ operation: 'check', target: 'self', markId: boosts }],
       operations: [
         { operation: 'dealDamage', target: 'self' },
         { operation: 'heal', target: 'opponent' },

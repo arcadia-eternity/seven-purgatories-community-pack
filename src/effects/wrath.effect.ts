@@ -244,10 +244,14 @@ export class SpendDefensiveBoosts {
       triggers: [T.BeforeHit],
       parameters: { preserveBoostChance },
       operations: [
-        { operation: 'changeStatStage', target: 'self', direction: 'down' },
+        { operation: 'changeStatStage', target: 'self', stat: 'def', direction: 'down' },
+        { operation: 'changeStatStage', target: 'self', stat: 'spd', direction: 'down' },
         { operation: 'addRage', target: 'selfPlayer' },
       ],
-      markRelations: [{ operation: 'check', target: 'self', markId: content.id('mark_emblem_lizhi') }],
+      markRelations: [
+        { operation: 'check', target: 'self', markId: ['stat_stage_def_up', 'stat_stage_spd_up'] },
+        { operation: 'check', target: 'self', markId: content.id('mark_emblem_lizhi') },
+      ],
       apply(ctx) {
         if (!conditions.selfUsesSkill(ctx)) return
         const pet = ctx.parent.pet

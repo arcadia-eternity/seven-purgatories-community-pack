@@ -1,3 +1,4 @@
+import { combatStats, boosts } from './stat-stages'
 import {
   defineCodeEffect,
   numberParam,
@@ -43,6 +44,7 @@ export class HealPerShadow {
       id: content.id('heal-20-per-shadow-gained'),
       sourceKind: 'petMark',
       triggers: [T.OnAnyMarkAdded, T.OnStack],
+      markRelations: [{ operation: 'check', target: 'self', markId: content.id('mark_yingzi') }],
       operations: [{ operation: 'heal', target: 'self' }],
       apply(ctx) {
         if (ctx.trigger === T.OnAnyMarkAdded) return HealPerShadow.onFirst(ctx, content)
@@ -249,18 +251,18 @@ export class CopyBoost {
       sourceKind: 'skill',
       triggers: [T.BeforeHit],
       operations: [
-        { operation: 'changeStatStage', target: 'self', direction: 'up' },
+        ...combatStats.map(stat => ({ operation: 'changeStatStage', target: 'self', stat, direction: 'up' }) as const),
         { operation: 'consumeStacks', target: 'self', parameters: { cost } },
       ],
       markRelations: [
+        { operation: 'check', target: 'skillTarget', markId: boosts },
         { operation: 'consume', target: 'self', markId: content.id('mark_yingzi'), parameters: { cost } },
         { operation: 'check', target: 'skillTarget', markId: content.id('mark_wuying') },
       ],
       apply(ctx) {
         const target = ctx.parent.actualTarget
         if (!conditions.selfUsesSkill(ctx) || !target || !markOn(target, content.id('mark_wuying'))) return
-        const stats = ['atk', 'def', 'spa', 'spd', 'spe'] as const
-        const candidates = stats.flatMap(stat => {
+        const candidates = combatStats.flatMap(stat => {
           const boost = markOn(target, 'stat_stage_' + stat + '_up')
           return boost ? [{ stat, levels: boost.stack }] : []
         })

@@ -1,3 +1,4 @@
+import { combatStats, boosts, drops } from './stat-stages'
 import {
   conditions,
   defineEffectState,
@@ -137,7 +138,7 @@ export class Slander {
       triggers: [T.OnOwnerSwitchIn],
       parameters: { damage },
       operations: [
-        { operation: 'dealDamage', parameters: { damage } },
+        { operation: 'dealDamage', target: 'self', parameters: { damage } },
         { operation: 'removeMark', target: 'self' },
       ],
       apply(ctx) {
@@ -237,6 +238,10 @@ export class EnvyReduction {
       id: content.id('reduce-damage-when-all-stages-trail'),
       sourceKind: 'petMark',
       triggers: [T.OnBeforeCalculateDamage],
+      markRelations: [
+        { operation: 'check', target: 'self', markId: [...boosts, ...drops] },
+        { operation: 'check', target: 'opponent', markId: [...boosts, ...drops] },
+      ],
       parameters: { damagePercent },
       operations: [{ operation: 'modifyDamage', parameters: { damagePercent } }],
       apply(ctx) {
@@ -244,7 +249,7 @@ export class EnvyReduction {
         const owner = ctx.parent.target
         const rival = ctx.read(targets.opponentActive.first())
         if (!rival) return
-        const differences = ['atk', 'def', 'spa', 'spd', 'spe'].map(s => stage(rival, s) - stage(owner, s))
+        const differences = combatStats.map(s => stage(rival, s) - stage(owner, s))
         if (differences.every(d => d >= 0) && differences.some(d => d > 0))
           ops.modifyDamage({ percent: damagePercent, delta: 0 })(ctx, [ctx.parent])
       },

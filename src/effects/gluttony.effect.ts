@@ -1,3 +1,4 @@
+import { combatStats, boosts } from './stat-stages'
 import {
   defineCodeEffect,
   numberParam,
@@ -310,14 +311,24 @@ export class ConsumeOneBoost {
       sourceKind: 'skill',
       parameters: { chance },
       triggers: [T.BeforeHit],
+      markRelations: [{ operation: 'check', target: 'skillTarget', markId: boosts }],
       operations: [
         { operation: 'clearStatStages', target: 'skillTarget' },
-        { operation: 'changeStatStage', target: 'self', direction: 'up', parameters: { triggerChance: chance } },
+        ...combatStats.map(
+          stat =>
+            ({
+              operation: 'changeStatStage',
+              target: 'self',
+              stat,
+              direction: 'up',
+              parameters: { triggerChance: chance },
+            }) as const,
+        ),
       ],
       apply(ctx) {
         const target = ctx.parent.actualTarget
         if (!target || !conditions.selfUsesSkill(ctx)) return
-        const stats = (['atk', 'def', 'spa', 'spd', 'spe'] as const).filter(stat =>
+        const stats = combatStats.filter(stat =>
           target.marks.some(m => m.isActive && !m.isSuppressed && m.baseId === 'stat_stage_' + stat + '_up'),
         )
         if (!stats.length || !conditions.chance(chance)(ctx)) return

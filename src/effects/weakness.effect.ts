@@ -1,3 +1,4 @@
+import { combatStats, drops } from './stat-stages'
 import {
   conditions,
   effect,
@@ -12,8 +13,6 @@ import {
   contexts,
   numberParam,
 } from '@arcadia-eternity/content-sdk'
-
-const stats = ['atk', 'def', 'spa', 'spd', 'spe'] as const
 
 function weakeningStages(pet: Pet | undefined) {
   let total = 0
@@ -37,6 +36,7 @@ export class PowerAgainstWeakening {
       id: content.id('add-40-power-against-weakened-target'),
       sourceKind: 'skill',
       triggers: [T.BeforeHit],
+      markRelations: [{ operation: 'check', target: 'skillTarget', markId: drops }],
       when: ctx => Boolean(conditions.selfUsesSkill(ctx) && weakeningStages(ctx.parent.actualTarget) > 0),
       apply: contexts.skillUse.apply(ops.addPower(40)),
     })
@@ -50,6 +50,7 @@ export class DamageAgainstWeakening {
       id: content.id('add-30-direct-damage-against-weakened-target'),
       sourceKind: 'skill',
       triggers: [T.OnBeforeCalculateDamage],
+      markRelations: [{ operation: 'check', target: 'skillTarget', markId: drops }],
       when: ctx =>
         Boolean(
           conditions.selfUsesSkill(ctx) &&
@@ -68,6 +69,7 @@ export class RaiseAttackIfOpponentWeakened {
       id: content.id('raise-attack-if-opponent-weakened'),
       sourceKind: 'skill',
       triggers: [T.BeforeHit],
+      markRelations: [{ operation: 'check', target: 'opponent', markId: drops }],
       when: ctx =>
         Boolean(conditions.selfUsesSkill(ctx) && weakeningStages(ctx.read(targets.opponentActive.first())) > 0),
       apply: targets.ownerPet.apply(ops.changeStatStage('atk', 1)),
@@ -82,11 +84,13 @@ export class LowerTwoStats {
       id: content.id('lower-two-distinct-target-stats'),
       sourceKind: 'skill',
       triggers: [T.BeforeHit],
-      operations: [{ operation: 'changeStatStage', target: 'skillTarget', direction: 'down' }],
+      operations: combatStats.map(
+        stat => ({ operation: 'changeStatStage', target: 'skillTarget', stat, direction: 'down' }) as const,
+      ),
       apply(ctx) {
         const target = ctx.parent.actualTarget
         if (!conditions.selfUsesSkill(ctx) || !target) return
-        const pool = [...stats]
+        const pool = [...combatStats]
         for (let draw = 0; draw < 2; draw++) {
           const index = ctx.read(values.randomInt(0, pool.length - 1))
           const [stat] = pool.splice(index, 1)
@@ -181,6 +185,7 @@ export class DoublePowerAtFiveWeakeningStages {
       id: content.id('double-power-at-five-target-weakening-stages'),
       sourceKind: 'skill',
       triggers: [T.BeforeHit],
+      markRelations: [{ operation: 'check', target: 'skillTarget', markId: drops }],
       when: ctx => Boolean(conditions.selfUsesSkill(ctx) && weakeningStages(ctx.parent.actualTarget) > 4),
       apply: contexts.skillUse.apply(ops.amplifyPower(2)),
     })
@@ -195,8 +200,9 @@ export class HealOnAttackAgainstWeakenedTarget {
       id: content.id('heal-30-on-attack-against-weakened-target'),
       sourceKind: 'petMark',
       triggers: [T.OnHit],
+      markRelations: [{ operation: 'check', target: 'skillTarget', markId: drops }],
       parameters: { healAmount },
-      operations: [{ operation: 'heal', parameters: { heal: healAmount } }],
+      operations: [{ operation: 'heal', target: 'self', parameters: { heal: healAmount } }],
       apply(ctx) {
         const hit = ctx.parent
         if (
@@ -218,11 +224,14 @@ export class LowerRandomOpposingStatOnDefeat {
       id: content.id('lower-random-opposing-stat-on-defeat'),
       sourceKind: 'petMark',
       triggers: [T.OnDefeat],
-      operations: [{ operation: 'changeStatStage', target: 'opponent' }],
+      operations: combatStats.map(
+        stat => ({ operation: 'changeStatStage', target: 'opponent', stat, direction: 'down' }) as const,
+      ),
       apply(ctx) {
         if (ctx.read(targets.ownerPet.first()) !== ctx.parent.target) return
         const opponent = ctx.read(targets.opponentActive.first())
-        if (opponent) ops.changeStatStage(stats[ctx.read(values.randomInt(0, stats.length - 1))], -1)(ctx, [opponent])
+        if (opponent)
+          ops.changeStatStage(combatStats[ctx.read(values.randomInt(0, combatStats.length - 1))], -1)(ctx, [opponent])
       },
     })
   }
