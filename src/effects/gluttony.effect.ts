@@ -149,11 +149,11 @@ export class HealQuarterOnKnockout {
 }
 
 function smallStrike(ctx: Frame<T.OnDamage>) {
-  const loss = ctx.parent.result?.hpLoss
+  const damage = ctx.parent.result?.dealtDamage
   return (
-    loss !== undefined &&
-    loss > 0 &&
-    loss < 100 &&
+    damage !== undefined &&
+    damage > 0 &&
+    damage < 100 &&
     ctx.parent.origin.trigger !== 'effect' &&
     conditions.selfUsesSkill(ctx) &&
     conditions.damageTargetBelongsToOtherPlayer(ctx)

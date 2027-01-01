@@ -64,8 +64,8 @@ export class GrudgeCritical {
     for (const action of ctx.parent.contexts) {
       if (!(action instanceof UseSkillContext)) continue
       for (const hit of action.damageSummary?.hits ?? []) {
-        if (action.pet === owner && hit.targetId === rival?.id) ownDamage += hit.hpLoss
-        if (action.pet === rival && hit.targetId === owner?.id) opposingDamage += hit.hpLoss
+        if (action.pet === owner && hit.targetId === rival?.id) ownDamage += hit.dealtDamage
+        if (action.pet === rival && hit.targetId === owner?.id) opposingDamage += hit.dealtDamage
       }
     }
     if (opposingDamage > ownDamage) ctx.ops.setEffectState(grudgeRound, ctx.parent.battle.currentTurn + 1)
